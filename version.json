@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "updated_at": "2026-12-23",
-  "changelog": "Thêm HSK_Trainer.exe không hiện CMD (cửa sổ App + System Tray) và tối ưu hiển thị 2 cột trên màn hình nhỏ"
+  "changelog": "Thêm biểu tượng (favicon) chữ 汉 màu đỏ sắc nét trên thanh Taskbar và tiêu đề cửa sổ App"
 }
