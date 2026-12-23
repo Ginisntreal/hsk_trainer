@@ -5,6 +5,8 @@ updater_config.json
 # Portable build output
 dist_portable/
 python_portable/
+HSK_Trainer.exe
+data/app.log
 
 # Python virtual environments & bytecode
 venv/

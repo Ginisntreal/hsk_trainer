@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "updated_at": "2026-12-23",
-  "changelog": "Phiên bản đầu tiên - Giáo trình New HSK 1 (15 bài)"
+  "changelog": "Thêm HSK_Trainer.exe không hiện CMD (cửa sổ App + System Tray) và tối ưu hiển thị 2 cột trên màn hình nhỏ"
 }

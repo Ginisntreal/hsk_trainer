@@ -32,6 +32,10 @@ PYTHON_VERSION = "3.11.9"
 PYTHON_EMBED_URL = f"https://www.python.org/ftp/python/{PYTHON_VERSION}/python-{PYTHON_VERSION}-embed-amd64.zip"
 PYTHON_PTH_NAME = "python311._pth"
 GET_PIP_URL = "https://bootstrap.pypa.io/get-pip.py"
+CSC_EXE = Path(r"C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe")
+LAUNCHER_DIR = BASE_DIR / "launcher"
+LAUNCHER_CS = LAUNCHER_DIR / "HSKTrainerLauncher.cs"
+LAUNCHER_ICO = LAUNCHER_DIR / "hsk_trainer.ico"
 
 
 def download_file(url: str, dest: Path) -> Path:
@@ -83,6 +87,39 @@ def patch_pth_file(python_dir: Path) -> None:
     print(f"  [Patch] Đã cập nhật {pth_file.name} (bật import site + thêm đường dẫn '..')")
 
 
+def build_exe_launcher(output_exe: Path) -> None:
+    """Tạo icon và biên dịch launcher/HSKTrainerLauncher.cs thành file .exe không hiện CMD."""
+    if not CSC_EXE.exists():
+        raise FileNotFoundError(f"Không tìm thấy trình biên dịch C# Windows tại {CSC_EXE}")
+    if not LAUNCHER_CS.exists():
+        raise FileNotFoundError(f"Không tìm thấy mã nguồn launcher tại {LAUNCHER_CS}")
+
+    if not LAUNCHER_ICO.exists():
+        subprocess.run(
+            [sys.executable, str(LAUNCHER_DIR / "generate_icon.py"), str(LAUNCHER_ICO)],
+            check=True,
+        )
+
+    output_exe.parent.mkdir(parents=True, exist_ok=True)
+    cmd = [
+        str(CSC_EXE),
+        "/nologo",
+        "/target:winexe",
+        "/optimize+",
+        f"/win32icon:{LAUNCHER_ICO}",
+        "/reference:System.Windows.Forms.dll",
+        "/reference:System.Drawing.dll",
+        "/reference:System.Net.Http.dll",
+        f"/out:{output_exe}",
+        str(LAUNCHER_CS),
+    ]
+    proc = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    if proc.returncode != 0:
+        raise RuntimeError(f"Biên dịch HSK_Trainer.exe thất bại:\n{proc.stdout}\n{proc.stderr}")
+    size_kb = output_exe.stat().st_size / 1024
+    print(f"  [Build EXE] Đã tạo {output_exe.name} ({size_kb:.1f} KB, không hiện CMD, có System Tray)")
+
+
 def copy_project_files(include_audio: bool = False) -> None:
     ignore_pycache = shutil.ignore_patterns("__pycache__", "*.pyc", "*.pyo", ".DS_Store")
 
@@ -102,12 +139,10 @@ def copy_project_files(include_audio: bool = False) -> None:
         mp3_count = len(list(audio_dst.glob("*.mp3")))
         print(f"  [Copy] data/audio_cache/ ({mp3_count} file .mp3)")
 
-    # Copy các file đơn lẻ
+    # Copy các file đơn lẻ (chỉ để duy nhất HSK_Trainer.exe làm file chạy ở thư mục gốc Portable)
     for rel_file in [
         "version.json",
         "requirements_runtime.txt",
-        "HocTiengTrung.bat",
-        "CapNhat.bat",
         "README.md",
     ]:
         src = BASE_DIR / rel_file
@@ -187,8 +222,12 @@ def build(include_audio: bool = False) -> None:
         check=True,
     )
 
-    print("[5/7] Sao chép mã nguồn, bài học JSON và file chạy Portable ...")
+    print("[5/7] Sao chép mã nguồn, bài học JSON và biên dịch HSK_Trainer.exe ...")
     copy_project_files(include_audio=include_audio)
+    portable_exe = PORTABLE_DIR / "HSK_Trainer.exe"
+    build_exe_launcher(portable_exe)
+    # Đặt thêm 1 bản HSK_Trainer.exe ở thư mục gốc dự án để dùng trực tiếp trên máy dev
+    shutil.copy2(portable_exe, BASE_DIR / "HSK_Trainer.exe")
 
     print("[6/7] Khởi tạo SQLite DB ban đầu (đủ 15 bài, chưa có tiến độ SRS) ...")
     subprocess.run(

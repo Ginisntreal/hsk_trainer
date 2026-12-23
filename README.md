@@ -8,7 +8,17 @@
 
 ---
 
-## 1. Cài đặt lần đầu (dành cho người mới)
+## 1. Cách dùng bản Portable `.exe` (Khuyên dùng — không cần cài Python/Git)
+
+1. Giải nén file **`HSK_Trainer_Portable.zip`** vào bất kỳ thư mục nào trên Windows.
+2. Nhấp đúp vào **`HSK_Trainer.exe`**:
+   - Không hiện cửa sổ CMD đen, ứng dụng mở trực tiếp trong **cửa sổ App riêng** gọn gàng.
+   - Khi học xong hoặc muốn cập nhật, nhấp chuột phải vào biểu tượng chữ **汉** (màu đỏ) ở khay hệ thống góc dưới phải màn hình để: **Mở lại app**, **Cập nhật từ GitHub**, **Khởi động lại server**, hoặc **Thoát**.
+3. Khi có bài học/tính năng mới, bấm nút **"Cập nhật ngay"** ở góc dưới bên trái giao diện web (hoặc chuột phải icon khay hệ thống → **Cập nhật từ GitHub**). Toàn bộ tiến độ **SRS** của bạn được giữ nguyên tuyệt đối.
+
+---
+
+## 2. Cài đặt từ mã nguồn Git (dành cho lập trình viên)
 
 **Yêu cầu**: Máy tính Windows đã cài [Python 3.10+](https://www.python.org/downloads/) (nhớ tick *Add Python to PATH*) và [Git](https://git-scm.com/).
 

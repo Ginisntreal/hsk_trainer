@@ -325,7 +325,7 @@ def apply_update(verbose: bool = True) -> dict[str, Any]:
         changelog = str(local_after.get("changelog", ""))
 
         final_msg = (
-            f"Cập nhật thành công lên v{new_ver}! Vui lòng đóng và mở lại HocTiengTrung.bat để áp dụng thay đổi backend."
+            f"Cập nhật thành công lên v{new_ver}! Hãy nhấp chuột phải vào biểu tượng HSK Trainer ở khay hệ thống chọn 'Khởi động lại server' (hoặc mở lại HSK_Trainer.exe)."
             if restart_required
             else f"Cập nhật thành công lên v{new_ver}! Hãy tải lại trang (F5) để dùng ngay bài học/giao diện mới."
         )
