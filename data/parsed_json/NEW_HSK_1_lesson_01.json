@@ -1,0 +1,332 @@
+{
+  "lesson_no": 1,
+  "title_zh": "AI小语，你好！",
+  "title_pinyin": "AI Xiǎoyǔ, nǐ hǎo!",
+  "title_vi": "Xin chào AI Tiểu Ngữ!",
+  "objectives": [
+    "Có thể nghe hiểu và sử dụng được ngôn ngữ lịch sự để chào hỏi, cảm ơn và tạm biệt.",
+    "Hiểu về nghi thức giao tiếp tiếng Trung Quốc, có thể nghe hiểu và sử dụng được đại từ nhân xưng ngôi thứ hai mang tính trang trọng “您”."
+  ],
+  "vocab": [
+    {
+      "text_no": 1,
+      "hanzi": "你好",
+      "pinyin": "nǐ hǎo",
+      "pos": "cụm từ",
+      "meaning_vi": "xin chào, chào bạn",
+      "han_viet": "Nhĩ hảo",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "王老师",
+      "pinyin": "Wáng lǎoshī",
+      "pos": "danh từ riêng",
+      "meaning_vi": "cô Vương",
+      "han_viet": "Vương lão sư",
+      "is_proper_noun": true
+    },
+    {
+      "text_no": 2,
+      "hanzi": "大家",
+      "pinyin": "dàjiā",
+      "pos": "đt.",
+      "meaning_vi": "mọi người",
+      "han_viet": "Đại gia",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "pos": "tt.",
+      "meaning_vi": "tốt, khoẻ",
+      "han_viet": "Hảo",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "学生",
+      "pinyin": "xuéshēng",
+      "pos": "dt.",
+      "meaning_vi": "học sinh, sinh viên",
+      "han_viet": "Học sinh",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "们",
+      "pinyin": "men",
+      "pos": "htố.",
+      "meaning_vi": "dùng sau đại từ nhân xưng hoặc danh từ để chỉ số nhiều",
+      "han_viet": "Môn",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "老师",
+      "pinyin": "lǎoshī",
+      "pos": "dt.",
+      "meaning_vi": "thầy giáo, cô giáo, giáo viên",
+      "han_viet": "Lão sư",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "您",
+      "pinyin": "nín",
+      "pos": "đt.",
+      "meaning_vi": "ngài, ông, bà... (đại từ nhân xưng ngôi thứ hai thể hiện sự trang trọng)",
+      "han_viet": "Nâm",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "pos": "đt.",
+      "meaning_vi": "các bạn, các anh, các chị... (đại từ nhân xưng ngôi thứ hai số nhiều)",
+      "han_viet": "Nhĩ môn",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "谢谢",
+      "pinyin": "xièxie",
+      "pos": "đgt.",
+      "meaning_vi": "cảm ơn",
+      "han_viet": "Tạ tạ",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "不客气",
+      "pinyin": "bú kèqi",
+      "pos": "cụm từ",
+      "meaning_vi": "đừng khách sáo, không cần khách khí",
+      "han_viet": "Bất khách khí",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "同学",
+      "pinyin": "tóngxué",
+      "pos": "dt.",
+      "meaning_vi": "bạn học",
+      "han_viet": "Đồng học",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "再见",
+      "pinyin": "zàijiàn",
+      "pos": "đgt.",
+      "meaning_vi": "tạm biệt",
+      "han_viet": "Tái kiến",
+      "is_proper_noun": false
+    }
+  ],
+  "dialogues": [
+    {
+      "text_no": 1,
+      "context_zh": "开学第一天，在办公室里，王一飞和AI助教小语打招呼。",
+      "context_vi": "Ngày đầu tiên đi học, Vương Nhất Phi chào hỏi trợ giảng AI Tiểu Ngữ ở trong văn phòng.",
+      "lines": [
+        {
+          "speaker": "王一飞",
+          "gender": "female",
+          "zh": "AI小语，你好！",
+          "pinyin": "AI Xiǎoyǔ, nǐ hǎo!",
+          "vi": "Xin chào AI Tiểu Ngữ!"
+        },
+        {
+          "speaker": "小语",
+          "gender": "female",
+          "zh": "王老师，你好！",
+          "pinyin": "Wáng lǎoshī, nǐ hǎo!",
+          "vi": "Chào cô Vương!"
+        }
+      ]
+    },
+    {
+      "text_no": 2,
+      "context_zh": "开学第一天，课堂上，学生们学习打招呼用语。",
+      "context_vi": "Ngày đầu tiên đi học, các bạn học sinh học cách diễn đạt chào hỏi tại lớp.",
+      "lines": [
+        {
+          "speaker": "王一飞",
+          "gender": "female",
+          "zh": "大家好！",
+          "pinyin": "Dàjiā hǎo!",
+          "vi": "Chào cả lớp!"
+        },
+        {
+          "speaker": "学生们",
+          "gender": "male",
+          "zh": "老师，您好！",
+          "pinyin": "Lǎoshī, nín hǎo!",
+          "vi": "Chào cô ạ!"
+        },
+        {
+          "speaker": "小语",
+          "gender": "female",
+          "zh": "你们好！",
+          "pinyin": "Nǐmen hǎo!",
+          "vi": "Chào các bạn!"
+        },
+        {
+          "speaker": "学生们",
+          "gender": "female",
+          "zh": "你好，小语！",
+          "pinyin": "Nǐ hǎo, Xiǎoyǔ!",
+          "vi": "Chào Tiểu Ngữ!"
+        }
+      ]
+    },
+    {
+      "text_no": 3,
+      "context_zh": "开学第一天，课堂上，学生们学习致谢语、告别语。",
+      "context_vi": "Ngày đầu tiên đi học, các bạn học sinh học các mẫu câu cảm ơn và tạm biệt ở trong lớp học.",
+      "lines": [
+        {
+          "speaker": "学生们",
+          "gender": "male",
+          "zh": "谢谢！",
+          "pinyin": "Xièxie!",
+          "vi": "Cảm ơn bạn!"
+        },
+        {
+          "speaker": "小语",
+          "gender": "female",
+          "zh": "不客气！",
+          "pinyin": "Bú kèqi!",
+          "vi": "Đừng khách sáo!"
+        },
+        {
+          "speaker": "王一飞",
+          "gender": "female",
+          "zh": "同学们，再见！",
+          "pinyin": "Tóngxuémen, zàijiàn!",
+          "vi": "Tạm biệt các em!"
+        },
+        {
+          "speaker": "学生们",
+          "gender": "female",
+          "zh": "老师，再见！",
+          "pinyin": "Lǎoshī, zàijiàn!",
+          "vi": "Tạm biệt cô ạ!"
+        }
+      ]
+    }
+  ],
+  "grammar_notes": [
+    {
+      "note_type": "tip",
+      "title_zh": "“您”的敬称用法",
+      "title_vi": "Cách dùng đại từ kính trọng “您”",
+      "explanation_vi": "“您” (nín) là đại từ nhân xưng ngôi thứ hai mang sắc thái trang trọng, được dùng để xưng hô với người lớn tuổi hoặc những người mà bạn kính trọng như thầy cô giáo, bề trên.",
+      "examples": [
+        {
+          "zh": "老师，您好！",
+          "pinyin": "Lǎoshī, nín hǎo!",
+          "vi": "Chào thầy/cô ạ!"
+        },
+        {
+          "zh": "王老师，您好！",
+          "pinyin": "Wáng lǎoshī, nín hǎo!",
+          "vi": "Chào cô Vương ạ!"
+        }
+      ]
+    },
+    {
+      "note_type": "tip",
+      "title_zh": "跟读绕口令：声调练习",
+      "title_vi": "Luyện 4 thanh điệu qua bài vè",
+      "explanation_vi": "Bài vè ngắn giúp luyện phân biệt 4 thanh điệu cơ bản trong tiếng Trung (mā, má, mǎ, mà).",
+      "examples": [
+        {
+          "zh": "妈种麻，我放马。",
+          "pinyin": "Mā zhòng má, wǒ fàng mǎ.",
+          "vi": "Mẹ trồng cây gai, tôi thả ngựa."
+        },
+        {
+          "zh": "马吃麻，妈骂马。",
+          "pinyin": "Mǎ chī má, mā mà mǎ.",
+          "vi": "Ngựa ăn cây gai, mẹ mắng ngựa."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Khi gặp thầy cô giáo và muốn chào hỏi một cách trang trọng, em nên nói câu nào?",
+        "prompt_zh": "老师，___！",
+        "pinyin": "Lǎoshī, ___!",
+        "options": [
+          "您好",
+          "再见",
+          "谢谢",
+          "不客气"
+        ],
+        "answer": "您好",
+        "explanation_vi": "“您” là đại từ nhân xưng ngôi thứ hai thể hiện sự kính trọng, nên dùng “您好” khi chào thầy cô."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Khi ai đó nói “谢谢！” (Cảm ơn!), cách đáp lại lịch sự là gì?",
+        "prompt_zh": "A: 谢谢！ B: ___！",
+        "pinyin": "A: Xièxie! B: ___!",
+        "options": [
+          "不客气",
+          "大家好",
+          "再见",
+          "你们好"
+        ],
+        "answer": "不客气",
+        "explanation_vi": "“不客气” (bú kèqi) có nghĩa là 'đừng khách sáo, không có gì', dùng để đáp lại lời cảm ơn."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền từ thích hợp để chào cả lớp (mọi người):",
+        "prompt_zh": "___好！",
+        "pinyin": "___ hǎo!",
+        "options": [],
+        "answer": "大家",
+        "explanation_vi": "“大家好！” (Dàjiā hǎo!) nghĩa là 'Chào mọi người / Chào cả lớp!'."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền từ thích hợp vào lời tạm biệt học sinh của cô giáo:",
+        "prompt_zh": "同学们，___！",
+        "pinyin": "Tóngxuémen, ___!",
+        "options": [],
+        "answer": "再见",
+        "explanation_vi": "“再见” (zàijiàn) có nghĩa là 'tạm biệt'."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Hậu tố “们” (men) đứng sau danh từ hoặc đại từ nhân xưng dùng để biểu thị điều gì?",
+        "prompt_zh": "同学 → 同学们；你 → 你们",
+        "pinyin": "tóngxué → tóngxuémen; nǐ → nǐmen",
+        "options": [
+          "Chỉ số nhiều",
+          "Thể hiện sự kính trọng",
+          "Dùng để hỏi",
+          "Chỉ thời gian quá khứ"
+        ],
+        "answer": "Chỉ số nhiều",
+        "explanation_vi": "Hậu tố “们” đứng sau đại từ nhân xưng hoặc danh từ chỉ người để biểu thị số nhiều (ví dụ: 你们 = các bạn, 同学们 = các bạn học)."
+      }
+    }
+  ]
+}

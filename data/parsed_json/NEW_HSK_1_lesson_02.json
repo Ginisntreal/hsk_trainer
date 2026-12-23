@@ -1,0 +1,378 @@
+{
+  "lesson_no": 2,
+  "title_zh": "我叫李文",
+  "title_pinyin": "Wǒ jiào Lǐ Wén",
+  "title_vi": "Mình tên là Lý Văn",
+  "objectives": [
+    "Có thể nghe hiểu và tự giới thiệu họ tên mình bằng tiếng Trung Quốc.",
+    "Có thể nghe hiểu và sử dụng được cách nói xin lỗi, biết dùng “对不起” để xin lỗi và đáp lại bằng “没关系”.",
+    "Nắm vững trật tự từ cơ bản của câu trong tiếng Trung Quốc.",
+    "Hiểu về cấu trúc họ tên của người Trung Quốc."
+  ],
+  "vocab": [
+    {
+      "text_no": 1,
+      "hanzi": "请问",
+      "pinyin": "qǐngwèn",
+      "pos": "đgt.",
+      "meaning_vi": "xin hỏi",
+      "han_viet": "Thỉnh vấn",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "pos": "đt.",
+      "meaning_vi": "bạn, anh, chị, em... (đại từ nhân xưng ngôi thứ hai số ít)",
+      "han_viet": "Nhĩ",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "叫",
+      "pinyin": "jiào",
+      "pos": "đgt.",
+      "meaning_vi": "gọi là, tên là",
+      "han_viet": "Khiếu",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "pos": "đt.",
+      "meaning_vi": "gì, cái gì",
+      "han_viet": "Thậm ma",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "名字",
+      "pinyin": "míngzi",
+      "pos": "dt.",
+      "meaning_vi": "tên",
+      "han_viet": "Danh tự",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "pos": "đt.",
+      "meaning_vi": "tôi, mình... (đại từ nhân xưng ngôi thứ nhất số ít)",
+      "han_viet": "Ngã",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "不",
+      "pinyin": "bù",
+      "pos": "phó.",
+      "meaning_vi": "không",
+      "han_viet": "Bất",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "是",
+      "pinyin": "shì",
+      "pos": "đgt.",
+      "meaning_vi": "là",
+      "han_viet": "Thị",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "对不起",
+      "pinyin": "duìbuqǐ",
+      "pos": "đgt.",
+      "meaning_vi": "xin lỗi",
+      "han_viet": "Đối bất khởi",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "没关系",
+      "pinyin": "méi guānxi",
+      "pos": "cụm từ",
+      "meaning_vi": "không sao, không có gì",
+      "han_viet": "Một quan hệ",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "没事",
+      "pinyin": "méishì",
+      "pos": "đgt.",
+      "meaning_vi": "không sao, không có gì",
+      "han_viet": "Một sự",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "很",
+      "pinyin": "hěn",
+      "pos": "phó.",
+      "meaning_vi": "rất",
+      "han_viet": "Ngận",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "高兴",
+      "pinyin": "gāoxìng",
+      "pos": "tt.",
+      "meaning_vi": "vui, vui vẻ",
+      "han_viet": "Cao hứng",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "认识",
+      "pinyin": "rènshi",
+      "pos": "đgt.",
+      "meaning_vi": "quen, làm quen",
+      "han_viet": "Nhận thức",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "也",
+      "pinyin": "yě",
+      "pos": "phó.",
+      "meaning_vi": "cũng",
+      "han_viet": "Dã",
+      "is_proper_noun": false
+    }
+  ],
+  "dialogues": [
+    {
+      "text_no": 1,
+      "context_zh": "在教室里，王一飞在认识学生。",
+      "context_vi": "Vương Nhất Phi đang làm quen với học sinh ở trong lớp học.",
+      "lines": [
+        {
+          "speaker": "王一飞",
+          "gender": "female",
+          "zh": "请问，你叫什么名字？",
+          "pinyin": "Qǐngwèn, nǐ jiào shénme míngzi?",
+          "vi": "Xin hỏi, em tên là gì?"
+        },
+        {
+          "speaker": "陈天中",
+          "gender": "male",
+          "zh": "我叫陈天中。",
+          "pinyin": "Wǒ jiào Chén Tiānzhōng.",
+          "vi": "Em tên là Trần Thiên Trung ạ."
+        }
+      ]
+    },
+    {
+      "text_no": 2,
+      "context_zh": "在校园里，陈天中和白家月打招呼时认错了人。",
+      "context_vi": "Trần Thiên Trung đã nhầm Bạch Gia Nguyệt với người khác khi chào hỏi cô ấy ở trong khuôn viên trường.",
+      "lines": [
+        {
+          "speaker": "陈天中",
+          "gender": "male",
+          "zh": "你好，安妮！",
+          "pinyin": "Nǐ hǎo, Ānnī!",
+          "vi": "Chào Annie!"
+        },
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "你好，陈天中！我不是安妮，我是白家月。",
+          "pinyin": "Nǐ hǎo, Chén Tiānzhōng! Wǒ bú shì Ānnī, wǒ shì Bái Jiāyuè.",
+          "vi": "Chào Trần Thiên Trung! Mình không phải là Annie, mình là Bạch Gia Nguyệt."
+        },
+        {
+          "speaker": "陈天中",
+          "gender": "male",
+          "zh": "对不起！",
+          "pinyin": "Duìbuqǐ!",
+          "vi": "Xin lỗi bạn!"
+        },
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "没关系！",
+          "pinyin": "Méi guānxi!",
+          "vi": "Không sao đâu!"
+        }
+      ]
+    },
+    {
+      "text_no": 3,
+      "context_zh": "在校园里，李文和白家月第一次相遇。",
+      "context_vi": "Lý Văn và Bạch Gia Nguyệt lần đầu gặp nhau trong khuôn viên trường.",
+      "lines": [
+        {
+          "speaker": "李文",
+          "gender": "male",
+          "zh": "你好！我叫李文。",
+          "pinyin": "Nǐ hǎo! Wǒ jiào Lǐ Wén.",
+          "vi": "Chào bạn! Mình tên là Lý Văn."
+        },
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "你好！我叫白家月。",
+          "pinyin": "Nǐ hǎo! Wǒ jiào Bái Jiāyuè.",
+          "vi": "Xin chào! Mình tên là Bạch Gia Nguyệt."
+        },
+        {
+          "speaker": "李文",
+          "gender": "male",
+          "zh": "很高兴认识你。",
+          "pinyin": "Hěn gāoxìng rènshi nǐ.",
+          "vi": "Rất vui được làm quen với bạn."
+        },
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "认识你我也很高兴。",
+          "pinyin": "Rènshi nǐ wǒ yě hěn gāoxìng.",
+          "vi": "Mình cũng rất vui được làm quen với bạn."
+        }
+      ]
+    }
+  ],
+  "grammar_notes": [
+    {
+      "note_type": "grammar",
+      "title_zh": "汉语的基本语序",
+      "title_vi": "Trật tự từ cơ bản của câu trong tiếng Trung Quốc",
+      "explanation_vi": "Trật tự từ cơ bản của câu trong tiếng Trung Quốc là: Chủ ngữ + vị ngữ + tân ngữ. Ví dụ: 我 (chủ ngữ) 叫 (vị ngữ) 陈天中 (tân ngữ).",
+      "examples": [
+        {
+          "zh": "你叫什么名字？",
+          "pinyin": "Nǐ jiào shénme míngzi?",
+          "vi": "Bạn tên là gì?"
+        },
+        {
+          "zh": "我叫白家月。",
+          "pinyin": "Wǒ jiào Bái Jiāyuè.",
+          "vi": "Mình tên là Bạch Gia Nguyệt."
+        },
+        {
+          "zh": "我是学生。",
+          "pinyin": "Wǒ shì xuéshēng.",
+          "vi": "Mình là học sinh."
+        }
+      ]
+    },
+    {
+      "note_type": "tip",
+      "title_zh": "“请问”的用法",
+      "title_vi": "Cách dùng kính ngữ “请问”",
+      "explanation_vi": "“请问” là một kính ngữ, được sử dụng ở đầu câu khi lịch sự đề nghị ai đó trả lời câu hỏi.",
+      "examples": [
+        {
+          "zh": "请问，你叫什么名字？",
+          "pinyin": "Qǐngwèn, nǐ jiào shénme míngzi?",
+          "vi": "Xin hỏi, bạn tên là gì?"
+        }
+      ]
+    },
+    {
+      "note_type": "tip",
+      "title_zh": "“没关系”和“没事”",
+      "title_vi": "Cách đáp lại lời xin lỗi trong văn nói",
+      "explanation_vi": "Trong văn nói, ngoài “没关系”, mọi người cũng thường dùng “没事” hoặc “没事没事” để đáp lại lời xin lỗi với nghĩa 'không sao đâu, không có gì'.",
+      "examples": [
+        {
+          "zh": "对不起！—— 没关系！/ 没事！",
+          "pinyin": "Duìbuqǐ! — Méi guānxi! / Méishì!",
+          "vi": "Xin lỗi! — Không sao đâu!"
+        }
+      ]
+    },
+    {
+      "note_type": "tip",
+      "title_zh": "中国人的姓名：姓+名",
+      "title_vi": "Cấu trúc họ tên của người Trung Quốc",
+      "explanation_vi": "Họ tên của người Trung Quốc gồm: Họ (姓) đứng trước + Tên (名) đứng sau. Ví dụ: 李文 gồm họ 李 (Lý) và tên 文 (Văn).",
+      "examples": [
+        {
+          "zh": "我叫李文。",
+          "pinyin": "Wǒ jiào Lǐ Wén.",
+          "vi": "Mình tên là Lý Văn."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống để hỏi tên lịch sự:",
+        "prompt_zh": "请问，你___什么名字？",
+        "pinyin": "Qǐngwèn, nǐ ___ shénme míngzi?",
+        "options": [
+          "叫",
+          "认识",
+          "谢谢",
+          "高兴"
+        ],
+        "answer": "叫",
+        "explanation_vi": "Động từ “叫” (gọi là, tên là) dùng trong mẫu câu hỏi tên “你叫什么名字？”."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Khi nhận nhầm người và nói “对不起！”, đối phương thường đáp lại thế nào?",
+        "prompt_zh": "A: 对不起！ B: ___！",
+        "pinyin": "A: Duìbuqǐ! B: ___!",
+        "options": [
+          "没关系",
+          "不客气",
+          "再见",
+          "你好"
+        ],
+        "answer": "没关系",
+        "explanation_vi": "“没关系” (không sao đâu) dùng để đáp lại lời xin lỗi “对不起”; còn “不客气” dùng để đáp lại lời cảm ơn “谢谢”."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền từ phủ định thích hợp vào câu: 'Mình không phải là Annie.'",
+        "prompt_zh": "我___是安妮。",
+        "pinyin": "Wǒ ___ shì Ānnī.",
+        "options": [],
+        "answer": "不",
+        "explanation_vi": "Phó từ phủ định “不” đặt trước động từ “是” tạo thành “不是” (không phải là)."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền phó từ thích hợp vào câu: 'Mình cũng rất vui được làm quen với bạn.'",
+        "prompt_zh": "认识你我___很高兴。",
+        "pinyin": "Rènshi nǐ wǒ ___ hěn gāoxìng.",
+        "options": [],
+        "answer": "也",
+        "explanation_vi": "Phó từ “也” (cũng) đứng sau chủ ngữ và trước vị ngữ “很高兴”."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Trật tự từ cơ bản của một câu trần thuật trong tiếng Trung Quốc là gì?",
+        "prompt_zh": "我叫陈天中。",
+        "pinyin": "Wǒ jiào Chén Tiānzhōng.",
+        "options": [
+          "Chủ ngữ + Vị ngữ + Tân ngữ",
+          "Chủ ngữ + Tân ngữ + Vị ngữ",
+          "Vị ngữ + Chủ ngữ + Tân ngữ",
+          "Tân ngữ + Vị ngữ + Chủ ngữ"
+        ],
+        "answer": "Chủ ngữ + Vị ngữ + Tân ngữ",
+        "explanation_vi": "Câu tiếng Trung cơ bản có trật tự SVO: Chủ ngữ (我) + Vị ngữ (叫) + Tân ngữ (陈天中)."
+      }
+    }
+  ]
+}

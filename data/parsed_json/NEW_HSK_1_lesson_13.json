@@ -1,0 +1,458 @@
+{
+  "lesson_no": 13,
+  "title_zh": "请给我一杯茶",
+  "title_pinyin": "Qǐng gěi wǒ yì bēi chá",
+  "title_vi": "Cho tôi một cốc trà",
+  "objectives": [
+    "Có thể nghe hiểu và sử dụng được câu có hai tân ngữ (1) để biểu thị việc hỏi người khác hoặc đưa cho người khác vật gì đó...",
+    "Nắm vững cách sử dụng của động từ năng nguyện “可以”.",
+    "Nắm vững cách sử dụng của cấu trúc “động từ + 一下”.",
+    "Hiểu về các mẫu câu thường dùng khi gọi đồ ăn."
+  ],
+  "vocab": [
+    {
+      "text_no": 1,
+      "hanzi": "可以",
+      "pinyin": "kěyǐ",
+      "pos": "đtnn.",
+      "meaning_vi": "có thể, được (cho phép làm gì)",
+      "han_viet": "Khả dĩ",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "再",
+      "pinyin": "zài",
+      "pos": "phó.",
+      "meaning_vi": "lại, thêm lần nữa",
+      "han_viet": "Tái",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "问题",
+      "pinyin": "wèntí",
+      "pos": "dt.",
+      "meaning_vi": "câu hỏi, vấn đề",
+      "han_viet": "Vấn đề",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "卖",
+      "pinyin": "mài",
+      "pos": "đgt.",
+      "meaning_vi": "bán",
+      "han_viet": "Mại",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "打电话",
+      "pinyin": "dǎ diànhuà",
+      "pos": "短语",
+      "meaning_vi": "gọi điện thoại",
+      "han_viet": "Đả điện thoại",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "一下",
+      "pinyin": "yíxià",
+      "pos": "sl.",
+      "meaning_vi": "một chút, thử (dùng sau động từ, biểu thị hành động xảy ra nhanh hoặc thử làm)",
+      "han_viet": "Nhất hạ",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "服务员",
+      "pinyin": "fúwùyuán",
+      "pos": "dt.",
+      "meaning_vi": "nhân viên phục vụ, người phục vụ",
+      "han_viet": "Phục vụ viên",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "女士",
+      "pinyin": "nǚshì",
+      "pos": "dt.",
+      "meaning_vi": "bà, cô, quý bà, quý cô",
+      "han_viet": "Nữ sĩ",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "请",
+      "pinyin": "qǐng",
+      "pos": "đgt.",
+      "meaning_vi": "mời, xin, hãy",
+      "han_viet": "Thỉnh",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "坐",
+      "pinyin": "zuò",
+      "pos": "đgt.",
+      "meaning_vi": "ngồi",
+      "han_viet": "Tọa",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "pos": "đgt.",
+      "meaning_vi": "đưa cho, cho",
+      "han_viet": "Cấp",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "杯",
+      "pinyin": "bēi",
+      "pos": "dt.",
+      "meaning_vi": "ly, cốc, tách",
+      "han_viet": "Bôi",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "要",
+      "pinyin": "yào",
+      "pos": "đgt.",
+      "meaning_vi": "cần, muốn",
+      "han_viet": "Yếu",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "早饭",
+      "pinyin": "zǎofàn",
+      "pos": "dt.",
+      "meaning_vi": "bữa sáng",
+      "han_viet": "Tảo phạn",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "这个",
+      "pinyin": "zhège",
+      "pos": "đt.",
+      "meaning_vi": "cái này",
+      "han_viet": "Giá cá",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "面包",
+      "pinyin": "miànbāo",
+      "pos": "dt.",
+      "meaning_vi": "bánh mì",
+      "han_viet": "Miến bao",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "鸡蛋",
+      "pinyin": "jīdàn",
+      "pos": "dt.",
+      "meaning_vi": "trứng gà",
+      "han_viet": "Kê đản",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "先生",
+      "pinyin": "xiānsheng",
+      "pos": "dt.",
+      "meaning_vi": "anh, ông, ngài, quý ông",
+      "han_viet": "Tiên sinh",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "一半",
+      "pinyin": "yíbàn",
+      "pos": "số.",
+      "meaning_vi": "một nửa",
+      "han_viet": "Nhất bán",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "茶",
+      "pinyin": "chá",
+      "pos": "dt.",
+      "meaning_vi": "trà, chè",
+      "han_viet": "Trà",
+      "is_proper_noun": false
+    }
+  ],
+  "dialogues": [
+    {
+      "text_no": 1,
+      "context_zh": "在教室里，下课后，白家月问王老师问题。",
+      "context_vi": "Bạch Gia Nguyệt hỏi bài cô Vương ở trong lớp sau khi tan học.",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "王老师，我可以再问您一个问题吗？",
+          "pinyin": "Wáng lǎoshī, wǒ kěyǐ zài wèn nín yí gè wèntí ma?",
+          "vi": "Thưa cô Vương, em có thể hỏi thêm cô một câu nữa không ạ?"
+        },
+        {
+          "speaker": "王一飞",
+          "gender": "female",
+          "zh": "可以。你有什么问题？",
+          "pinyin": "Kěyǐ. Nǐ yǒu shénme wèntí?",
+          "vi": "Được chứ. Em có vấn đề gì nào?"
+        },
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "那个小店卖不卖手机？",
+          "pinyin": "Nàge xiǎo diàn mài bu mài shǒujī?",
+          "vi": "Cửa hàng nhỏ kia có bán điện thoại di động không ạ?"
+        },
+        {
+          "speaker": "王一飞",
+          "gender": "female",
+          "zh": "我不知道。你可以打电话问一下。",
+          "pinyin": "Wǒ bù zhīdào. Nǐ kěyǐ dǎ diànhuà wèn yíxià.",
+          "vi": "Cô không biết. Em có thể gọi điện thoại hỏi xem."
+        }
+      ]
+    },
+    {
+      "text_no": 2,
+      "context_zh": "在咖啡馆里，王一雪想吃早餐。",
+      "context_vi": "Vương Nhất Tuyết muốn ăn sáng ở trong quán cà phê.",
+      "lines": [
+        {
+          "speaker": "服务员",
+          "gender": "female",
+          "zh": "女士，请坐！您喝什么？",
+          "pinyin": "Nǚshì, qǐng zuò! Nín hē shénme?",
+          "vi": "Mời cô ngồi! Cô uống gì ạ?"
+        },
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "我看一下。请给我一杯牛奶。",
+          "pinyin": "Wǒ kàn yíxià. Qǐng gěi wǒ yì bēi niúnǎi.",
+          "vi": "Để tôi xem một chút. Cho tôi một cốc sữa."
+        },
+        {
+          "speaker": "服务员",
+          "gender": "female",
+          "zh": "好的。您还要什么？",
+          "pinyin": "Hǎo de. Nín hái yào shénme?",
+          "vi": "Vâng. Cô còn dùng thêm gì nữa không?"
+        },
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "我还没吃早饭，再要这个面包和鸡蛋吧。",
+          "pinyin": "Wǒ hái méi chī zǎofàn, zài yào zhège miànbāo hé jīdàn ba.",
+          "vi": "Tôi vẫn chưa ăn sáng, cho tôi cái bánh mì này và trứng nhé."
+        }
+      ]
+    },
+    {
+      "text_no": 3,
+      "context_zh": "在餐馆里，刘明在点餐。",
+      "context_vi": "Lưu Minh đang gọi món ăn ở nhà hàng.",
+      "lines": [
+        {
+          "speaker": "服务员",
+          "gender": "male",
+          "zh": "先生，请坐！您要什么？",
+          "pinyin": "Xiānsheng, qǐng zuò! Nín yào shénme?",
+          "vi": "Mời anh ngồi! Anh cần gì ạ?"
+        },
+        {
+          "speaker": "刘明",
+          "gender": "male",
+          "zh": "我要一斤饺子。",
+          "pinyin": "Wǒ yào yì jīn jiǎozi.",
+          "vi": "Cho tôi một cân sủi cảo."
+        },
+        {
+          "speaker": "服务员",
+          "gender": "male",
+          "zh": "好的。一斤饺子40个。",
+          "pinyin": "Hǎo de. Yì jīn jiǎozi sìshí gè.",
+          "vi": "Vâng ạ. Một cân sủi cảo có 40 cái."
+        },
+        {
+          "speaker": "刘明",
+          "gender": "male",
+          "zh": "40个太多了，我要一半吧。",
+          "pinyin": "Sìshí gè tài duō le, wǒ yào yíbàn ba.",
+          "vi": "40 cái thì nhiều quá, tôi lấy nửa cân thôi nhé."
+        },
+        {
+          "speaker": "服务员",
+          "gender": "male",
+          "zh": "半斤20个。您想喝什么？",
+          "pinyin": "Bàn jīn èrshí gè. Nín xiǎng hē shénme?",
+          "vi": "Nửa cân là 20 cái. Anh muốn uống gì không ạ?"
+        },
+        {
+          "speaker": "刘明",
+          "gender": "male",
+          "zh": "请给我一杯茶吧。",
+          "pinyin": "Qǐng gěi wǒ yì bēi chá ba.",
+          "vi": "Cho tôi một cốc trà nhé."
+        }
+      ]
+    }
+  ],
+  "grammar_notes": [
+    {
+      "note_type": "grammar",
+      "title_zh": "能愿动词“可以”",
+      "title_vi": "Động từ năng nguyện “可以”",
+      "explanation_vi": "Động từ năng nguyện “可以” được đặt trước động từ để biểu thị khả năng, năng lực hoặc sự cho phép.",
+      "examples": [
+        {
+          "zh": "我可以再问您一个问题吗？",
+          "pinyin": "Wǒ kěyǐ zài wèn nín yí gè wèntí ma?",
+          "vi": "Em có thể hỏi thêm cô một câu hỏi nữa không ạ?"
+        },
+        {
+          "zh": "你们可以看这本书。",
+          "pinyin": "Nǐmen kěyǐ kàn zhè běn shū.",
+          "vi": "Các bạn có thể xem cuốn sách này."
+        },
+        {
+          "zh": "我可以坐吗？— 可以，请坐！",
+          "pinyin": "Wǒ kěyǐ zuò ma? — Kěyǐ, qǐng zuò!",
+          "vi": "Tôi có thể ngồi không? — Được chứ, mời ngồi!"
+        }
+      ]
+    },
+    {
+      "note_type": "grammar",
+      "title_zh": "“动词+一下”结构",
+      "title_vi": "Cấu trúc “động từ + 一下”",
+      "explanation_vi": "Cấu trúc “động từ + 一下” dùng để biểu thị việc thực hiện hành động một lần hoặc thử làm việc gì đó, hành động diễn ra trong thời gian ngắn.",
+      "examples": [
+        {
+          "zh": "你可以打电话问一下。",
+          "pinyin": "Nǐ kěyǐ dǎ diànhuà wèn yíxià.",
+          "vi": "Em có thể gọi điện thoại hỏi thử một chút."
+        },
+        {
+          "zh": "请休息一下。",
+          "pinyin": "Qǐng xiūxi yíxià.",
+          "vi": "Mời nghỉ ngơi một chút."
+        },
+        {
+          "zh": "你看一下吧。",
+          "pinyin": "Nǐ kàn yíxià ba.",
+          "vi": "Bạn xem một chút đi."
+        }
+      ]
+    },
+    {
+      "note_type": "grammar",
+      "title_zh": "双宾语句（1）",
+      "title_vi": "Câu có hai tân ngữ (1)",
+      "explanation_vi": "Câu có hai tân ngữ là câu mà một động từ mang hai tân ngữ (tân ngữ chỉ người đứng trước, tân ngữ chỉ vật đứng sau). Trong quyển sách này học câu có hai tân ngữ được tạo bởi động từ “给” và “问”.",
+      "examples": [
+        {
+          "zh": "请给我一杯牛奶。",
+          "pinyin": "Qǐng gěi wǒ yì bēi niúnǎi.",
+          "vi": "Làm ơn cho tôi một cốc sữa."
+        },
+        {
+          "zh": "白家月给安妮一个苹果。",
+          "pinyin": "Bái Jiāyuè gěi Ānnī yí gè píngguǒ.",
+          "vi": "Bạch Gia Nguyệt đưa cho Anne một quả táo."
+        },
+        {
+          "zh": "我问老师两个问题。",
+          "pinyin": "Wǒ wèn lǎoshī liǎng gè wèntí.",
+          "vi": "Tôi hỏi giáo viên hai câu hỏi."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "请___我一杯热水。",
+        "pinyin": "Qǐng ___ wǒ yì bēi rè shuǐ.",
+        "options": [
+          "给",
+          "要",
+          "可以",
+          "一下"
+        ],
+        "answer": "给",
+        "explanation_vi": "Câu hai tân ngữ “请给我一杯热水” (Làm ơn cho tôi một cốc nước ấm) dùng động từ “给”."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "我们___一斤饺子。",
+        "pinyin": "Wǒmen ___ yì jīn jiǎozi.",
+        "options": [
+          "要",
+          "给",
+          "问题",
+          "一下"
+        ],
+        "answer": "要",
+        "explanation_vi": "Động từ “要” (cần, muốn, lấy) dùng khi gọi món ăn."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "A：我___坐这儿吗？ B：没问题，请坐。",
+        "pinyin": "A: Wǒ ___ zuò zhèr ma? B: Méi wèntí, qǐng zuò.",
+        "options": [
+          "可以",
+          "给",
+          "一下",
+          "问题"
+        ],
+        "answer": "可以",
+        "explanation_vi": "Động từ năng nguyện “可以” biểu thị sự xin phép (Tôi có thể ngồi ở đây không?)."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền từ thích hợp (问题 / 一下 / 要) vào chỗ trống:",
+        "prompt_zh": "A：我可以坐这儿吗？ B：没___，请坐。",
+        "pinyin": "A: Wǒ kěyǐ zuò zhèr ma? B: Méi ___, qǐng zuò.",
+        "options": [],
+        "answer": "问题",
+        "explanation_vi": "“没问题” nghĩa là không vấn đề gì, được thôi."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền từ thích hợp (一下 / 可以 / 给) vào chỗ trống:",
+        "prompt_zh": "A：这个商店卖不卖手机？ B：你可以去问___。",
+        "pinyin": "A: Zhège shāngdiàn mài bu mài shǒujī? B: Nǐ kěyǐ qù wèn ___.",
+        "options": [],
+        "answer": "一下",
+        "explanation_vi": "Cấu trúc “动词 + 一下” (问一下: hỏi thử một chút)."
+      }
+    }
+  ]
+}

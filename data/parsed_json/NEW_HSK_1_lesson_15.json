@@ -1,0 +1,425 @@
+{
+  "lesson_no": 15,
+  "title_zh": "大兴机场见！",
+  "title_pinyin": "Dàxīng Jīchǎng jiàn!",
+  "title_vi": "Hẹn gặp ở sân bay Đại Hưng!",
+  "objectives": [
+    "Có thể nghe hiểu và sử dụng được các từ ngữ liên quan để diễn đạt ý định và kế hoạch du lịch.",
+    "Nắm vững câu ghép đẳng lập “……，还/也……”.",
+    "Hiểu về văn hoá bàn ăn và nghi lễ tiếp khách của Trung Quốc.",
+    "Hiểu về thủ đô Bắc Kinh của Trung Quốc."
+  ],
+  "vocab": [
+    {
+      "text_no": 1,
+      "hanzi": "爱",
+      "pinyin": "ài",
+      "pos": "đgt.",
+      "meaning_vi": "thích, yêu thích",
+      "han_viet": "Ái",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "哪个",
+      "pinyin": "nǎge",
+      "pos": "đt.",
+      "meaning_vi": "cái nào, nào",
+      "han_viet": "Na cá",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "去年",
+      "pinyin": "qùnián",
+      "pos": "dt.",
+      "meaning_vi": "năm ngoái",
+      "han_viet": "Khứ niên",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "男朋友",
+      "pinyin": "nánpéngyou",
+      "pos": "dt.",
+      "meaning_vi": "bạn trai, người yêu",
+      "han_viet": "Nam bằng hữu",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "几",
+      "pinyin": "jǐ",
+      "pos": "số.",
+      "meaning_vi": "vài, mấy",
+      "han_viet": "Kỷ",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "年",
+      "pinyin": "nián",
+      "pos": "dt.",
+      "meaning_vi": "năm",
+      "han_viet": "Niên",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "好玩儿",
+      "pinyin": "hǎowánr",
+      "pos": "tt.",
+      "meaning_vi": "vui, thích, thú vị",
+      "han_viet": "Hảo ngoạn nhi",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "西安",
+      "pinyin": "Xī'ān",
+      "pos": "专名",
+      "meaning_vi": "Tây An",
+      "han_viet": "Tây An",
+      "is_proper_noun": true
+    },
+    {
+      "text_no": 2,
+      "hanzi": "北京",
+      "pinyin": "Běijīng",
+      "pos": "专名",
+      "meaning_vi": "Bắc Kinh",
+      "han_viet": "Bắc Kinh",
+      "is_proper_noun": true
+    },
+    {
+      "text_no": 3,
+      "hanzi": "飞机",
+      "pinyin": "fēijī",
+      "pos": "dt.",
+      "meaning_vi": "máy bay",
+      "han_viet": "Phi cơ",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "要",
+      "pinyin": "yào",
+      "pos": "đgt.",
+      "meaning_vi": "cần, mất (thời gian)",
+      "han_viet": "Yếu",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "小时",
+      "pinyin": "xiǎoshí",
+      "pos": "dt.",
+      "meaning_vi": "tiếng đồng hồ, giờ",
+      "han_viet": "Tiểu thời",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "家人",
+      "pinyin": "jiārén",
+      "pos": "dt.",
+      "meaning_vi": "người nhà",
+      "han_viet": "Gia nhân",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "时间",
+      "pinyin": "shíjiān",
+      "pos": "dt.",
+      "meaning_vi": "thời gian",
+      "han_viet": "Thời gian",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "机场",
+      "pinyin": "jīchǎng",
+      "pos": "dt.",
+      "meaning_vi": "sân bay",
+      "han_viet": "Cơ trường",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "接",
+      "pinyin": "jiē",
+      "pos": "đgt.",
+      "meaning_vi": "đón, tiếp đón",
+      "han_viet": "Tiếp",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "住",
+      "pinyin": "zhù",
+      "pos": "đgt.",
+      "meaning_vi": "ở",
+      "han_viet": "Trú",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "早",
+      "pinyin": "zǎo",
+      "pos": "tt.",
+      "meaning_vi": "sớm",
+      "han_viet": "Tảo",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "那",
+      "pinyin": "nà",
+      "pos": "liên.",
+      "meaning_vi": "vậy thì, thế thì",
+      "han_viet": "Na",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "大兴机场",
+      "pinyin": "Dàxīng Jīchǎng",
+      "pos": "专名",
+      "meaning_vi": "sân bay Đại Hưng",
+      "han_viet": "Đại Hưng cơ trường",
+      "is_proper_noun": true
+    }
+  ],
+  "dialogues": [
+    {
+      "text_no": 1,
+      "context_zh": "在李文家，李文邀请陈天中、白家月等朋友品尝中餐。",
+      "context_vi": "Lý Văn mời các bạn Trần Thiên Trung, Bạch Gia Nguyệt thưởng thức món ăn Trung Quốc tại nhà mình.",
+      "lines": [
+        {
+          "speaker": "李文",
+          "gender": "male",
+          "zh": "你们爱吃哪个菜？",
+          "pinyin": "Nǐmen ài chī nǎge cài?",
+          "vi": "Các bạn thích món ăn nào?"
+        },
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "我喜欢这个，也喜欢那个。",
+          "pinyin": "Wǒ xǐhuan zhège, yě xǐhuan nàge.",
+          "vi": "Mình thích món này, cũng thích món kia nữa."
+        },
+        {
+          "speaker": "陈天中",
+          "gender": "male",
+          "zh": "这些菜都好吃，还很好看。",
+          "pinyin": "Zhèxiē cài dōu hǎochī, hái hěn hǎokàn.",
+          "vi": "Những món ăn này đều ngon, còn rất đẹp mắt nữa."
+        },
+        {
+          "speaker": "李文",
+          "gender": "male",
+          "zh": "我爱吃中国菜，也喜欢做。大家多吃点儿。",
+          "pinyin": "Wǒ ài chī Zhōngguó cài, yě xǐhuan zuò. Dàjiā duō chī diǎnr.",
+          "vi": "Mình thích ăn món Trung Quốc, cũng rất thích nấu nữa. Mọi người ăn nhiều một chút nhé."
+        }
+      ]
+    },
+    {
+      "text_no": 2,
+      "context_zh": "在李文家，大家边吃饭边谈论假期计划。",
+      "context_vi": "Mọi người vừa ăn vừa thảo luận về kế hoạch kỳ nghỉ tại nhà Lý Văn.",
+      "lines": [
+        {
+          "speaker": "李文",
+          "gender": "male",
+          "zh": "你们都想去哪儿？",
+          "pinyin": "Nǐmen dōu xiǎng qù nǎr?",
+          "vi": "Các bạn đều muốn đi đâu vậy?"
+        },
+        {
+          "speaker": "安妮",
+          "gender": "female",
+          "zh": "去年我和男朋友去了西安，今年我想去北京。",
+          "pinyin": "Qùnián wǒ hé nánpéngyou qùle Xī'ān, jīnnián wǒ xiǎng qù Běijīng.",
+          "vi": "Năm ngoái mình và bạn trai đã đi Tây An, năm nay mình muốn đi Bắc Kinh."
+        },
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "前几年我去了西安，非常好玩儿。今年我也想去北京。",
+          "pinyin": "Qián jǐ nián wǒ qùle Xī'ān, fēicháng hǎowánr. Jīnnián wǒ yě xiǎng qù Běijīng.",
+          "vi": "Mấy năm trước mình đã đi Tây An, rất vui. Năm nay mình cũng muốn đi Bắc Kinh."
+        },
+        {
+          "speaker": "李文",
+          "gender": "male",
+          "zh": "我和王老师都是北京人，北京非常漂亮。",
+          "pinyin": "Wǒ hé Wáng lǎoshī dōu shì Běijīng rén, Běijīng fēicháng piàoliang.",
+          "vi": "Mình và cô Vương đều là người Bắc Kinh, Bắc Kinh rất đẹp."
+        }
+      ]
+    },
+    {
+      "text_no": 3,
+      "context_zh": "在教室外，白家月、安妮和王老师在谈论去北京旅游的事。",
+      "context_vi": "Bạch Gia Nguyệt, Annie và cô Vương đang nói chuyện về việc đi du lịch Bắc Kinh ở bên ngoài lớp học.",
+      "lines": [
+        {
+          "speaker": "王一飞",
+          "gender": "female",
+          "zh": "你们的飞机到北京要几个小时？",
+          "pinyin": "Nǐmen de fēijī dào Běijīng yào jǐ gè xiǎoshí?",
+          "vi": "Chuyến bay của các em đến Bắc Kinh mất mấy tiếng?"
+        },
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "九个小时。",
+          "pinyin": "Jiǔ gè xiǎoshí.",
+          "vi": "9 tiếng ạ."
+        },
+        {
+          "speaker": "王一飞",
+          "gender": "female",
+          "zh": "我家人都在北京，星期天我姐姐也有时间，她可以去机场接你们，你们也可以住我家。",
+          "pinyin": "Wǒ jiārén dōu zài Běijīng, Xīngqītiān wǒ jiějie yě yǒu shíjiān, tā kěyǐ qù jīchǎng jiē nǐmen, nǐmen yě kěyǐ zhù wǒ jiā.",
+          "vi": "Người nhà cô đều ở Bắc Kinh, Chủ nhật chị gái cô cũng có thời gian, chị ấy có thể đi sân bay đón các em, các em cũng có thể ở nhà cô."
+        },
+        {
+          "speaker": "安妮",
+          "gender": "female",
+          "zh": "我们星期日早上八点到大兴机场，早不早？",
+          "pinyin": "Wǒmen Xīngqīrì zǎoshang bā diǎn dào Dàxīng Jīchǎng, zǎo bu zǎo?",
+          "vi": "8 giờ sáng Chủ nhật chúng em đã đến sân bay Đại Hưng, có sớm không cô?"
+        },
+        {
+          "speaker": "王一飞",
+          "gender": "female",
+          "zh": "不早。",
+          "pinyin": "Bù zǎo.",
+          "vi": "Không sớm đâu."
+        },
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "谢谢老师！那我们和您姐姐在大兴机场见！",
+          "pinyin": "Xièxie lǎoshī! Nà wǒmen hé nín jiějie zài Dàxīng Jīchǎng jiàn!",
+          "vi": "Cảm ơn cô ạ! Vậy chúng em hẹn gặp chị cô ở sân bay Đại Hưng nhé!"
+        }
+      ]
+    }
+  ],
+  "grammar_notes": [
+    {
+      "note_type": "grammar",
+      "title_zh": "并列复句“……，还/也……”",
+      "title_vi": "Câu ghép đẳng lập “……，还/也……”",
+      "explanation_vi": "Câu ghép đẳng lập là câu được tạo bởi hai hay nhiều vế câu có liên quan về mặt lôgic và đối xứng với nhau về mặt cấu trúc, sử dụng “还” (còn) hoặc “也” (cũng) để nối.",
+      "examples": [
+        {
+          "zh": "我喜欢这个，也喜欢那个。",
+          "pinyin": "Wǒ xǐhuan zhège, yě xǐhuan nàge.",
+          "vi": "Tôi thích cái này, cũng thích cái kia."
+        },
+        {
+          "zh": "王老师是北京人，李文也是北京人。",
+          "pinyin": "Wáng lǎoshī shì Běijīng rén, Lǐ Wén yě shì Běijīng rén.",
+          "vi": "Cô Vương là người Bắc Kinh, Lý Văn cũng là người Bắc Kinh."
+        },
+        {
+          "zh": "我喜欢喝中国茶，还喜欢吃中国菜。",
+          "pinyin": "Wǒ xǐhuan hē Zhōngguó chá, hái xǐhuan chī Zhōngguó cài.",
+          "vi": "Tôi thích uống trà Trung Quốc, còn thích ăn món ăn Trung Quốc."
+        }
+      ]
+    },
+    {
+      "note_type": "tip",
+      "title_zh": "劝饭文化",
+      "title_vi": "Văn hoá mời ăn trên bàn ăn Trung Quốc",
+      "explanation_vi": "Mời người khác ăn nhiều hơn (劝饭) là một nét văn hoá trên bàn ăn của Trung Quốc, thể hiện sự nhiệt tình và hiếu khách của người Trung Quốc.",
+      "examples": [
+        {
+          "zh": "大家多吃点儿。",
+          "pinyin": "Dàjiā duō chī diǎnr.",
+          "vi": "Mọi người ăn nhiều một chút nhé."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "这本书有15课，我们___学了。",
+        "pinyin": "Zhè běn shū yǒu shíwǔ kè, wǒmen ___ xué le.",
+        "options": [
+          "都",
+          "爱",
+          "时间",
+          "飞机"
+        ],
+        "answer": "都",
+        "explanation_vi": "Phó từ “都” biểu thị tất cả 15 bài học chúng tôi đều đã học rồi."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "我的家人都___喝茶。",
+        "pinyin": "Wǒ de jiārén dōu ___ hē chá.",
+        "options": [
+          "爱",
+          "时间",
+          "早不早",
+          "飞机"
+        ],
+        "answer": "爱",
+        "explanation_vi": "Động từ “爱” (thích, yêu thích) đứng trước “喝茶” (uống trà)."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "陈天中：我们明天晚上六点到，你觉得___？ 李文：不早。",
+        "pinyin": "Chén Tiānzhōng: Wǒmen míngtiān wǎnshang liù diǎn dào, nǐ juéde ___? Lǐ Wén: Bù zǎo.",
+        "options": [
+          "早不早",
+          "时间",
+          "爱",
+          "都"
+        ],
+        "answer": "早不早",
+        "explanation_vi": "Câu trả lời là “不早” (không sớm), nên câu hỏi chính phản là “早不早” (có sớm không)."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền từ thích hợp (飞机 / 时间 / 爱) vào chỗ trống:",
+        "prompt_zh": "王一飞：她们想坐___去北京，你们呢？",
+        "pinyin": "Wáng Yīfēi: Tāmen xiǎng zuò ___ qù Běijīng, nǐmen ne?",
+        "options": [],
+        "answer": "飞机",
+        "explanation_vi": "“坐飞机” nghĩa là đi máy bay."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền từ thích hợp (时间 / 飞机 / 都) vào chỗ trống:",
+        "prompt_zh": "陈天中：我们没有___，不能出去玩。",
+        "pinyin": "Chén Tiānzhōng: Wǒmen méiyǒu ___, bù néng chūqù wán.",
+        "options": [],
+        "answer": "时间",
+        "explanation_vi": "“没有时间” nghĩa là không có thời gian."
+      }
+    }
+  ]
+}

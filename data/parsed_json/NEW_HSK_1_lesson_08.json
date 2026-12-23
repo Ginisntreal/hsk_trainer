@@ -1,0 +1,530 @@
+{
+  "lesson_no": 8,
+  "title_zh": "我爸爸也在医院工作",
+  "title_pinyin": "Wǒ bàba yě zài yīyuàn gōngzuò",
+  "title_vi": "Bố em cũng làm việc ở bệnh viện",
+  "objectives": [
+    "Có thể nghe hiểu và miêu tả được thông tin về vị trí, địa điểm...",
+    "Nắm vững cách dùng của giới từ “在” để chỉ phương hướng, vị trí.",
+    "Nắm vững cách dùng của động từ năng nguyện “能”."
+  ],
+  "vocab": [
+    {
+      "text_no": 1,
+      "hanzi": "房间",
+      "pinyin": "fángjiān",
+      "pos": "dt.",
+      "meaning_vi": "căn phòng",
+      "han_viet": "Phòng gian",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "外",
+      "pinyin": "wài",
+      "pos": "dt.",
+      "meaning_vi": "ngoài, bên ngoài",
+      "han_viet": "Ngoại",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "只",
+      "pinyin": "zhī",
+      "pos": "lượng.",
+      "meaning_vi": "con (chim, chó, hổ...)",
+      "han_viet": "Chích",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "小",
+      "pinyin": "xiǎo",
+      "pos": "tt.",
+      "meaning_vi": "nhỏ, bé",
+      "han_viet": "Tiểu",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "猫",
+      "pinyin": "māo",
+      "pos": "dt.",
+      "meaning_vi": "mèo",
+      "han_viet": "Miêu",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "没",
+      "pinyin": "méi",
+      "pos": "phó.",
+      "meaning_vi": "không, chưa",
+      "han_viet": "Một",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "看见",
+      "pinyin": "kànjiàn",
+      "pos": "đgt.",
+      "meaning_vi": "nhìn thấy, trông thấy",
+      "han_viet": "Khán kiến",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "桌子",
+      "pinyin": "zhuōzi",
+      "pos": "dt.",
+      "meaning_vi": "bàn, cái bàn",
+      "han_viet": "Trác tử",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "下",
+      "pinyin": "xià",
+      "pos": "dt.",
+      "meaning_vi": "dưới, bên dưới",
+      "han_viet": "Hạ",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "漂亮",
+      "pinyin": "piàoliang",
+      "pos": "tt.",
+      "meaning_vi": "đẹp, xinh đẹp",
+      "han_viet": "Phiếu lượng",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "在",
+      "pinyin": "zài",
+      "pos": "giới.",
+      "meaning_vi": "ở, tại",
+      "han_viet": "Tại",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "学校",
+      "pinyin": "xuéxiào",
+      "pos": "dt.",
+      "meaning_vi": "trường học",
+      "han_viet": "Học hiệu",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "书店",
+      "pinyin": "shūdiàn",
+      "pos": "dt.",
+      "meaning_vi": "hiệu sách, nhà sách",
+      "han_viet": "Thư điếm",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "前",
+      "pinyin": "qián",
+      "pos": "dt.",
+      "meaning_vi": "phía trước",
+      "han_viet": "Tiền",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "能",
+      "pinyin": "néng",
+      "pos": "đtnn.",
+      "meaning_vi": "có thể",
+      "han_viet": "Năng",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "到",
+      "pinyin": "dào",
+      "pos": "đgt.",
+      "meaning_vi": "đến",
+      "han_viet": "Đáo",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "午饭",
+      "pinyin": "wǔfàn",
+      "pos": "dt.",
+      "meaning_vi": "bữa trưa",
+      "han_viet": "Ngọ phạn",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "饭",
+      "pinyin": "fàn",
+      "pos": "dt.",
+      "meaning_vi": "cơm",
+      "han_viet": "Phạn",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "大",
+      "pinyin": "dà",
+      "pos": "tt.",
+      "meaning_vi": "lớn, to",
+      "han_viet": "Đại",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "病人",
+      "pinyin": "bìngrén",
+      "pos": "dt.",
+      "meaning_vi": "bệnh nhân",
+      "han_viet": "Bệnh nhân",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "多",
+      "pinyin": "duō",
+      "pos": "tt.",
+      "meaning_vi": "nhiều",
+      "han_viet": "Đa",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "医生",
+      "pinyin": "yīshēng",
+      "pos": "dt.",
+      "meaning_vi": "bác sĩ",
+      "han_viet": "Y sinh",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "工作",
+      "pinyin": "gōngzuò",
+      "pos": "đgt.",
+      "meaning_vi": "làm việc",
+      "han_viet": "Công tác",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "胡医生",
+      "pinyin": "Hú yīshēng",
+      "pos": "专名",
+      "meaning_vi": "bác sĩ Hồ",
+      "han_viet": "Hồ y sinh",
+      "is_proper_noun": true
+    }
+  ],
+  "dialogues": [
+    {
+      "text_no": 1,
+      "context_zh": "在王一飞家，白家月和陈天中来做客。",
+      "context_vi": "Bạch Gia Nguyệt và Trần Thiên Trung đến thăm nhà Vương Nhất Phi.",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "房间外有一只小猫。",
+          "pinyin": "Fángjiān wài yǒu yì zhī xiǎo māo.",
+          "vi": "Bên ngoài phòng có một con mèo nhỏ."
+        },
+        {
+          "speaker": "陈天中",
+          "gender": "male",
+          "zh": "我没看见，它在哪儿呢？",
+          "pinyin": "Wǒ méi kànjiàn, tā zài nǎr ne?",
+          "vi": "Mình không nhìn thấy, nó ở đâu thế?"
+        },
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "它在桌子下呢。",
+          "pinyin": "Tā zài zhuōzi xià ne.",
+          "vi": "Nó ở dưới cái bàn kia."
+        },
+        {
+          "speaker": "陈天中",
+          "gender": "male",
+          "zh": "这只小猫真漂亮！",
+          "pinyin": "Zhè zhī xiǎo māo zhēn piàoliang!",
+          "vi": "Con mèo nhỏ này xinh thật!"
+        }
+      ]
+    },
+    {
+      "text_no": 2,
+      "context_zh": "在教室里，下课后，白家月给李文打电话。",
+      "context_vi": "Bạch Gia Nguyệt gọi điện thoại cho Lý Văn ở trong lớp sau khi tan học.",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "我们在哪儿见呢？",
+          "pinyin": "Wǒmen zài nǎr jiàn ne?",
+          "vi": "Chúng mình gặp nhau ở đâu nhỉ?"
+        },
+        {
+          "speaker": "李文",
+          "gender": "male",
+          "zh": "在学校书店前见吧。",
+          "pinyin": "Zài xuéxiào shūdiàn qián jiàn ba.",
+          "vi": "Ở trước cửa hiệu sách của trường nhé."
+        },
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "好的。下午两点你能到吗？",
+          "pinyin": "Hǎo de. Xiàwǔ liǎng diǎn nǐ néng dào ma?",
+          "vi": "Ừ. 2 giờ chiều bạn đến được không?"
+        },
+        {
+          "speaker": "李文",
+          "gender": "male",
+          "zh": "我能到。我在学校吃午饭。",
+          "pinyin": "Wǒ néng dào. Wǒ zài xuéxiào chī wǔfàn.",
+          "vi": "Mình đến được. Mình ăn trưa ở trường."
+        }
+      ]
+    },
+    {
+      "text_no": 3,
+      "context_zh": "在医院里，刘明和同事胡医生在聊天儿。",
+      "context_vi": "Lưu Minh đang trò chuyện với đồng nghiệp của anh là bác sĩ Hồ ở trong bệnh viện.",
+      "lines": [
+        {
+          "speaker": "刘明",
+          "gender": "male",
+          "zh": "小胡，还没吃饭呢？",
+          "pinyin": "Xiǎo Hú, hái méi chī fàn ne?",
+          "vi": "Tiểu Hồ, em vẫn chưa ăn cơm à?"
+        },
+        {
+          "speaker": "胡医生",
+          "gender": "male",
+          "zh": "没吃呢。",
+          "pinyin": "Méi chī ne.",
+          "vi": "Em chưa ăn ạ."
+        },
+        {
+          "speaker": "刘明",
+          "gender": "male",
+          "zh": "大医院病人多，医生非常忙。",
+          "pinyin": "Dà yīyuàn bìngrén duō, yīshēng fēicháng máng.",
+          "vi": "Ở bệnh viện lớn, bệnh nhân rất đông, bác sĩ cực kỳ bận."
+        },
+        {
+          "speaker": "胡医生",
+          "gender": "male",
+          "zh": "是的。我爸爸也在医院工作，他也非常忙。",
+          "pinyin": "Shì de. Wǒ bàba yě zài yīyuàn gōngzuò, tā yě fēicháng máng.",
+          "vi": "Vâng. Bố em cũng làm việc ở bệnh viện, ông ấy cũng bận lắm."
+        },
+        {
+          "speaker": "刘明",
+          "gender": "male",
+          "zh": "你家有两个医生？",
+          "pinyin": "Nǐ jiā yǒu liǎng gè yīshēng?",
+          "vi": "Nhà em có hai bác sĩ cơ à?"
+        },
+        {
+          "speaker": "胡医生",
+          "gender": "male",
+          "zh": "对。",
+          "pinyin": "Duì.",
+          "vi": "Vâng."
+        }
+      ]
+    }
+  ],
+  "grammar_notes": [
+    {
+      "note_type": "tip",
+      "title_zh": "量词和指示代词直接组合",
+      "title_vi": "Lượng từ kết hợp trực tiếp với đại từ chỉ thị",
+      "explanation_vi": "Lượng từ có thể kết hợp trực tiếp với đại từ chỉ thị (như “这”, “那”) mà không cần số từ “一”.",
+      "examples": [
+        {
+          "zh": "这只小猫真漂亮！",
+          "pinyin": "Zhè zhī xiǎo māo zhēn piàoliang!",
+          "vi": "Con mèo nhỏ này xinh thật!"
+        }
+      ]
+    },
+    {
+      "note_type": "grammar",
+      "title_zh": "方位词",
+      "title_vi": "Phương vị từ",
+      "explanation_vi": "Các phương vị từ dùng để diễn đạt phương hướng và vị trí được giới thiệu trong quyển sách này gồm có: 上 (trên), 下 (dưới), 里 (trong), 外 (ngoài), 前 (trước), 后 (sau) và 外边 (bên ngoài).",
+      "examples": [
+        {
+          "zh": "房间里有一只小猫。",
+          "pinyin": "Fángjiān li yǒu yì zhī xiǎo māo.",
+          "vi": "Trong phòng có một con mèo nhỏ."
+        },
+        {
+          "zh": "我们去书店外吧。",
+          "pinyin": "Wǒmen qù shūdiàn wài ba.",
+          "vi": "Chúng ta ra ngoài hiệu sách nhé."
+        },
+        {
+          "zh": "小雪的手机在桌子上呢。",
+          "pinyin": "Xiǎoxuě de shǒujī zài zhuōzi shàng ne.",
+          "vi": "Điện thoại di động của Tiểu Tuyết đang ở trên bàn đấy."
+        }
+      ]
+    },
+    {
+      "note_type": "grammar",
+      "title_zh": "介词“在”",
+      "title_vi": "Giới từ “在”",
+      "explanation_vi": "Cấu trúc được kết hợp bởi giới từ “在” và từ ngữ chỉ vị trí, nơi chốn thường đứng trước động từ, biểu thị vị trí, nơi chốn diễn ra hành động.",
+      "examples": [
+        {
+          "zh": "我在学校吃午饭。",
+          "pinyin": "Wǒ zài xuéxiào chī wǔfàn.",
+          "vi": "Tôi ăn trưa ở trường."
+        },
+        {
+          "zh": "他爸爸在医院工作。",
+          "pinyin": "Tā bàba zài yīyuàn gōngzuò.",
+          "vi": "Bố anh ấy làm việc ở bệnh viện."
+        },
+        {
+          "zh": "你在哪儿买菜？",
+          "pinyin": "Nǐ zài nǎr mǎi cài?",
+          "vi": "Bạn mua rau ở đâu?"
+        }
+      ]
+    },
+    {
+      "note_type": "grammar",
+      "title_zh": "能愿动词“能”",
+      "title_vi": "Động từ năng nguyện “能”",
+      "explanation_vi": "Động từ năng nguyện “能” đứng trước động từ, biểu thị có năng lực, điều kiện hoặc khả năng làm một việc gì đó. Dạng phủ định là “不能”.",
+      "examples": [
+        {
+          "zh": "下午两点你能到吗？",
+          "pinyin": "Xiàwǔ liǎng diǎn nǐ néng dào ma?",
+          "vi": "2 giờ chiều bạn có thể đến không?"
+        },
+        {
+          "zh": "爸爸能去。",
+          "pinyin": "Bàba néng qù.",
+          "vi": "Bố có thể đi."
+        },
+        {
+          "zh": "我不能去学校吃午饭。",
+          "pinyin": "Wǒ bù néng qù xuéxiào chī wǔfàn.",
+          "vi": "Tôi không thể đến trường ăn trưa."
+        }
+      ]
+    },
+    {
+      "note_type": "tip",
+      "title_zh": "“小+姓氏”的称呼",
+      "title_vi": "Cách xưng hô “小 + họ”",
+      "explanation_vi": "“小 + họ” là cách xưng hô thân mật với những người ít tuổi hơn mình (ví dụ: 小胡 - Tiểu Hồ).",
+      "examples": [
+        {
+          "zh": "小胡，还没吃饭呢？",
+          "pinyin": "Xiǎo Hú, hái méi chī fàn ne?",
+          "vi": "Tiểu Hồ, em vẫn chưa ăn cơm à?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "胡医生的爸爸___医院工作。",
+        "pinyin": "Hú yīshēng de bàba ___ yīyuàn gōngzuò.",
+        "options": [
+          "在",
+          "能",
+          "哪儿",
+          "书店"
+        ],
+        "answer": "在",
+        "explanation_vi": "Giới từ “在” kết hợp với danh từ chỉ địa điểm “医院” đứng trước động từ “工作” (làm việc ở bệnh viện)."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "我下午两点___到学校。",
+        "pinyin": "Wǒ xiàwǔ liǎng diǎn ___ dào xuéxiào.",
+        "options": [
+          "在",
+          "能",
+          "桌子",
+          "哪儿"
+        ],
+        "answer": "能",
+        "explanation_vi": "Động từ năng nguyện “能” đặt trước động từ “到” biểu thị khả năng đến trường lúc 2 giờ chiều."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "白家月：我们去___，你去吗？李文：我现在有事，不能去。",
+        "pinyin": "Bái Jiāyuè: Wǒmen qù ___, nǐ qù ma? Lǐ Wén: Wǒ xiànzài yǒu shì, bù néng qù.",
+        "options": [
+          "书店",
+          "桌子",
+          "在",
+          "能"
+        ],
+        "answer": "书店",
+        "explanation_vi": "Sau động từ “去” cần một danh từ chỉ địa điểm: “去书店” (đi hiệu sách)."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền đại từ nghi vấn thích hợp (Con mèo nhỏ ở đâu thế?):",
+        "prompt_zh": "陈天中：小猫在___呢？",
+        "pinyin": "Chén Tiānzhōng: Xiǎo māo zài ___ ne?",
+        "options": [],
+        "answer": "哪儿",
+        "explanation_vi": "Dùng đại từ nghi vấn “哪儿” sau “在” để hỏi vị trí."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền danh từ thích hợp (Con mèo nhỏ ở dưới cái bàn):",
+        "prompt_zh": "白家月：小猫在___下。",
+        "pinyin": "Bái Jiāyuè: Xiǎo māo zài ___ xià.",
+        "options": [],
+        "answer": "桌子",
+        "explanation_vi": "“桌子下” có nghĩa là dưới cái bàn."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền lượng từ thích hợp cho mèo (Bên ngoài phòng có một con mèo nhỏ):",
+        "prompt_zh": "房间外有一___小猫。",
+        "pinyin": "Fángjiān wài yǒu yì ___ xiǎo māo.",
+        "options": [],
+        "answer": "只",
+        "explanation_vi": "Lượng từ của “小猫” (mèo nhỏ) là “只” (zhī)."
+      }
+    }
+  ]
+}

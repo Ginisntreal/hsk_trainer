@@ -1,0 +1,526 @@
+{
+  "lesson_no": 12,
+  "title_zh": "昨天下雪了",
+  "title_pinyin": "Zuótiān xià xuě le",
+  "title_vi": "Hôm qua tuyết rơi rồi",
+  "objectives": [
+    "Có thể nghe hiểu và miêu tả được tình hình thời tiết.",
+    "Có thể nghe hiểu và miêu tả ngắn gọn tình trạng bệnh tật.",
+    "Nắm vững cách sử dụng của trợ từ ngữ khí “了（1）”.",
+    "Nắm vững cách sử dụng của cấu trúc “太……了”.",
+    "Hiểu được lợi ích của việc “uống một chút nước ấm” mà người Trung Quốc thường khuyên khi bị ốm."
+  ],
+  "vocab": [
+    {
+      "text_no": 1,
+      "hanzi": "天气",
+      "pinyin": "tiānqì",
+      "pos": "dt.",
+      "meaning_vi": "thời tiết",
+      "han_viet": "Thiên khí",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "这里",
+      "pinyin": "zhèlǐ",
+      "pos": "đt.",
+      "meaning_vi": "ở đây, chỗ này",
+      "han_viet": "Giá lý",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "天",
+      "pinyin": "tiān",
+      "pos": "dt.",
+      "meaning_vi": "thời tiết, trời",
+      "han_viet": "Thiên",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "下雨",
+      "pinyin": "xià yǔ",
+      "pos": "短语",
+      "meaning_vi": "mưa, mưa rơi",
+      "han_viet": "Hạ vũ",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "了",
+      "pinyin": "le",
+      "pos": "trợ.",
+      "meaning_vi": "dùng cuối câu chỉ sự thay đổi tình hình hoặc trạng thái",
+      "han_viet": "Liễu",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "雨",
+      "pinyin": "yǔ",
+      "pos": "dt.",
+      "meaning_vi": "mưa",
+      "han_viet": "Vũ",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "有点儿",
+      "pinyin": "yǒudiǎnr",
+      "pos": "phó.",
+      "meaning_vi": "hơi, hơi... một chút",
+      "han_viet": "Hữu điểm nhi",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "觉得",
+      "pinyin": "juéde",
+      "pos": "đgt.",
+      "meaning_vi": "cảm thấy",
+      "han_viet": "Giác đắc",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "冷",
+      "pinyin": "lěng",
+      "pos": "tt.",
+      "meaning_vi": "lạnh",
+      "han_viet": "Lãnh",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "下",
+      "pinyin": "xià",
+      "pos": "đgt.",
+      "meaning_vi": "(mưa, tuyết...) rơi",
+      "han_viet": "Hạ",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "雪",
+      "pinyin": "xuě",
+      "pos": "dt.",
+      "meaning_vi": "tuyết",
+      "han_viet": "Tuyết",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "来",
+      "pinyin": "lái",
+      "pos": "đgt.",
+      "meaning_vi": "đến",
+      "han_viet": "Lai",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "公司",
+      "pinyin": "gōngsī",
+      "pos": "dt.",
+      "meaning_vi": "công ty",
+      "han_viet": "Công ty",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "生病",
+      "pinyin": "shēngbìng",
+      "pos": "đgt.",
+      "meaning_vi": "ốm, bị ốm, bệnh, bị bệnh",
+      "han_viet": "Sinh bệnh",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "看病",
+      "pinyin": "kànbìng",
+      "pos": "đgt.",
+      "meaning_vi": "khám bệnh",
+      "han_viet": "Khán bệnh",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "病",
+      "pinyin": "bìng",
+      "pos": "đgt.",
+      "meaning_vi": "ốm, bị ốm, bệnh, bị bệnh",
+      "han_viet": "Bệnh",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "一点儿",
+      "pinyin": "yìdiǎnr",
+      "pos": "sl.",
+      "meaning_vi": "một chút, một ít",
+      "han_viet": "Nhất điểm nhi",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "药",
+      "pinyin": "yào",
+      "pos": "dt.",
+      "meaning_vi": "thuốc",
+      "han_viet": "Dược",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "天",
+      "pinyin": "tiān",
+      "pos": "lượng.",
+      "meaning_vi": "ngày",
+      "han_viet": "Thiên",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "回",
+      "pinyin": "huí",
+      "pos": "đgt.",
+      "meaning_vi": "về, quay về",
+      "han_viet": "Hồi",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "再",
+      "pinyin": "zài",
+      "pos": "phó.",
+      "meaning_vi": "sau đó, mới (chỉ trình tự)",
+      "han_viet": "Tái",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "喝",
+      "pinyin": "hē",
+      "pos": "đgt.",
+      "meaning_vi": "uống",
+      "han_viet": "Hát",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "热",
+      "pinyin": "rè",
+      "pos": "tt.",
+      "meaning_vi": "nóng, ấm",
+      "han_viet": "Nhiệt",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "水",
+      "pinyin": "shuǐ",
+      "pos": "dt.",
+      "meaning_vi": "nước",
+      "han_viet": "Thủy",
+      "is_proper_noun": false
+    }
+  ],
+  "dialogues": [
+    {
+      "text_no": 1,
+      "context_zh": "王一雪给王一飞打电话，询问王一飞那边的情况。",
+      "context_vi": "Vương Nhất Tuyết gọi điện cho Vương Nhất Phi để hỏi thăm tình hình chỗ cô ấy.",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "今天天气怎么样？",
+          "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+          "vi": "Hôm nay thời tiết thế nào?"
+        },
+        {
+          "speaker": "王一飞",
+          "gender": "female",
+          "zh": "这里的天不太好，下雨了。",
+          "pinyin": "Zhèlǐ de tiān bú tài hǎo, xià yǔ le.",
+          "vi": "Thời tiết ở đây không ổn lắm, mưa rồi ạ."
+        },
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "雨大吗？",
+          "pinyin": "Yǔ dà ma?",
+          "vi": "Mưa to không?"
+        },
+        {
+          "speaker": "王一飞",
+          "gender": "female",
+          "zh": "有点儿大，我觉得很冷。",
+          "pinyin": "Yǒudiǎnr dà, wǒ juéde hěn lěng.",
+          "vi": "Hơi to ạ, em cảm thấy rất lạnh."
+        }
+      ]
+    },
+    {
+      "text_no": 2,
+      "context_zh": "在公司电梯里，王一雪和杨同乐在聊天儿。",
+      "context_vi": "Vương Nhất Tuyết và Dương Đồng Lạc đang trò chuyện trong thang máy công ty.",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "昨天下雪了。",
+          "pinyin": "Zuótiān xià xuě le.",
+          "vi": "Hôm qua tuyết rơi rồi."
+        },
+        {
+          "speaker": "杨同乐",
+          "gender": "male",
+          "zh": "是的，太冷了。",
+          "pinyin": "Shì de, tài lěng le.",
+          "vi": "Đúng vậy, trời lạnh quá."
+        },
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "你昨天没来公司，生病了？",
+          "pinyin": "Nǐ zuótiān méi lái gōngsī, shēngbìng le?",
+          "vi": "Hôm qua em không đến công ty, bị ốm à?"
+        },
+        {
+          "speaker": "杨同乐",
+          "gender": "male",
+          "zh": "对，我昨天去医院看病了。",
+          "pinyin": "Duì, wǒ zuótiān qù yīyuàn kànbìng le.",
+          "vi": "Vâng, hôm qua em đi bệnh viện khám bệnh."
+        }
+      ]
+    },
+    {
+      "text_no": 3,
+      "context_zh": "昨天在医院，医生给杨同乐看病。",
+      "context_vi": "Hôm qua, bác sĩ khám bệnh cho Dương Đồng Lạc tại bệnh viện.",
+      "lines": [
+        {
+          "speaker": "杨同乐",
+          "gender": "male",
+          "zh": "医生，我病了。",
+          "pinyin": "Yīshēng, wǒ bìng le.",
+          "vi": "Thưa bác sĩ, tôi bị ốm rồi."
+        },
+        {
+          "speaker": "胡医生",
+          "gender": "male",
+          "zh": "我看看。你觉得怎么样？",
+          "pinyin": "Wǒ kànkan. Nǐ juéde zěnmeyàng?",
+          "vi": "Để tôi khám xem. Anh cảm thấy thế nào?"
+        },
+        {
+          "speaker": "杨同乐",
+          "gender": "male",
+          "zh": "我很冷。",
+          "pinyin": "Wǒ hěn lěng.",
+          "vi": "Tôi rất lạnh."
+        },
+        {
+          "speaker": "胡医生",
+          "gender": "male",
+          "zh": "好的，吃一点儿药，今天休息半天吧。",
+          "pinyin": "Hǎo de, chī yìdiǎnr yào, jīntiān xiūxi bàn tiān ba.",
+          "vi": "Được rồi, uống một ít thuốc nhé, hôm nay nghỉ ngơi nửa ngày nhé."
+        },
+        {
+          "speaker": "杨同乐",
+          "gender": "male",
+          "zh": "好的。",
+          "pinyin": "Hǎo de.",
+          "vi": "Vâng."
+        },
+        {
+          "speaker": "胡医生",
+          "gender": "male",
+          "zh": "回家后再喝些热水。",
+          "pinyin": "Huí jiā hòu zài hē xiē rè shuǐ.",
+          "vi": "Sau khi về nhà nhớ uống thêm ít nước ấm nhé."
+        }
+      ]
+    }
+  ],
+  "grammar_notes": [
+    {
+      "note_type": "grammar",
+      "title_zh": "非主谓句",
+      "title_vi": "Câu phi chủ vị",
+      "explanation_vi": "Câu phi chủ vị là câu được cấu tạo bởi từ hoặc cụm từ, không phân biệt rõ chủ ngữ và vị ngữ, thường dùng trong văn nói.",
+      "examples": [
+        {
+          "zh": "下雨了。",
+          "pinyin": "Xià yǔ le.",
+          "vi": "Mưa rồi."
+        },
+        {
+          "zh": "下雪了。",
+          "pinyin": "Xià xuě le.",
+          "vi": "Tuyết rơi rồi."
+        },
+        {
+          "zh": "上课了。",
+          "pinyin": "Shàngkè le.",
+          "vi": "Vào học rồi."
+        },
+        {
+          "zh": "真漂亮！",
+          "pinyin": "Zhēn piàoliang!",
+          "vi": "Đẹp thật đấy!"
+        }
+      ]
+    },
+    {
+      "note_type": "grammar",
+      "title_zh": "语气助词“了（1）”",
+      "title_vi": "Trợ từ ngữ khí “了（1）”",
+      "explanation_vi": "Trợ từ ngữ khí “了（1）” đặt ở cuối câu hoặc chỗ ngắt quãng trong câu để biểu thị sự thay đổi hoặc xuất hiện tình huống mới. Khi trả lời phủ định, sử dụng phó từ “没” và lược bỏ “了” ở cuối câu.",
+      "examples": [
+        {
+          "zh": "下雨了。",
+          "pinyin": "Xià yǔ le.",
+          "vi": "Trời mưa rồi."
+        },
+        {
+          "zh": "十二点了，吃午饭吧。",
+          "pinyin": "Shí'èr diǎn le, chī wǔfàn ba.",
+          "vi": "Mười hai giờ rồi, ăn trưa thôi."
+        },
+        {
+          "zh": "弟弟起床了吗？— 没起床呢。",
+          "pinyin": "Dìdi qǐchuáng le ma? — Méi qǐchuáng ne.",
+          "vi": "Em trai thức dậy chưa? — Chưa thức dậy ạ."
+        }
+      ]
+    },
+    {
+      "note_type": "grammar",
+      "title_zh": "“太……了！”格式",
+      "title_vi": "Cấu trúc “太……了！”",
+      "explanation_vi": "Cấu trúc “太……了！” dùng để diễn đạt cảm thán về mức độ rất cao hoặc rất sâu sắc.",
+      "examples": [
+        {
+          "zh": "太冷了！",
+          "pinyin": "Tài lěng le!",
+          "vi": "Lạnh quá!"
+        },
+        {
+          "zh": "这个杯子太小了。",
+          "pinyin": "Zhège bēizi tài xiǎo le.",
+          "vi": "Cái cốc này nhỏ quá."
+        },
+        {
+          "zh": "我们今天太高兴了！",
+          "pinyin": "Wǒmen jīntiān tài gāoxìng le!",
+          "vi": "Hôm nay chúng tôi vui quá!"
+        }
+      ]
+    },
+    {
+      "note_type": "tip",
+      "title_zh": "“看看”的重叠式",
+      "title_vi": "Hình thức lặp lại của động từ “看”",
+      "explanation_vi": "“看看” là hình thức lặp của “看”, biểu thị hành động diễn ra trong khoảng thời gian ngắn (xem một chút, khám xem).",
+      "examples": [
+        {
+          "zh": "我看看。你觉得怎么样？",
+          "pinyin": "Wǒ kànkan. Nǐ juéde zěnmeyàng?",
+          "vi": "Để tôi khám xem. Anh cảm thấy thế nào?"
+        }
+      ]
+    },
+    {
+      "note_type": "tip",
+      "title_zh": "喝热水",
+      "title_vi": "Thói quen uống nước ấm của người Trung Quốc",
+      "explanation_vi": "Người Trung Quốc thích uống nước ấm vì cho rằng uống nước ấm tốt cho sức khoẻ hơn, đặc biệt thường khuyên uống nước ấm khi bị ốm.",
+      "examples": [
+        {
+          "zh": "回家后再喝些热水。",
+          "pinyin": "Huí jiā hòu zài hē xiē rè shuǐ.",
+          "vi": "Sau khi về nhà nhớ uống thêm ít nước ấm nhé."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "外边正在下___，太冷了！",
+        "pinyin": "Wàibian zhèngzài xià ___, tài lěng le!",
+        "options": [
+          "雪",
+          "看",
+          "怎么样",
+          "了"
+        ],
+        "answer": "雪",
+        "explanation_vi": "“下雪” nghĩa là tuyết rơi, phù hợp với ngữ cảnh trời rất lạnh."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "外边正在下雪，___冷了！",
+        "pinyin": "Wàibian zhèngzài xià xuě, ___ lěng le!",
+        "options": [
+          "太",
+          "看",
+          "怎么样",
+          "雪"
+        ],
+        "answer": "太",
+        "explanation_vi": "Cấu trúc cảm thán “太……了！” biểu thị mức độ rất cao (lạnh quá!)."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "他去公司工作___。",
+        "pinyin": "Tā qù gōngsī gōngzuò ___.",
+        "options": [
+          "了",
+          "太",
+          "看",
+          "怎么样"
+        ],
+        "answer": "了",
+        "explanation_vi": "Trợ từ ngữ khí “了” đặt cuối câu chỉ sự thay đổi trạng thái (anh ấy đã đi công ty làm việc rồi)."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền từ thích hợp (怎么样 / 太 / 看) vào chỗ trống:",
+        "prompt_zh": "医生：你觉得___？ 杨同乐：我很冷。",
+        "pinyin": "Yīshēng: Nǐ juéde ___? Yáng Tónglè: Wǒ hěn lěng.",
+        "options": [],
+        "answer": "怎么样",
+        "explanation_vi": "“怎么样” dùng để hỏi tình trạng, cảm giác (Anh cảm thấy thế nào?)."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền từ thích hợp (看 / 下 / 喝) vào chỗ trống:",
+        "prompt_zh": "王一雪：你昨天去医院___病了吗？ 杨同乐：没有，我今天去。",
+        "pinyin": "Wáng Yīxuě: Nǐ zuótiān qù yīyuàn ___ bìng le ma? Yáng Tónglè: Méiyǒu, wǒ jīntiān qù.",
+        "options": [],
+        "answer": "看",
+        "explanation_vi": "“看病” nghĩa là đi khám bệnh."
+      }
+    }
+  ]
+}

@@ -1,0 +1,515 @@
+{
+  "lesson_no": 10,
+  "title_zh": "这儿的苹果真便宜！",
+  "title_pinyin": "Zhèr de píngguǒ zhēn piányi!",
+  "title_vi": "Táo ở đây rẻ thật!",
+  "objectives": [
+    "Có thể nghe hiểu, đọc hiểu và trao đổi đơn giản về giá cả hàng hoá.",
+    "Nắm vững cách sử dụng của câu vị ngữ tính từ.",
+    "Nắm vững cách dùng của đại từ nghi vấn “怎么样”.",
+    "Nhận biết được đồng Nhân dân tệ."
+  ],
+  "vocab": [
+    {
+      "text_no": 1,
+      "hanzi": "杯子",
+      "pinyin": "bēizi",
+      "pos": "dt.",
+      "meaning_vi": "cốc, ly",
+      "han_viet": "Bôi tử",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "售货员",
+      "pinyin": "shòuhuòyuán",
+      "pos": "dt.",
+      "meaning_vi": "nhân viên bán hàng",
+      "han_viet": "Thụ hóa viên",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "这边",
+      "pinyin": "zhèbiān",
+      "pos": "đt.",
+      "meaning_vi": "bên này, phía này",
+      "han_viet": "Giá biên",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "钱",
+      "pinyin": "qián",
+      "pos": "dt.",
+      "meaning_vi": "tiền",
+      "han_viet": "Tiền",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "这些",
+      "pinyin": "zhèxiē",
+      "pos": "đt.",
+      "meaning_vi": "những cái này",
+      "han_viet": "Giá ta",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "块",
+      "pinyin": "kuài",
+      "pos": "lượng.",
+      "meaning_vi": "đồng (đơn vị tiền tệ)",
+      "han_viet": "Khối",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "那些",
+      "pinyin": "nàxiē",
+      "pos": "đt.",
+      "meaning_vi": "những cái kia",
+      "han_viet": "Na ta",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "这儿",
+      "pinyin": "zhèr",
+      "pos": "đt.",
+      "meaning_vi": "ở đây, chỗ này",
+      "han_viet": "Giá nhi",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "水果",
+      "pinyin": "shuǐguǒ",
+      "pos": "dt.",
+      "meaning_vi": "hoa quả, trái cây",
+      "han_viet": "Thủy quả",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "少",
+      "pinyin": "shǎo",
+      "pos": "tt.",
+      "meaning_vi": "ít",
+      "han_viet": "Thiểu",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "斤",
+      "pinyin": "jīn",
+      "pos": "lượng.",
+      "meaning_vi": "cân (đơn vị đo lường của Trung Quốc, 1 cân bằng 0,5 kg)",
+      "han_viet": "Cân",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "苹果",
+      "pinyin": "píngguǒ",
+      "pos": "dt.",
+      "meaning_vi": "táo",
+      "han_viet": "Bình quả",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "便宜",
+      "pinyin": "piányi",
+      "pos": "tt.",
+      "meaning_vi": "rẻ",
+      "han_viet": "Tiện nghi",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "商店",
+      "pinyin": "shāngdiàn",
+      "pos": "dt.",
+      "meaning_vi": "cửa hàng",
+      "han_viet": "Thương điếm",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "衣服",
+      "pinyin": "yīfu",
+      "pos": "dt.",
+      "meaning_vi": "quần áo",
+      "han_viet": "Y phục",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "件",
+      "pinyin": "jiàn",
+      "pos": "lượng.",
+      "meaning_vi": "chiếc, cái (dùng cho quần áo)",
+      "han_viet": "Kiện",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "元",
+      "pinyin": "yuán",
+      "pos": "lượng.",
+      "meaning_vi": "đồng (nhân dân tệ)",
+      "han_viet": "Nguyên",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "怎么样",
+      "pinyin": "zěnmeyàng",
+      "pos": "đt.",
+      "meaning_vi": "thế nào, như thế nào",
+      "han_viet": "Chẩm ma dạng",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "贵",
+      "pinyin": "guì",
+      "pos": "tt.",
+      "meaning_vi": "đắt",
+      "han_viet": "Quý",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "穿",
+      "pinyin": "chuān",
+      "pos": "đgt.",
+      "meaning_vi": "mặc",
+      "han_viet": "Xuyên",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "女",
+      "pinyin": "nǚ",
+      "pos": "tt.",
+      "meaning_vi": "nữ, con gái",
+      "han_viet": "Nữ",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "男",
+      "pinyin": "nán",
+      "pos": "tt.",
+      "meaning_vi": "nam, con trai",
+      "han_viet": "Nam",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "那儿",
+      "pinyin": "nàr",
+      "pos": "đt.",
+      "meaning_vi": "ở kia, chỗ đó",
+      "han_viet": "Na nhi",
+      "is_proper_noun": false
+    }
+  ],
+  "dialogues": [
+    {
+      "text_no": 1,
+      "context_zh": "在一家小店，王一雪在买杯子。",
+      "context_vi": "Vương Nhất Tuyết mua cốc ở một cửa hàng nhỏ.",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "请问，有杯子吗？",
+          "pinyin": "Qǐngwèn, yǒu bēizi ma?",
+          "vi": "Xin hỏi, ở đây có bán cốc không?"
+        },
+        {
+          "speaker": "售货员",
+          "gender": "female",
+          "zh": "有，杯子在这边。",
+          "pinyin": "Yǒu, bēizi zài zhèbiān.",
+          "vi": "Có ạ, cốc ở phía bên này."
+        },
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "多少钱一个？",
+          "pinyin": "Duōshao qián yí gè?",
+          "vi": "Bao nhiêu tiền một chiếc vậy?"
+        },
+        {
+          "speaker": "售货员",
+          "gender": "female",
+          "zh": "这些五块钱一个，那些十块钱一个。",
+          "pinyin": "Zhèxiē wǔ kuài qián yí gè, nàxiē shí kuài qián yí gè.",
+          "vi": "Những chiếc này 5 đồng một chiếc, còn những chiếc kia 10 đồng một chiếc."
+        },
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "我买这个吧。",
+          "pinyin": "Wǒ mǎi zhège ba.",
+          "vi": "Tôi lấy chiếc này."
+        }
+      ]
+    },
+    {
+      "text_no": 2,
+      "context_zh": "在菜市场，王一雪在买水果。",
+      "context_vi": "Vương Nhất Tuyết đang mua hoa quả ở chợ.",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "这儿的水果真不少！",
+          "pinyin": "Zhèr de shuǐguǒ zhēn bù shǎo!",
+          "vi": "Hoa quả ở đây nhiều nhỉ!"
+        },
+        {
+          "speaker": "售货员",
+          "gender": "male",
+          "zh": "您想买什么？",
+          "pinyin": "Nín xiǎng mǎi shénme?",
+          "vi": "Chị muốn mua gì?"
+        },
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "我想买两斤苹果。",
+          "pinyin": "Wǒ xiǎng mǎi liǎng jīn píngguǒ.",
+          "vi": "Tôi muốn mua hai cân táo."
+        },
+        {
+          "speaker": "售货员",
+          "gender": "male",
+          "zh": "苹果三块五一斤。这些七块二，七块钱吧。",
+          "pinyin": "Píngguǒ sān kuài wǔ yì jīn. Zhèxiē qī kuài èr, qī kuài qián ba.",
+          "vi": "Táo 3 đồng rưỡi một cân. Chỗ này 7,2 đồng, lấy chị 7 đồng nhé."
+        },
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "好的，这儿的苹果真便宜！",
+          "pinyin": "Hǎo de, zhèr de píngguǒ zhēn piányi!",
+          "vi": "Vâng, táo ở đây rẻ thật!"
+        }
+      ]
+    },
+    {
+      "text_no": 3,
+      "context_zh": "在商场里，刘明和王一雪在给孩子买衣服。",
+      "context_vi": "Lưu Minh và Vương Nhất Tuyết đang mua quần áo cho các con trong trung tâm thương mại.",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "这家商店衣服真多！这件一百元，怎么样？",
+          "pinyin": "Zhè jiā shāngdiàn yīfu zhēn duō! Zhè jiàn yìbǎi yuán, zěnmeyàng?",
+          "vi": "Cửa hàng này nhiều quần áo thật đấy! Chiếc này 100 đồng, anh thấy thế nào?"
+        },
+        {
+          "speaker": "刘明",
+          "gender": "male",
+          "zh": "好看，也不贵。",
+          "pinyin": "Hǎokàn, yě bú guì.",
+          "vi": "Đẹp đấy, mà cũng không đắt."
+        },
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "小雪能穿，买一件吧。",
+          "pinyin": "Xiǎoxuě néng chuān, mǎi yí jiàn ba.",
+          "vi": "Tiểu Tuyết mặc được đấy, mua một chiếc nhé."
+        },
+        {
+          "speaker": "刘明",
+          "gender": "male",
+          "zh": "好的。小明能穿吗？",
+          "pinyin": "Hǎo de. Xiǎomíng néng chuān ma?",
+          "vi": "Ừ. Tiểu Minh có mặc được không?"
+        },
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "不能。这些是女孩子穿的衣服，男孩子的衣服在那儿。",
+          "pinyin": "Bù néng. Zhèxiē shì nǚ háizi chuān de yīfu, nán háizi de yīfu zài nàr.",
+          "vi": "Không được đâu. Những cái này là quần áo dành cho bé gái. Quần áo dành cho bé trai ở đằng kia cơ."
+        },
+        {
+          "speaker": "刘明",
+          "gender": "male",
+          "zh": "好的。",
+          "pinyin": "Hǎo de.",
+          "vi": "Ừ nhỉ."
+        }
+      ]
+    }
+  ],
+  "grammar_notes": [
+    {
+      "note_type": "grammar",
+      "title_zh": "钱数的表达",
+      "title_vi": "Cách diễn đạt số tiền",
+      "explanation_vi": "Đơn vị tiền tệ của Trung Quốc được gọi là Nhân dân tệ (RMB). Các đơn vị xếp từ lớn đến nhỏ là “元” (đồng), “角” (hào) và “分” (xu); trong văn nói lần lượt gọi là “块”, “毛” và “分”. Trật tự diễn đạt là: 元/块 → 角/毛 → 分.",
+      "examples": [
+        {
+          "zh": "三块二",
+          "pinyin": "sān kuài èr",
+          "vi": "3,2 tệ (3 đồng 2 hào)"
+        },
+        {
+          "zh": "六块零两分",
+          "pinyin": "liù kuài líng liǎng fēn",
+          "vi": "6,02 tệ (6 đồng lẻ 2 xu)"
+        },
+        {
+          "zh": "二百零二块两毛",
+          "pinyin": "èrbǎi líng èr kuài liǎng máo",
+          "vi": "202,2 tệ"
+        }
+      ]
+    },
+    {
+      "note_type": "grammar",
+      "title_zh": "形容词谓语句",
+      "title_vi": "Câu vị ngữ tính từ",
+      "explanation_vi": "Tính từ có thể trực tiếp làm vị ngữ trong câu (không cần động từ “是”). Trước tính từ có thể thêm phó từ chỉ mức độ (như “很”, “真”, “非常”) hoặc phó từ phủ định (“不”).",
+      "examples": [
+        {
+          "zh": "这儿的水果真不少！",
+          "pinyin": "Zhèr de shuǐguǒ zhēn bù shǎo!",
+          "vi": "Hoa quả ở đây thật không ít (rất nhiều)!"
+        },
+        {
+          "zh": "我的房间不大。",
+          "pinyin": "Wǒ de fángjiān bú dà.",
+          "vi": "Phòng của tôi không lớn."
+        },
+        {
+          "zh": "那个苹果好吃。",
+          "pinyin": "Nàge píngguǒ hǎochī.",
+          "vi": "Quả táo kia ngon."
+        }
+      ]
+    },
+    {
+      "note_type": "grammar",
+      "title_zh": "疑问代词“怎么样”",
+      "title_vi": "Đại từ nghi vấn “怎么样”",
+      "explanation_vi": "Đại từ nghi vấn “怎么样” được dùng để hỏi ý kiến hoặc hỏi thăm về tình hình, chất lượng... Cấu trúc cơ bản: ……怎么样？",
+      "examples": [
+        {
+          "zh": "这个杯子怎么样？",
+          "pinyin": "Zhège bēizi zěnmeyàng?",
+          "vi": "Chiếc cốc này thế nào?"
+        },
+        {
+          "zh": "这本书怎么样？",
+          "pinyin": "Zhè běn shū zěnmeyàng?",
+          "vi": "Quyển sách này thế nào?"
+        },
+        {
+          "zh": "这个菜怎么样？",
+          "pinyin": "Zhège cài zěnmeyàng?",
+          "vi": "Món ăn này thế nào?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "请问，这本书___钱？",
+        "pinyin": "Qǐngwèn, zhè běn shū ___ qián?",
+        "options": [
+          "多少",
+          "怎么样",
+          "这些",
+          "块"
+        ],
+        "answer": "多少",
+        "explanation_vi": "“多少钱？” dùng để hỏi giá cả (bao nhiêu tiền)."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "安妮：这件衣服___？白家月：很好看。",
+        "pinyin": "Ānnī: Zhè jiàn yīfu ___? Bái Jiāyuè: Hěn hǎokàn.",
+        "options": [
+          "多少",
+          "怎么样",
+          "杯子",
+          "这些"
+        ],
+        "answer": "怎么样",
+        "explanation_vi": "“怎么样” dùng để hỏi ý kiến, đánh giá về chiếc áo."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "售货员：___苹果很好吃，你买一些吧。王一雪：好的，我买五个。",
+        "pinyin": "Shòuhuòyuán: ___ píngguǒ hěn hǎochī, nǐ mǎi yìxiē ba.",
+        "options": [
+          "这些",
+          "块",
+          "杯子",
+          "多少"
+        ],
+        "answer": "这些",
+        "explanation_vi": "“这些苹果” nghĩa là những quả táo này."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Cách đọc đúng của số tiền 6.02元 trong văn nói là gì?",
+        "prompt_zh": "6.02元",
+        "pinyin": "",
+        "options": [
+          "六块二分",
+          "六块零两分",
+          "六块两毛",
+          "六元二"
+        ],
+        "answer": "六块零两分",
+        "explanation_vi": "6.02元 khuyết hàng hào (角/毛) nên đọc thêm “零” và dùng “两” trước “分”: 六块零两分."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền danh từ thích hợp (Chiếc cốc này không rẻ, 65 đồng một chiếc):",
+        "prompt_zh": "这个___不便宜，六十五块钱一个。",
+        "pinyin": "Zhège ___ bù piányi, liùshíwǔ kuài qián yí gè.",
+        "options": [],
+        "answer": "杯子",
+        "explanation_vi": "Lượng từ “个” ở đây đi với “杯子” (cốc/ly)."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền lượng từ tiền tệ trong văn nói (65 đồng một chiếc):",
+        "prompt_zh": "这个杯子不便宜，六十五___钱一个。",
+        "pinyin": "Zhège bēizi bù piányi, liùshíwǔ ___ qián yí gè.",
+        "options": [],
+        "answer": "块",
+        "explanation_vi": "Trong văn nói, “块” đi trước “钱” để chỉ đồng Nhân dân tệ."
+      }
+    }
+  ]
+}

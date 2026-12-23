@@ -1,0 +1,30 @@
+# Secrets & Environment
+.env
+updater_config.json
+
+# Portable build output
+dist_portable/
+python_portable/
+
+# Python virtual environments & bytecode
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Raw PDFs (copyright / large binary files)
+data/raw_pdfs/
+
+# Local SQLite database (personal SRS progress stays local)
+data/hsk_trainer.db
+data/hsk_trainer.db-wal
+data/hsk_trainer.db-shm
+
+# Generated offline MP3 audio cache (regenerated via gen_audio.py)
+data/audio_cache/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.log

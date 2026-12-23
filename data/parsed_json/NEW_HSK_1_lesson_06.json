@@ -1,0 +1,511 @@
+{
+  "lesson_no": 6,
+  "title_zh": "你的手机号是多少？",
+  "title_pinyin": "Nǐ de shǒujīhào shì duōshao?",
+  "title_vi": "Số điện thoại di động của bạn là bao nhiêu?",
+  "objectives": [
+    "Có thể nghe hiểu số điện thoại di động và sử dụng chúng để gọi điện.",
+    "Có thể nghe hiểu và sử dụng được hai hoặc nhiều cụm động từ để diễn đạt mục đích hoặc cách thức của hành động.",
+    "Nắm vững cách dùng của động từ năng nguyện “想”.",
+    "Nắm vững cách dùng của đại từ nghi vấn “怎么” để hỏi về phương thức thực hiện hành động."
+  ],
+  "vocab": [
+    {
+      "text_no": 1,
+      "hanzi": "手机",
+      "pinyin": "shǒujī",
+      "pos": "dt.",
+      "meaning_vi": "điện thoại di động",
+      "han_viet": "Thủ cơ",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "电话",
+      "pinyin": "diànhuà",
+      "pos": "dt.",
+      "meaning_vi": "điện thoại (máy cố định)",
+      "han_viet": "Điện thoại",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "号",
+      "pinyin": "hào",
+      "pos": "dt.",
+      "meaning_vi": "số",
+      "han_viet": "Hiệu",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "明天",
+      "pinyin": "míngtiān",
+      "pos": "dt.",
+      "meaning_vi": "ngày mai",
+      "han_viet": "Minh thiên",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "去",
+      "pinyin": "qù",
+      "pos": "đgt.",
+      "meaning_vi": "đi",
+      "han_viet": "Khứ",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "哪儿",
+      "pinyin": "nǎr",
+      "pos": "đt.",
+      "meaning_vi": "đâu, chỗ nào, nơi nào",
+      "han_viet": "Na nhi",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "pos": "đtnn.",
+      "meaning_vi": "muốn",
+      "han_viet": "Tưởng",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "超市",
+      "pinyin": "chāoshì",
+      "pos": "dt.",
+      "meaning_vi": "siêu thị",
+      "han_viet": "Siêu thị",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "买",
+      "pinyin": "mǎi",
+      "pos": "đgt.",
+      "meaning_vi": "mua",
+      "han_viet": "Mãi",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "东西",
+      "pinyin": "dōngxi",
+      "pos": "dt.",
+      "meaning_vi": "đồ, đồ đạc",
+      "han_viet": "Đông tây",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "些",
+      "pinyin": "xiē",
+      "pos": "lượng.",
+      "meaning_vi": "một ít, một vài",
+      "han_viet": "Ta",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "牛奶",
+      "pinyin": "niúnǎi",
+      "pos": "dt.",
+      "meaning_vi": "sữa (bò)",
+      "han_viet": "Ngưu nãi",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "pos": "đgt.",
+      "meaning_vi": "ăn",
+      "han_viet": "Ngật",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "晚饭",
+      "pinyin": "wǎnfàn",
+      "pos": "dt.",
+      "meaning_vi": "bữa tối",
+      "han_viet": "Vãn phạn",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "那边",
+      "pinyin": "nàbiān",
+      "pos": "đt.",
+      "meaning_vi": "bên kia, chỗ đó",
+      "han_viet": "Na biên",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "包子",
+      "pinyin": "bāozi",
+      "pos": "dt.",
+      "meaning_vi": "bánh bao (có nhân)",
+      "han_viet": "Bao tử",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "非常",
+      "pinyin": "fēicháng",
+      "pos": "phó.",
+      "meaning_vi": "rất, vô cùng, cực kỳ",
+      "han_viet": "Phi thường",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "好吃",
+      "pinyin": "hǎochī",
+      "pos": "tt.",
+      "meaning_vi": "ngon",
+      "han_viet": "Hảo ngật",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "米饭",
+      "pinyin": "mǐfàn",
+      "pos": "dt.",
+      "meaning_vi": "cơm (cơm trắng)",
+      "han_viet": "Mễ phạn",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "pos": "đt.",
+      "meaning_vi": "thế nào, bằng cách nào, như thế nào",
+      "han_viet": "Chẩm ma",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "坐",
+      "pinyin": "zuò",
+      "pos": "đgt.",
+      "meaning_vi": "ngồi, đi (xe, tàu...)",
+      "han_viet": "Tọa",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "出租车",
+      "pinyin": "chūzūchē",
+      "pos": "dt.",
+      "meaning_vi": "xe taxi",
+      "han_viet": "Xuất tô xa",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "西安饭店",
+      "pinyin": "Xī'ān Fàndiàn",
+      "pos": "专名",
+      "meaning_vi": "nhà hàng Tây An",
+      "han_viet": "Tây An Phạn Điếm",
+      "is_proper_noun": true
+    }
+  ],
+  "dialogues": [
+    {
+      "text_no": 1,
+      "context_zh": "在校园里，李文向白家月要手机号。",
+      "context_vi": "Lý Văn đang hỏi xin số điện thoại di động của Bạch Gia Nguyệt trong khuôn viên trường.",
+      "lines": [
+        {
+          "speaker": "李文",
+          "gender": "male",
+          "zh": "家月，你的手机号是多少？",
+          "pinyin": "Jiāyuè, nǐ de shǒujīhào shì duōshao?",
+          "vi": "Gia Nguyệt, số điện thoại di động của bạn là bao nhiêu?"
+        },
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "我的手机号是+33 601493190。",
+          "pinyin": "Wǒ de shǒujīhào shì sān sān liù líng yāo sì jiǔ sān yāo jiǔ líng.",
+          "vi": "Số điện thoại di động của mình là +33 601493190."
+        },
+        {
+          "speaker": "李文",
+          "gender": "male",
+          "zh": "我的手机号是+86 13552721160。",
+          "pinyin": "Wǒ de shǒujīhào shì bā liù yāo sān wǔ wǔ èr qī èr yāo yāo liù líng.",
+          "vi": "Số của mình là +86 13552721160."
+        },
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "好的。",
+          "pinyin": "Hǎo de.",
+          "vi": "Ừ."
+        }
+      ]
+    },
+    {
+      "text_no": 2,
+      "context_zh": "在教室里，下课后，白家月和陈天中在聊天儿。",
+      "context_vi": "Bạch Gia Nguyệt và Trần Thiên Trung đang trò chuyện trong lớp sau khi tan học.",
+      "lines": [
+        {
+          "speaker": "陈天中",
+          "gender": "male",
+          "zh": "家月，明天你去哪儿？",
+          "pinyin": "Jiāyuè, míngtiān nǐ qù nǎr?",
+          "vi": "Gia Nguyệt, ngày mai bạn đi đâu?"
+        },
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "我想去超市买东西。",
+          "pinyin": "Wǒ xiǎng qù chāoshì mǎi dōngxi.",
+          "vi": "Mình muốn đi siêu thị mua đồ."
+        },
+        {
+          "speaker": "陈天中",
+          "gender": "male",
+          "zh": "你去超市买什么？",
+          "pinyin": "Nǐ qù chāoshì mǎi shénme?",
+          "vi": "Bạn đi siêu thị mua gì vậy?"
+        },
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "我想买些牛奶。",
+          "pinyin": "Wǒ xiǎng mǎi xiē niúnǎi.",
+          "vi": "Mình muốn mua ít sữa."
+        }
+      ]
+    },
+    {
+      "text_no": 3,
+      "context_zh": "在家里，王一雪全家在讨论周末晚餐安排。",
+      "context_vi": "Gia đình Vương Nhất Tuyết đang bàn về kế hoạch cho bữa tối cuối tuần ở trong nhà.",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "星期天我们去哪儿吃晚饭？",
+          "pinyin": "Xīngqītiān wǒmen qù nǎr chī wǎnfàn?",
+          "vi": "Chủ nhật này nhà mình đi đâu ăn tối nhỉ?"
+        },
+        {
+          "speaker": "刘明",
+          "gender": "male",
+          "zh": "我还想去西安饭店。",
+          "pinyin": "Wǒ hái xiǎng qù Xī'ān Fàndiàn.",
+          "vi": "Bố vẫn muốn đến nhà hàng Tây An."
+        },
+        {
+          "speaker": "刘小雪",
+          "gender": "female",
+          "zh": "那边的包子非常好吃，我想吃包子。",
+          "pinyin": "Nàbiān de bāozi fēicháng hǎochī, wǒ xiǎng chī bāozi.",
+          "vi": "Bánh bao ở đó rất ngon, con muốn ăn bánh bao."
+        },
+        {
+          "speaker": "刘小明",
+          "gender": "male",
+          "zh": "妈妈，我想吃米饭，不想吃包子。",
+          "pinyin": "Māma, wǒ xiǎng chī mǐfàn, bù xiǎng chī bāozi.",
+          "vi": "Mẹ ơi, con muốn ăn cơm, không muốn ăn bánh bao đâu."
+        },
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "好的。我们怎么去？",
+          "pinyin": "Hǎo de. Wǒmen zěnme qù?",
+          "vi": "Được thôi. Chúng ta đi thế nào nhỉ?"
+        },
+        {
+          "speaker": "刘明",
+          "gender": "male",
+          "zh": "坐出租车去。",
+          "pinyin": "Zuò chūzūchē qù.",
+          "vi": "Đi taxi nhé."
+        }
+      ]
+    }
+  ],
+  "grammar_notes": [
+    {
+      "note_type": "tip",
+      "title_zh": "用“电话”指代“手机”",
+      "title_vi": "Dùng “电话” thay cho “手机”",
+      "explanation_vi": "Hiện nay, đôi khi người ta cũng dùng từ “电话” (điện thoại) để thay cho “手机” (điện thoại di động).",
+      "examples": []
+    },
+    {
+      "note_type": "tip",
+      "title_zh": "手机号的读法",
+      "title_vi": "Cách đọc số điện thoại di động",
+      "explanation_vi": "Số điện thoại di động cần đọc từng chữ số một. Riêng số “1” phải đọc là “yāo”.",
+      "examples": [
+        {
+          "zh": "我的手机号是+86 13552721160。",
+          "pinyin": "Wǒ de shǒujīhào shì bā liù yāo sān wǔ wǔ èr qī èr yāo yāo liù líng.",
+          "vi": "Số điện thoại di động của tôi là +86 13552721160."
+        }
+      ]
+    },
+    {
+      "note_type": "grammar",
+      "title_zh": "能愿动词“想”",
+      "title_vi": "Động từ năng nguyện “想”",
+      "explanation_vi": "Động từ năng nguyện “想” đặt trước động từ, dùng để biểu thị mong muốn hoặc dự định. Dạng phủ định là “不想”.",
+      "examples": [
+        {
+          "zh": "我想去超市。",
+          "pinyin": "Wǒ xiǎng qù chāoshì.",
+          "vi": "Tôi muốn đi siêu thị."
+        },
+        {
+          "zh": "我哥哥不想休息。",
+          "pinyin": "Wǒ gēge bù xiǎng xiūxi.",
+          "vi": "Anh trai tôi không muốn nghỉ ngơi."
+        }
+      ]
+    },
+    {
+      "note_type": "grammar",
+      "title_zh": "连动句（1）",
+      "title_vi": "Câu liên động (1)",
+      "explanation_vi": "Câu liên động là câu mà vị ngữ do hai hoặc nhiều hơn hai cụm động từ tạo nên. Câu liên động thường có hai ý nghĩa: (1) Chỉ mục đích của hành động; (2) Chỉ phương thức của hành động.",
+      "examples": [
+        {
+          "zh": "我想去超市买东西。",
+          "pinyin": "Wǒ xiǎng qù chāoshì mǎi dōngxi.",
+          "vi": "Tôi muốn đi siêu thị mua đồ."
+        },
+        {
+          "zh": "我们去西安饭店吃晚饭。",
+          "pinyin": "Wǒmen qù Xī'ān Fàndiàn chī wǎnfàn.",
+          "vi": "Chúng tôi đến nhà hàng Tây An ăn tối."
+        },
+        {
+          "zh": "我们坐出租车去西安饭店。",
+          "pinyin": "Wǒmen zuò chūzūchē qù Xī'ān Fàndiàn.",
+          "vi": "Chúng tôi đi taxi đến nhà hàng Tây An."
+        },
+        {
+          "zh": "她坐出租车去超市。",
+          "pinyin": "Tā zuò chūzūchē qù chāoshì.",
+          "vi": "Cô ấy đi taxi đến siêu thị."
+        }
+      ]
+    },
+    {
+      "note_type": "grammar",
+      "title_zh": "疑问代词“怎么”",
+      "title_vi": "Đại từ nghi vấn “怎么”",
+      "explanation_vi": "Đại từ nghi vấn “怎么” đặt trước động từ, để hỏi về phương thức thực hiện hành động.",
+      "examples": [
+        {
+          "zh": "我们怎么去？",
+          "pinyin": "Wǒmen zěnme qù?",
+          "vi": "Chúng ta đi thế nào?"
+        },
+        {
+          "zh": "她怎么去超市？",
+          "pinyin": "Tā zěnme qù chāoshì?",
+          "vi": "Cô ấy đi siêu thị bằng cách nào?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "我们___出租车去西安饭店吃晚饭。",
+        "pinyin": "Wǒmen ___ chūzūchē qù Xī'ān Fàndiàn chī wǎnfàn.",
+        "options": [
+          "去",
+          "坐",
+          "买",
+          "吃"
+        ],
+        "answer": "坐",
+        "explanation_vi": "“坐出租车” có nghĩa là đi xe taxi, dùng trong câu liên động chỉ phương thức."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "老师：你的手机号是___？学生：我的手机号是13126975002。",
+        "pinyin": "Lǎoshī: Nǐ de shǒujīhào shì ___? Xuésheng: Wǒ de shǒujīhào shì 13126975002.",
+        "options": [
+          "什么",
+          "哪儿",
+          "多少",
+          "怎么"
+        ],
+        "answer": "多少",
+        "explanation_vi": "Khi hỏi số điện thoại, dùng đại từ nghi vấn “多少” (bao nhiêu)."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn đáp án đúng để hỏi về phương thức di chuyển:",
+        "prompt_zh": "我们___去西安饭店？",
+        "pinyin": "Wǒmen ___ qù Xī'ān Fàndiàn?",
+        "options": [
+          "怎么",
+          "哪儿",
+          "多少",
+          "什么"
+        ],
+        "answer": "怎么",
+        "explanation_vi": "Đại từ nghi vấn “怎么” đặt trước động từ “去” để hỏi đi bằng phương tiện/cách nào."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền động từ thích hợp vào chỗ trống để hoàn thành câu (Tôi muốn đi siêu thị mua sữa):",
+        "prompt_zh": "我想去超市___牛奶。",
+        "pinyin": "Wǒ xiǎng qù chāoshì ___ niúnǎi.",
+        "options": [],
+        "answer": "买",
+        "explanation_vi": "“买牛奶” là mua sữa, tạo thành câu liên động chỉ mục đích."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền từ thích hợp vào chỗ trống (Mẹ: Con muốn ăn gì? Con: Con muốn ăn cơm):",
+        "prompt_zh": "妈妈：你想吃什么？孩子：我想吃___。",
+        "pinyin": "Māma: Nǐ xiǎng chī shénme? Háizi: Wǒ xiǎng chī ___.",
+        "options": [],
+        "answer": "米饭",
+        "explanation_vi": "“米饭” (mǐfàn) có nghĩa là cơm trắng."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền tính từ thích hợp vào chỗ trống (Những chiếc bánh bao này rất ngon):",
+        "prompt_zh": "这些包子非常___。",
+        "pinyin": "Zhèxiē bāozi fēicháng ___.",
+        "options": [],
+        "answer": "好吃",
+        "explanation_vi": "“非常好吃” nghĩa là rất ngon."
+      }
+    }
+  ]
+}

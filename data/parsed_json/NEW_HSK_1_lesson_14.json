@@ -1,0 +1,573 @@
+{
+  "lesson_no": 14,
+  "title_zh": "我看了一个电影",
+  "title_pinyin": "Wǒ kànle yí gè diànyǐng",
+  "title_vi": "Mình đã xem một bộ phim",
+  "objectives": [
+    "Có thể nghe hiểu và sử dụng được trợ từ động thái “了（2）” để biểu thị hành động đã xảy ra hoặc đã hoàn thành.",
+    "Nắm vững cách dùng của phó từ chỉ phạm vi “都”.",
+    "Nắm vững cách dùng cơ bản của một số từ li hợp.",
+    "Hiểu và có thể miêu tả được tình hình học tập."
+  ],
+  "vocab": [
+    {
+      "text_no": 1,
+      "hanzi": "上",
+      "pinyin": "shàng",
+      "pos": "đgt.",
+      "meaning_vi": "lên (xe, tàu...)",
+      "han_viet": "Thượng",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "火车",
+      "pinyin": "huǒchē",
+      "pos": "dt.",
+      "meaning_vi": "tàu, tàu hoả, xe lửa",
+      "han_viet": "Hỏa xa",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "中午",
+      "pinyin": "zhōngwǔ",
+      "pos": "dt.",
+      "meaning_vi": "buổi trưa",
+      "han_viet": "Trung ngọ",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "开",
+      "pinyin": "kāi",
+      "pos": "đgt.",
+      "meaning_vi": "lái, chạy, khởi hành (phương tiện giao thông)",
+      "han_viet": "Khai",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "有些",
+      "pinyin": "yǒuxiē",
+      "pos": "đt.",
+      "meaning_vi": "có một số, có một vài",
+      "han_viet": "Hữu ta",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "有的",
+      "pinyin": "yǒude",
+      "pos": "đt.",
+      "meaning_vi": "có người, có cái",
+      "han_viet": "Hữu đích",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "了",
+      "pinyin": "le",
+      "pos": "trợ.",
+      "meaning_vi": "dùng sau động từ chỉ sự hoàn thành của động tác",
+      "han_viet": "Liễu",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "写",
+      "pinyin": "xiě",
+      "pos": "đgt.",
+      "meaning_vi": "viết",
+      "han_viet": "Tả",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "pos": "phó.",
+      "meaning_vi": "đều",
+      "han_viet": "Đô",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "听见",
+      "pinyin": "tīngjiàn",
+      "pos": "đgt.",
+      "meaning_vi": "nghe thấy",
+      "han_viet": "Thính kiến",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "不要",
+      "pinyin": "búyào",
+      "pos": "phó.",
+      "meaning_vi": "đừng, không được",
+      "han_viet": "Bất yếu",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "说话",
+      "pinyin": "shuōhuà",
+      "pos": "đgt.",
+      "meaning_vi": "nói chuyện",
+      "han_viet": "Thuyết thoại",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "听",
+      "pinyin": "tīng",
+      "pos": "đgt.",
+      "meaning_vi": "nghe",
+      "han_viet": "Thính",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "哪些",
+      "pinyin": "nǎxiē",
+      "pos": "đt.",
+      "meaning_vi": "những... nào",
+      "han_viet": "Na ta",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "字",
+      "pinyin": "zì",
+      "pos": "dt.",
+      "meaning_vi": "chữ",
+      "han_viet": "Tự",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "汉语",
+      "pinyin": "Hànyǔ",
+      "pos": "专名",
+      "meaning_vi": "tiếng Trung Quốc, tiếng Hán",
+      "han_viet": "Hán ngữ",
+      "is_proper_noun": true
+    },
+    {
+      "text_no": 2,
+      "hanzi": "汉字",
+      "pinyin": "Hànzì",
+      "pos": "专名",
+      "meaning_vi": "chữ Hán",
+      "han_viet": "Hán tự",
+      "is_proper_noun": true
+    },
+    {
+      "text_no": 3,
+      "hanzi": "明年",
+      "pinyin": "míngnián",
+      "pos": "dt.",
+      "meaning_vi": "sang năm, năm tới",
+      "han_viet": "Minh niên",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "上",
+      "pinyin": "shàng",
+      "pos": "đgt.",
+      "meaning_vi": "lên, bắt đầu (làm gì đó vào thời gian cố định)",
+      "han_viet": "Thượng",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "中学",
+      "pinyin": "zhōngxué",
+      "pos": "dt.",
+      "meaning_vi": "trường trung học, trung học",
+      "han_viet": "Trung học",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "小学",
+      "pinyin": "xiǎoxué",
+      "pos": "dt.",
+      "meaning_vi": "trường tiểu học, tiểu học",
+      "han_viet": "Tiểu học",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "中学生",
+      "pinyin": "zhōngxuéshēng",
+      "pos": "dt.",
+      "meaning_vi": "học sinh trung học, học sinh cấp hai",
+      "han_viet": "Trung học sinh",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "小学生",
+      "pinyin": "xiǎoxuéshēng",
+      "pos": "dt.",
+      "meaning_vi": "học sinh tiểu học, học sinh cấp một",
+      "han_viet": "Tiểu học sinh",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "上学",
+      "pinyin": "shàngxué",
+      "pos": "đgt.",
+      "meaning_vi": "đi học, bắt đầu đi học",
+      "han_viet": "Thượng học",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "他们",
+      "pinyin": "tāmen",
+      "pos": "đt.",
+      "meaning_vi": "họ, chúng, bọn họ, các anh ấy, các em ấy...",
+      "han_viet": "Tha môn",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "她们",
+      "pinyin": "tāmen",
+      "pos": "đt.",
+      "meaning_vi": "họ, chúng, bọn họ, các chị ấy, các em ấy...",
+      "han_viet": "Tha môn",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "它们",
+      "pinyin": "tāmen",
+      "pos": "đt.",
+      "meaning_vi": "chúng (đại từ nhân xưng ngôi thứ ba số nhiều, chỉ vật)",
+      "han_viet": "Tha môn",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "晚",
+      "pinyin": "wǎn",
+      "pos": "tt.",
+      "meaning_vi": "muộn, trễ",
+      "han_viet": "Vãn",
+      "is_proper_noun": false
+    }
+  ],
+  "dialogues": [
+    {
+      "text_no": 1,
+      "context_zh": "在教室里，下课后，白家月和陈天中在谈论上一次课外旅行。",
+      "context_vi": "Bạch Gia Nguyệt và Trần Thiên Trung đang thảo luận về chuyến du lịch ngoại khoá lần trước ở trong lớp sau giờ tan học.",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "你们上火车后看见王老师了吗？",
+          "pinyin": "Nǐmen shàng huǒchē hòu kànjiàn Wáng lǎoshī le ma?",
+          "vi": "Sau khi lên tàu các bạn có nhìn thấy cô Vương không?"
+        },
+        {
+          "speaker": "陈天中",
+          "gender": "male",
+          "zh": "没看见。中午车开后，有些人在看书，有些人睡觉了。",
+          "pinyin": "Méi kànjiàn. Zhōngwǔ chē kāi hòu, yǒuxiē rén zài kàn shū, yǒuxiē rén shuìjiào le.",
+          "vi": "Không nhìn thấy đâu. Buổi trưa, sau khi tàu chạy, có một số người đọc sách, một số người ngủ."
+        },
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "你呢？",
+          "pinyin": "Nǐ ne?",
+          "vi": "Còn bạn thì sao?"
+        },
+        {
+          "speaker": "陈天中",
+          "gender": "male",
+          "zh": "我看了一个电影。",
+          "pinyin": "Wǒ kànle yí gè diànyǐng.",
+          "vi": "Mình đã xem một bộ phim."
+        }
+      ]
+    },
+    {
+      "text_no": 2,
+      "context_zh": "在课堂上，王一飞询问学生们的学习情况。",
+      "context_vi": "Cô Vương Nhất Phi hỏi thăm tình hình học tập của học sinh ở trong lớp học.",
+      "lines": [
+        {
+          "speaker": "王一飞",
+          "gender": "female",
+          "zh": "你们会说汉语了，也会写汉字了吗？",
+          "pinyin": "Nǐmen huì shuō Hànyǔ le, yě huì xiě Hànzì le ma?",
+          "vi": "Các em đã biết nói tiếng Trung Quốc rồi, cũng đã biết viết chữ Hán rồi phải không?"
+        },
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "我们都会写了。",
+          "pinyin": "Wǒmen dōu huì xiě le.",
+          "vi": "Chúng em đều biết viết rồi ạ."
+        },
+        {
+          "speaker": "陈天中",
+          "gender": "male",
+          "zh": "老师，我听不见。",
+          "pinyin": "Lǎoshī, wǒ tīng bú jiàn.",
+          "vi": "Thưa cô, em không nghe thấy ạ."
+        },
+        {
+          "speaker": "王一飞",
+          "gender": "female",
+          "zh": "请大家不要说话！请听老师的问题：你们都会写哪些汉字了？",
+          "pinyin": "Qǐng dàjiā búyào shuōhuà! Qǐng tīng lǎoshī de wèntí: Nǐmen dōu huì xiě nǎxiē Hànzì le?",
+          "vi": "Mọi người đừng nói chuyện! Hãy lắng nghe câu hỏi của cô: Các em đã biết viết những chữ Hán nào rồi?"
+        },
+        {
+          "speaker": "陈天中",
+          "gender": "male",
+          "zh": "我会写这些字了，您看！",
+          "pinyin": "Wǒ huì xiě zhèxiē zì le, nín kàn!",
+          "vi": "Cô xem này, em đã biết viết những chữ này rồi!"
+        }
+      ]
+    },
+    {
+      "text_no": 3,
+      "context_zh": "在家里，刘明和王一雪在谈论孩子的升学情况。",
+      "context_vi": "Lưu Minh và Vương Nhất Tuyết đang trò chuyện về tình hình học tập của các con ở trong nhà.",
+      "lines": [
+        {
+          "speaker": "刘明",
+          "gender": "male",
+          "zh": "明年女儿上中学。",
+          "pinyin": "Míngnián nǚ'ér shàng zhōngxué.",
+          "vi": "Sang năm con gái lên trung học."
+        },
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "对。儿子也上小学了。",
+          "pinyin": "Duì. Érzi yě shàng xiǎoxué le.",
+          "vi": "Đúng vậy. Con trai cũng lên tiểu học."
+        },
+        {
+          "speaker": "刘明",
+          "gender": "male",
+          "zh": "我们家有了一个中学生。",
+          "pinyin": "Wǒmen jiā yǒule yí gè zhōngxuéshēng.",
+          "vi": "Nhà mình có một học sinh trung học rồi."
+        },
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "还有了一个小学生。",
+          "pinyin": "Hái yǒule yí gè xiǎoxuéshēng.",
+          "vi": "Còn có thêm một học sinh tiểu học nữa."
+        },
+        {
+          "speaker": "刘明",
+          "gender": "male",
+          "zh": "上学后，他们都忙了。",
+          "pinyin": "Shàngxué hòu, tāmen dōu máng le.",
+          "vi": "Sau khi vào học, các con đều bận rộn cả."
+        },
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "是的。太晚了，睡觉吧。",
+          "pinyin": "Shì de. Tài wǎn le, shuìjiào ba.",
+          "vi": "Đúng vậy. Muộn quá rồi, đi ngủ thôi."
+        }
+      ]
+    }
+  ],
+  "grammar_notes": [
+    {
+      "note_type": "grammar",
+      "title_zh": "动态助词“了（2）”",
+      "title_vi": "Trợ từ động thái “了（2）”",
+      "explanation_vi": "Trợ từ động thái “了（2）” đứng sau động từ để biểu thị hành động đã xảy ra hoặc đã hoàn thành. Khi phủ định dùng “没”, bỏ “了”.",
+      "examples": [
+        {
+          "zh": "我看了一个电影。",
+          "pinyin": "Wǒ kànle yí gè diànyǐng.",
+          "vi": "Tôi đã xem một bộ phim."
+        },
+        {
+          "zh": "我买了一个新电脑。",
+          "pinyin": "Wǒ mǎile yí gè xīn diànnǎo.",
+          "vi": "Tôi đã mua một chiếc máy tính mới."
+        },
+        {
+          "zh": "我昨天没去商店买东西。",
+          "pinyin": "Wǒ zuótiān méi qù shāngdiàn mǎi dōngxi.",
+          "vi": "Hôm qua tôi không đi cửa hàng mua đồ."
+        }
+      ]
+    },
+    {
+      "note_type": "grammar",
+      "title_zh": "离合词（1）",
+      "title_vi": "Từ li hợp (1)",
+      "explanation_vi": "Các từ như “上课”, “下课”, “上班”, “下班”, “说话”, “读书”, “睡觉”, “看病”, “生病”... là cấu trúc động từ đặc biệt, khi sử dụng có thể tách ra hoặc hợp lại. Khi hợp lại sẽ là từ, khi thêm các thành phần khác vào giữa thì trở thành cụm từ, do vậy gọi là từ li hợp.",
+      "examples": [
+        {
+          "zh": "睡了觉；睡了一觉",
+          "pinyin": "shuìle jiào; shuìle yí jiào",
+          "vi": "đã ngủ; ngủ một giấc"
+        },
+        {
+          "zh": "上了课；上中文课",
+          "pinyin": "shàngle kè; shàng Zhōngwén kè",
+          "vi": "đã lên lớp; học tiết tiếng Trung"
+        },
+        {
+          "zh": "下了班",
+          "pinyin": "xiàle bān",
+          "vi": "đã tan làm"
+        },
+        {
+          "zh": "生了病；生了大病",
+          "pinyin": "shēngle bìng; shēngle dà bìng",
+          "vi": "đã bị ốm; bị ốm nặng"
+        },
+        {
+          "zh": "说了话；说了很多话",
+          "pinyin": "shuōle huà; shuōle hěn duō huà",
+          "vi": "đã nói chuyện; nói rất nhiều chuyện"
+        }
+      ]
+    },
+    {
+      "note_type": "grammar",
+      "title_zh": "范围副词“都”",
+      "title_vi": "Phó từ chỉ phạm vi “都”",
+      "explanation_vi": "Phó từ chỉ phạm vi “都” dùng để biểu thị toàn bộ, tất cả. Đối tượng được bao quát đứng trước “都”. Khi phủ định, từ phủ định đứng sau “都”.",
+      "examples": [
+        {
+          "zh": "我们都会写了。",
+          "pinyin": "Wǒmen dōu huì xiě le.",
+          "vi": "Chúng tôi đều biết viết rồi."
+        },
+        {
+          "zh": "我和我的朋友们都去。",
+          "pinyin": "Wǒ hé wǒ de péngyoumen dōu qù.",
+          "vi": "Tôi và các bạn của tôi đều đi."
+        },
+        {
+          "zh": "同学们都没听见。",
+          "pinyin": "Tóngxuémen dōu méi tīngjiàn.",
+          "vi": "Các bạn học đều không nghe thấy."
+        }
+      ]
+    },
+    {
+      "note_type": "tip",
+      "title_zh": "“有些”和“有的”",
+      "title_vi": "Cách dùng tương đương của “有些” và “有的”",
+      "explanation_vi": "Trong bài này, “有些” (có một số) cũng có thể nói là “有的” (có người, có cái).",
+      "examples": [
+        {
+          "zh": "有些人在看书，有些人睡觉了。",
+          "pinyin": "Yǒuxiē rén zài kàn shū, yǒuxiē rén shuìjiào le.",
+          "vi": "Có một số người đang đọc sách, có một số người ngủ rồi."
+        }
+      ]
+    },
+    {
+      "note_type": "tip",
+      "title_zh": "“他们”“她们”“它们”的区别",
+      "title_vi": "Phân biệt “他们”, “她们” và “它们”",
+      "explanation_vi": "Ngoài “他们”, còn có hai đại từ tương tự: “她们” dùng để chỉ một nhóm nữ giới nhưng không bao gồm người nghe và người nói; “它们” dùng để chỉ nhiều hơn một sự vật. Ba từ này có cách đọc giống nhau (tāmen) nhưng nghĩa khác nhau.",
+      "examples": [
+        {
+          "zh": "上学后，他们都忙了。",
+          "pinyin": "Shàngxué hòu, tāmen dōu máng le.",
+          "vi": "Sau khi vào học, các con đều bận rộn cả."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "我写___很多汉字。",
+        "pinyin": "Wǒ xiě ___ hěn duō Hànzì.",
+        "options": [
+          "了",
+          "都",
+          "听见",
+          "有的"
+        ],
+        "answer": "了",
+        "explanation_vi": "Trợ từ động thái “了” đặt sau động từ “写” biểu thị hành động viết đã hoàn thành."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "他没___老师说什么。",
+        "pinyin": "Tā méi ___ lǎoshī shuō shénme.",
+        "options": [
+          "听见",
+          "上学",
+          "都",
+          "了"
+        ],
+        "answer": "听见",
+        "explanation_vi": "“没听见” nghĩa là không nghe thấy."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "白家月：你们昨天在车上做什么了？ 陈天中：我看了一本书，___人在睡觉。",
+        "pinyin": "Bái Jiāyuè: Nǐmen zuótiān zài chē shang zuò shénme le? Chén Tiānzhōng: Wǒ kànle yì běn shū, ___ rén zài shuìjiào.",
+        "options": [
+          "有的",
+          "都",
+          "上学",
+          "了"
+        ],
+        "answer": "有的",
+        "explanation_vi": "“有的人” nghĩa là có một số người."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền từ thích hợp (上学 / 听见 / 有的) vào chỗ trống:",
+        "prompt_zh": "刘明：明年___后，他们都忙了。",
+        "pinyin": "Liú Míng: Míngnián ___ hòu, tāmen dōu máng le.",
+        "options": [],
+        "answer": "上学",
+        "explanation_vi": "“明年上学后” nghĩa là sau khi đi học vào năm tới."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền từ thích hợp (都 / 了 / 有的) vào chỗ trống:",
+        "prompt_zh": "刘明：明年上学后，他们___忙了。 王一雪：是的。",
+        "pinyin": "Liú Míng: Míngnián shàngxué hòu, tāmen ___ máng le. Wáng Yīxuě: Shì de.",
+        "options": [],
+        "answer": "都",
+        "explanation_vi": "Phó từ chỉ phạm vi “都” đứng sau “他们” biểu thị tất cả bọn trẻ đều bận."
+      }
+    }
+  ]
+}

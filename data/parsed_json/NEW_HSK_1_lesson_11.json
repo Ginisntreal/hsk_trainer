@@ -1,0 +1,512 @@
+{
+  "lesson_no": 11,
+  "title_zh": "我读大学呢",
+  "title_pinyin": "Wǒ dú dàxué ne",
+  "title_vi": "Em đang học đại học",
+  "objectives": [
+    "Có thể nghe hiểu và sử dụng được ba cấu trúc diễn đạt hành động đang diễn ra.",
+    "Có thể nghe hiểu và đặt câu hỏi bằng cấu trúc câu hỏi chính phản.",
+    "Nắm vững cách sử dụng của động từ năng nguyện “要” để diễn đạt mong muốn làm gì hoặc dự định làm việc gì đó."
+  ],
+  "vocab": [
+    {
+      "text_no": 1,
+      "hanzi": "时候",
+      "pinyin": "shíhou",
+      "pos": "dt.",
+      "meaning_vi": "lúc, khi",
+      "han_viet": "Thời hậu",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "饭店",
+      "pinyin": "fàndiàn",
+      "pos": "dt.",
+      "meaning_vi": "nhà hàng, khách sạn",
+      "han_viet": "Phạn điếm",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "知道",
+      "pinyin": "zhīdào",
+      "pos": "đgt.",
+      "meaning_vi": "biết, nhận ra",
+      "han_viet": "Tri đạo",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "正在",
+      "pinyin": "zhèngzài",
+      "pos": "phó.",
+      "meaning_vi": "đang (làm gì)",
+      "han_viet": "Chính tại",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "找",
+      "pinyin": "zhǎo",
+      "pos": "đgt.",
+      "meaning_vi": "tìm, kiếm",
+      "han_viet": "Trảo",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "开车",
+      "pinyin": "kāichē",
+      "pos": "đgt.",
+      "meaning_vi": "lái xe (ô tô)",
+      "han_viet": "Khai xa",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "车",
+      "pinyin": "chē",
+      "pos": "dt.",
+      "meaning_vi": "xe",
+      "han_viet": "Xa",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "在",
+      "pinyin": "zài",
+      "pos": "phó.",
+      "meaning_vi": "đang",
+      "han_viet": "Tại",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "读",
+      "pinyin": "dú",
+      "pos": "đgt.",
+      "meaning_vi": "học, đọc",
+      "han_viet": "Độc",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "大学",
+      "pinyin": "dàxué",
+      "pos": "dt.",
+      "meaning_vi": "đại học",
+      "han_viet": "Đại học",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "大学生",
+      "pinyin": "dàxuéshēng",
+      "pos": "dt.",
+      "meaning_vi": "sinh viên",
+      "han_viet": "Đại học sinh",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "学",
+      "pinyin": "xué",
+      "pos": "đgt.",
+      "meaning_vi": "học",
+      "han_viet": "Học",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "医",
+      "pinyin": "yī",
+      "pos": "dt.",
+      "meaning_vi": "y, y học, y khoa",
+      "han_viet": "Y",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "弟弟",
+      "pinyin": "dìdi",
+      "pos": "dt.",
+      "meaning_vi": "em trai",
+      "han_viet": "Đệ đệ",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "起床",
+      "pinyin": "qǐchuáng",
+      "pos": "đgt.",
+      "meaning_vi": "thức dậy, ngủ dậy, dậy",
+      "han_viet": "Khởi sàng",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "睡觉",
+      "pinyin": "shuìjiào",
+      "pos": "đgt.",
+      "meaning_vi": "ngủ",
+      "han_viet": "Thụy giác",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "睡",
+      "pinyin": "shuì",
+      "pos": "đgt.",
+      "meaning_vi": "ngủ",
+      "han_viet": "Thụy",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "那里",
+      "pinyin": "nàlǐ",
+      "pos": "đt.",
+      "meaning_vi": "ở kia, chỗ đó",
+      "han_viet": "Na lý",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "哪里",
+      "pinyin": "nǎlǐ",
+      "pos": "đt.",
+      "meaning_vi": "đâu, chỗ nào, nơi nào",
+      "han_viet": "Na lý",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "昨天",
+      "pinyin": "zuótiān",
+      "pos": "dt.",
+      "meaning_vi": "hôm qua",
+      "han_viet": "Tạc thiên",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "问",
+      "pinyin": "wèn",
+      "pos": "đgt.",
+      "meaning_vi": "hỏi",
+      "han_viet": "Vấn",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "对",
+      "pinyin": "duì",
+      "pos": "giới.",
+      "meaning_vi": "với, đối với",
+      "han_viet": "Đối",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "pos": "đgt.",
+      "meaning_vi": "nói",
+      "han_viet": "Thuyết",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "要",
+      "pinyin": "yào",
+      "pos": "đtnn.",
+      "meaning_vi": "cần, muốn, phải",
+      "han_viet": "Yếu",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "小朋友",
+      "pinyin": "xiǎopéngyǒu",
+      "pos": "dt.",
+      "meaning_vi": "bạn nhỏ",
+      "han_viet": "Tiểu bằng hữu",
+      "is_proper_noun": false
+    }
+  ],
+  "dialogues": [
+    {
+      "text_no": 1,
+      "context_zh": "在路上，李文在找饭店，王一飞给他打电话。",
+      "context_vi": "Lý Văn đang tìm nhà hàng trên đường đi, Vương Nhất Phi gọi điện cho anh ấy.",
+      "lines": [
+        {
+          "speaker": "王一飞",
+          "gender": "female",
+          "zh": "喂，李文，你什么时候能到饭店？",
+          "pinyin": "Wèi, Lǐ Wén, nǐ shénme shíhou néng dào fàndiàn?",
+          "vi": "A lô, Lý Văn à, khi nào em có thể đến nhà hàng?"
+        },
+        {
+          "speaker": "李文",
+          "gender": "male",
+          "zh": "还不知道，正在找呢。它是不是在超市后边？",
+          "pinyin": "Hái bù zhīdào, zhèngzài zhǎo ne. Tā shì bu shì zài chāoshì hòubian?",
+          "vi": "Cũng không biết ạ, em đang tìm đây. Nó có phải ở phía sau siêu thị không?"
+        },
+        {
+          "speaker": "王一飞",
+          "gender": "female",
+          "zh": "是的。你开车没开车？",
+          "pinyin": "Shì de. Nǐ kāichē méi kāichē?",
+          "vi": "Đúng rồi. Em có lái xe không?"
+        },
+        {
+          "speaker": "李文",
+          "gender": "male",
+          "zh": "我没开车，坐车呢。",
+          "pinyin": "Wǒ méi kāichē, zuò chē ne.",
+          "vi": "Em không lái xe, đang đi taxi đây."
+        }
+      ]
+    },
+    {
+      "text_no": 2,
+      "context_zh": "在饭店里，王一飞和李文见面后聊天儿。",
+      "context_vi": "Vương Nhất Phi và Lý Văn trò chuyện sau khi gặp nhau tại nhà hàng.",
+      "lines": [
+        {
+          "speaker": "王一飞",
+          "gender": "female",
+          "zh": "你还在读大学吗？",
+          "pinyin": "Nǐ hái zài dú dàxué ma?",
+          "vi": "Em vẫn đang học đại học à?"
+        },
+        {
+          "speaker": "李文",
+          "gender": "male",
+          "zh": "对，我读大学呢，还是大学生。",
+          "pinyin": "Duì, wǒ dú dàxué ne, hái shì dàxuéshēng.",
+          "vi": "Đúng vậy, em đang học đại học, vẫn đang là sinh viên."
+        },
+        {
+          "speaker": "王一飞",
+          "gender": "female",
+          "zh": "你们学习忙不忙？",
+          "pinyin": "Nǐmen xuéxí máng bu máng?",
+          "vi": "Các em học có bận không?"
+        },
+        {
+          "speaker": "李文",
+          "gender": "male",
+          "zh": "非常忙，我学医，我们的课很多。",
+          "pinyin": "Fēicháng máng, wǒ xué yī, wǒmen de kè hěn duō.",
+          "vi": "Bận lắm ạ, em học ngành y, chúng em có rất nhiều môn học."
+        }
+      ]
+    },
+    {
+      "text_no": 3,
+      "context_zh": "星期六早上，刘明要去医院加班，出门前和女儿对话。",
+      "context_vi": "Sáng thứ Bảy, Lưu Minh phải đến bệnh viện làm thêm giờ, anh trò chuyện với con gái trước khi ra khỏi nhà.",
+      "lines": [
+        {
+          "speaker": "刘明",
+          "gender": "male",
+          "zh": "弟弟起床没起床呢？",
+          "pinyin": "Dìdi qǐchuáng méi qǐchuáng ne?",
+          "vi": "Em đã thức dậy chưa con?"
+        },
+        {
+          "speaker": "刘小雪",
+          "gender": "female",
+          "zh": "没起床呢，还在睡觉。",
+          "pinyin": "Méi qǐchuáng ne, hái zài shuìjiào.",
+          "vi": "Chưa thức dậy ạ, em vẫn còn đang ngủ."
+        },
+        {
+          "speaker": "刘明",
+          "gender": "male",
+          "zh": "还睡呢？他今天去不去那里？",
+          "pinyin": "Hái shuì ne? Tā jīntiān qù bu qù nàlǐ?",
+          "vi": "Vẫn còn ngủ à? Hôm nay em có đi đến đó không?"
+        },
+        {
+          "speaker": "刘小雪",
+          "gender": "female",
+          "zh": "去哪里？",
+          "pinyin": "Qù nǎlǐ?",
+          "vi": "Đi đâu ạ?"
+        },
+        {
+          "speaker": "刘明",
+          "gender": "male",
+          "zh": "去超市。",
+          "pinyin": "Qù chāoshì.",
+          "vi": "Đi siêu thị."
+        },
+        {
+          "speaker": "刘小雪",
+          "gender": "female",
+          "zh": "我昨天问他，他对我说，他不去，他今天要和小朋友玩。",
+          "pinyin": "Wǒ zuótiān wèn tā, tā duì wǒ shuō, tā bú qù, tā jīntiān yào hé xiǎopéngyǒu wán.",
+          "vi": "Hôm qua con hỏi em rồi. Em nói với con là em không đi, hôm nay em muốn chơi với các bạn."
+        }
+      ]
+    }
+  ],
+  "grammar_notes": [
+    {
+      "note_type": "grammar",
+      "title_zh": "正反问",
+      "title_vi": "Câu hỏi chính phản",
+      "explanation_vi": "Cấu trúc của câu hỏi chính phản là “x + 不/没 + x”, trong đó “x” là động từ hoặc tính từ. Sử dụng “不/没” cho câu hỏi chính phản động từ và “不” cho câu hỏi chính phản tính từ.",
+      "examples": [
+        {
+          "zh": "它是不是在超市后边？",
+          "pinyin": "Tā shì bu shì zài chāoshì hòubian?",
+          "vi": "Nó có phải ở phía sau siêu thị không?"
+        },
+        {
+          "zh": "你去没去学校？",
+          "pinyin": "Nǐ qù méi qù xuéxiào?",
+          "vi": "Bạn có đến trường không?"
+        },
+        {
+          "zh": "这件衣服好看不好看？",
+          "pinyin": "Zhè jiàn yīfu hǎokàn bu hǎokàn?",
+          "vi": "Bộ quần áo này có đẹp không?"
+        },
+        {
+          "zh": "他去哪儿了？你知道不知道？",
+          "pinyin": "Tā qù nǎr le? Nǐ zhīdào bu zhīdào?",
+          "vi": "Anh ấy đi đâu rồi? Bạn có biết không?"
+        }
+      ]
+    },
+    {
+      "note_type": "grammar",
+      "title_zh": "时间副词“在/正在”",
+      "title_vi": "Phó từ chỉ thời gian “在/正在”",
+      "explanation_vi": "Phó từ chỉ thời gian “在/正在” đứng trước động từ để biểu thị hành động đang diễn ra hoặc tình huống đang tiếp diễn. Có ba hình thức: (1) 在/正在 + động từ; (2) 在/正在 + động từ + 呢; (3) động từ + 呢. Khi trả lời phủ định, sử dụng phó từ “没（有）”.",
+      "examples": [
+        {
+          "zh": "你还在读大学吗？",
+          "pinyin": "Nǐ hái zài dú dàxué ma?",
+          "vi": "Bạn vẫn đang học đại học à?"
+        },
+        {
+          "zh": "学生们在/正在上课呢。",
+          "pinyin": "Xuéshēngmen zài/zhèngzài shàngkè ne.",
+          "vi": "Các học sinh đang học trên lớp."
+        },
+        {
+          "zh": "我们读书呢。",
+          "pinyin": "Wǒmen dúshū ne.",
+          "vi": "Chúng tôi đang đọc sách."
+        },
+        {
+          "zh": "我没买菜，买水果呢。",
+          "pinyin": "Wǒ méi mǎi cài, mǎi shuǐguǒ ne.",
+          "vi": "Tôi không mua rau, tôi đang mua hoa quả."
+        }
+      ]
+    },
+    {
+      "note_type": "grammar",
+      "title_zh": "能愿动词“要”",
+      "title_vi": "Động từ năng nguyện “要”",
+      "explanation_vi": "Động từ năng nguyện “要” đặt trước động từ, biểu thị mong muốn hoặc dự định làm việc gì đó.",
+      "examples": [
+        {
+          "zh": "他今天要和小朋友玩。",
+          "pinyin": "Tā jīntiān yào hé xiǎopéngyǒu wán.",
+          "vi": "Hôm nay em ấy muốn chơi với các bạn nhỏ."
+        },
+        {
+          "zh": "妈妈要去超市。",
+          "pinyin": "Māma yào qù chāoshì.",
+          "vi": "Mẹ định đi siêu thị."
+        },
+        {
+          "zh": "白家月要在家里学中文。",
+          "pinyin": "Bái Jiāyuè yào zài jiālǐ xué Zhōngwén.",
+          "vi": "Bạch Gia Nguyệt dự định học tiếng Trung ở nhà."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "你___超市？",
+        "pinyin": "Nǐ ___ chāoshì?",
+        "options": [
+          "去不去",
+          "那里",
+          "睡觉",
+          "正在"
+        ],
+        "answer": "去不去",
+        "explanation_vi": "Câu hỏi chính phản “去不去” (có đi không) phù hợp với dấu hỏi cuối câu."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "她没在看电视，___学习呢。",
+        "pinyin": "Tā méi zài kàn diànshì, ___ xuéxí ne.",
+        "options": [
+          "正在",
+          "要",
+          "哪里",
+          "睡觉"
+        ],
+        "answer": "正在",
+        "explanation_vi": "Dùng cấu trúc “正在 + động từ + 呢” để diễn đạt hành động đang diễn ra (đang học)."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "弟弟：姐姐，我们去___玩吧，好不好？",
+        "pinyin": "Dìdi: Jiějie, wǒmen qù ___ wán ba, hǎo bu hǎo?",
+        "options": [
+          "那里",
+          "正在",
+          "要",
+          "去不去"
+        ],
+        "answer": "那里",
+        "explanation_vi": "“那里” (chỗ đó, ở kia) đứng sau động từ “去” để chỉ nơi chốn."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền từ thích hợp (要 / 睡觉 / 正在) vào chỗ trống:",
+        "prompt_zh": "姐姐：我不去，我___读书。",
+        "pinyin": "Jiějie: Wǒ bú qù, wǒ ___ dúshū.",
+        "options": [],
+        "answer": "要",
+        "explanation_vi": "Động từ năng nguyện “要” đặt trước “读书” biểu thị dự định/mong muốn đọc sách."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền từ thích hợp (睡觉 / 起床 / 开车) vào chỗ trống:",
+        "prompt_zh": "妈妈：爸爸在做什么？ 孩子：他在___呢。",
+        "pinyin": "Māma: Bàba zài zuò shénme? Háizi: Tā zài ___ ne.",
+        "options": [],
+        "answer": "睡觉",
+        "explanation_vi": "Cấu trúc “在 + 睡觉 + 呢” diễn đạt bố đang ngủ."
+      }
+    }
+  ]
+}

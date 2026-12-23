@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HSK Trainer — Học Tiếng Trung New HSK 3.0</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/hanzi-writer@3.5/dist/hanzi-writer.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Segoe UI', 'system-ui', 'sans-serif'],
+            zh: ['"Noto Sans SC"', '"Microsoft YaHei"', '"PingFang SC"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#fff1f2',
+              100: '#ffe4e6',
+              500: '#e11d48',
+              600: '#be123c',
+              700: '#9f1239',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* 3D Flashcard Flip */
+    .perspective-1000 { perspective: 1000px; }
+    .flip-card-inner {
+      position: relative;
+      width: 100%;
+      min-height: 290px;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      transform-style: preserve-3d;
+    }
+    .flip-card-inner.is-flipped {
+      transform: rotateY(180deg);
+    }
+    .flip-card-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+    .flip-card-back {
+      transform: rotateY(180deg);
+    }
+
+    /* Ô điền chữ / Ô mễ (米字格) cho Hanzi Writer */
+    .mizige-box {
+      position: relative;
+      width: 150px;
+      height: 150px;
+      background-color: #fffdfa;
+      border: 2px solid #cbd5e1;
+      border-radius: 12px;
+      overflow: hidden;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 150 150'%3E%3Cline x1='0' y1='75' x2='150' y2='75' stroke='%23e2e8f0' stroke-width='1.2' stroke-dasharray='4 4'/%3E%3Cline x1='75' y1='0' x2='75' y2='150' stroke='%23e2e8f0' stroke-width='1.2' stroke-dasharray='4 4'/%3E%3Cline x1='0' y1='0' x2='150' y2='150' stroke='%23f1f5f9' stroke-width='1' stroke-dasharray='4 4'/%3E%3Cline x1='150' y1='0' x2='0' y2='150' stroke='%23f1f5f9' stroke-width='1' stroke-dasharray='4 4'/%3E%3C/svg%3E");
+      background-size: cover;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .mizige-box.quiz-active {
+      border-color: #e11d48;
+      box-shadow: 0 0 0 3px rgba(225, 29, 72, 0.14);
+    }
+    .mizige-box.quiz-done {
+      border-color: #10b981;
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.16);
+    }
+
+    /* Custom slim scrollbar */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-rose-100 selection:text-rose-800">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- SIDEBAR TRÁI -->
+    <aside class="w-full lg:w-72 xl:w-80 bg-white border-b lg:border-b-0 lg:border-r border-slate-200 flex flex-col lg:h-screen lg:sticky lg:top-0 shrink-0">
+      <!-- Logo -->
+      <div class="px-5 py-4 border-b border-slate-100 flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-rose-500 to-rose-700 text-white flex items-center justify-center font-zh text-xl font-bold shadow-sm">
+          汉
+        </div>
+        <div class="min-w-0">
+          <h1 class="text-base font-bold text-slate-900 leading-tight truncate">HSK Trainer</h1>
+          <p class="text-xs text-slate-500 truncate">New HSK 3.0 • Học Local</p>
+        </div>
+      </div>
+
+      <!-- Chọn sách & Nút Ôn tập SRS -->
+      <div class="p-4 space-y-3 border-b border-slate-100">
+        <div>
+          <label for="book-select" class="block text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-1.5">
+            Giáo trình
+          </label>
+          <select id="book-select" class="w-full rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-rose-500/30 focus:border-rose-500">
+            <option>Đang tải...</option>
+          </select>
+        </div>
+
+        <button id="btn-srs-mode" type="button"
+          class="w-full flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl bg-amber-50 hover:bg-amber-100 border border-amber-200 text-amber-900 font-semibold text-sm transition cursor-pointer">
+          <span class="flex items-center gap-2">
+            <svg class="w-4 h-4 text-amber-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            Ôn tập hôm nay (SRS)
+          </span>
+          <span id="srs-due-badge" class="inline-flex items-center justify-center min-w-[24px] h-6 px-2 rounded-full text-xs font-bold bg-amber-500 text-white">
+            0
+          </span>
+        </button>
+      </div>
+
+      <!-- Danh sách Bài 1–15 -->
+      <div class="px-4 pt-3 pb-1 flex items-center justify-between">
+        <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Danh sách bài học</span>
+        <span id="sidebar-lesson-summary" class="text-[11px] text-slate-400"></span>
+      </div>
+      <nav id="lesson-list" class="flex-1 overflow-y-auto px-3 pb-4 space-y-1">
+        <!-- Render động bằng JS -->
+      </nav>
+
+      <!-- Footer Sidebar: Phiên bản & Kiểm tra cập nhật -->
+      <div class="p-3.5 border-t border-slate-100 bg-slate-50/70 space-y-2.5">
+        <div id="update-banner" class="hidden rounded-xl border border-rose-200 bg-rose-50 p-3 space-y-2">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <p id="update-banner-title" class="text-xs font-bold text-rose-800">Có phiên bản mới!</p>
+              <p id="update-banner-changelog" class="text-[11px] text-rose-700/90 mt-0.5 leading-snug"></p>
+            </div>
+          </div>
+          <button id="btn-apply-update" type="button"
+            class="w-full py-1.5 px-3 rounded-lg bg-rose-600 hover:bg-rose-700 text-white text-xs font-semibold shadow-xs transition disabled:opacity-60">
+            Cập nhật ngay
+          </button>
+        </div>
+
+        <div class="flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5">
+            <span id="app-version-label" class="text-xs font-semibold text-slate-500">v1.0.0</span>
+            <span id="update-dot" class="hidden w-2 h-2 rounded-full bg-rose-500 animate-pulse" title="Có bản cập nhật mới"></span>
+          </div>
+          <button id="btn-check-update" type="button"
+            class="text-xs font-medium text-slate-600 hover:text-rose-600 px-2.5 py-1 rounded-lg border border-slate-200 bg-white hover:border-rose-200 transition">
+            Kiểm tra cập nhật
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- KHU VỰC NỘI DUNG CHÍNH -->
+    <main class="flex-1 min-w-0 flex flex-col">
+      <!-- Loading / Error banner -->
+      <div id="global-toast" class="fixed bottom-5 right-5 z-50 hidden max-w-sm rounded-xl bg-slate-900 text-white text-sm px-4 py-3 shadow-xl border border-slate-700 transition"></div>
+
+      <!-- CHẾ ĐỘ BÀI HỌC -->
+      <div id="lesson-view" class="flex-1 flex flex-col max-w-5xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
+        <!-- Header bài học -->
+        <header id="lesson-header" class="bg-white rounded-2xl border border-slate-200/80 p-5 sm:p-6 shadow-sm mb-5">
+          <div class="flex flex-wrap items-start justify-between gap-4">
+            <div>
+              <div class="flex items-center gap-2 mb-1">
+                <span id="lesson-badge" class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-rose-50 text-rose-700 border border-rose-200">
+                  Bài 1
+                </span>
+                <span id="lesson-book-label" class="text-xs text-slate-500"></span>
+              </div>
+              <h2 id="lesson-title-zh" class="font-zh text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
+                Đang tải bài học...
+              </h2>
+              <p id="lesson-title-pinyin" class="text-sm text-rose-600 font-medium mt-0.5"></p>
+              <p id="lesson-title-vi" class="text-sm text-slate-600 mt-0.5"></p>
+            </div>
+            <button id="btn-toggle-objectives" type="button"
+              class="text-xs font-medium text-slate-500 hover:text-slate-800 px-3 py-1.5 rounded-lg border border-slate-200 bg-slate-50 hover:bg-slate-100 transition">
+              Mục tiêu bài học
+            </button>
+          </div>
+
+          <div id="lesson-objectives-box" class="mt-4 pt-4 border-t border-slate-100">
+            <p class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Mục tiêu bài học</p>
+            <ul id="lesson-objectives-list" class="space-y-1.5 text-sm text-slate-600"></ul>
+          </div>
+        </header>
+
+        <!-- 4 TAB CHÍNH -->
+        <div class="bg-white rounded-2xl border border-slate-200/80 shadow-sm overflow-hidden flex-1 flex flex-col">
+          <div class="border-b border-slate-200 px-3 sm:px-5 pt-2 flex flex-wrap gap-1 bg-slate-50/70" role="tablist">
+            <button data-tab="vocab" class="tab-btn px-4 py-3 text-sm font-semibold border-b-2 border-rose-600 text-rose-600 transition flex items-center gap-2">
+              <span>Từ mới &amp; Tập viết</span>
+              <span id="tab-count-vocab" class="text-[11px] px-1.5 py-0.5 rounded-md bg-rose-100 text-rose-700">0</span>
+            </button>
+            <button data-tab="dialogues" class="tab-btn px-4 py-3 text-sm font-medium border-b-2 border-transparent text-slate-500 hover:text-slate-800 transition flex items-center gap-2">
+              <span>Bài khóa (课文)</span>
+              <span id="tab-count-dialogues" class="text-[11px] px-1.5 py-0.5 rounded-md bg-slate-200/70 text-slate-600">0</span>
+            </button>
+            <button data-tab="grammar" class="tab-btn px-4 py-3 text-sm font-medium border-b-2 border-transparent text-slate-500 hover:text-slate-800 transition flex items-center gap-2">
+              <span>Ngữ pháp &amp; Mẹo</span>
+              <span id="tab-count-grammar" class="text-[11px] px-1.5 py-0.5 rounded-md bg-slate-200/70 text-slate-600">0</span>
+            </button>
+            <button data-tab="exercises" class="tab-btn px-4 py-3 text-sm font-medium border-b-2 border-transparent text-slate-500 hover:text-slate-800 transition flex items-center gap-2">
+              <span>Luyện tập</span>
+              <span id="tab-count-exercises" class="text-[11px] px-1.5 py-0.5 rounded-md bg-slate-200/70 text-slate-600">0</span>
+            </button>
+          </div>
+
+          <!-- TAB 1: TỪ MỚI & TẬP VIẾT -->
+          <section id="tab-vocab" class="tab-panel p-5 sm:p-6 space-y-6">
+            <!-- Thanh lọc & Điều hướng -->
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div id="vocab-filter-group" class="flex flex-wrap items-center gap-1.5">
+                <button data-text-filter="all" class="vocab-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 text-white">Tất cả</button>
+                <button data-text-filter="1" class="vocab-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200">Bài khóa 1</button>
+                <button data-text-filter="2" class="vocab-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200">Bài khóa 2</button>
+                <button data-text-filter="3" class="vocab-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200">Bài khóa 3</button>
+              </div>
+              <div class="text-xs text-slate-400 hidden sm:flex items-center gap-2">
+                <kbd class="px-1.5 py-0.5 rounded bg-slate-100 border border-slate-200 text-slate-600 font-mono">Space</kbd> lật thẻ
+                <kbd class="px-1.5 py-0.5 rounded bg-slate-100 border border-slate-200 text-slate-600 font-mono">←</kbd>
+                <kbd class="px-1.5 py-0.5 rounded bg-slate-100 border border-slate-200 text-slate-600 font-mono">→</kbd> chuyển từ
+              </div>
+            </div>
+
+            <!-- Grid Flashcard + Hanzi Writer -->
+            <div class="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
+              <!-- Cột Flashcard + SRS -->
+              <div class="xl:col-span-6 space-y-4">
+                <div class="flex items-center justify-between text-xs text-slate-500">
+                  <span id="fc-counter" class="font-semibold text-slate-700">1 / 13</span>
+                  <span id="fc-srs-meta" class="text-slate-500">Chưa ôn tập</span>
+                </div>
+
+                <!-- 3D Flip Card -->
+                <div id="flashcard-stage" class="perspective-1000 cursor-pointer select-none" title="Nhấn hoặc bấm Space để lật thẻ">
+                  <div id="flashcard-inner" class="flip-card-inner">
+                    <!-- Mặt trước -->
+                    <div class="flip-card-face bg-gradient-to-b from-white to-slate-50 rounded-2xl border-2 border-slate-200 shadow-sm p-6 flex flex-col justify-between">
+                      <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-2">
+                          <span id="fc-text-badge" class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600">Bài khóa 1</span>
+                          <span id="fc-proper-badge" class="hidden text-xs font-semibold px-2.5 py-0.5 rounded-full bg-purple-100 text-purple-700">Danh từ riêng</span>
+                        </div>
+                        <button id="fc-speak-front" type="button" class="speak-btn p-2 rounded-full bg-rose-50 hover:bg-rose-100 text-rose-600 transition" title="Nghe phát âm">
+                          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+                          </svg>
+                        </button>
+                      </div>
+
+                      <div class="text-center my-4">
+                        <div id="fc-hanzi" class="font-zh text-6xl sm:text-7xl font-bold text-slate-900 tracking-wide">你好</div>
+                      </div>
+
+                      <div class="text-center text-xs text-slate-400">
+                        Bấm vào thẻ hoặc nhấn <span class="font-semibold text-slate-500">Space</span> để xem Pinyin &amp; Nghĩa
+                      </div>
+                    </div>
+
+                    <!-- Mặt sau -->
+                    <div class="flip-card-face flip-card-back bg-gradient-to-b from-rose-50/40 to-white rounded-2xl border-2 border-rose-200 shadow-sm p-6 flex flex-col justify-between">
+                      <div class="flex items-center justify-between">
+                        <span id="fc-back-hanzi" class="font-zh text-2xl font-bold text-slate-900">你好</span>
+                        <button id="fc-speak-back" type="button" class="speak-btn p-2 rounded-full bg-rose-50 hover:bg-rose-100 text-rose-600 transition" title="Nghe phát âm">
+                          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+                          </svg>
+                        </button>
+                      </div>
+
+                      <div class="text-center space-y-2 my-3">
+                        <div id="fc-pinyin" class="text-2xl font-bold text-rose-600">nǐ hǎo</div>
+                        <div class="flex items-center justify-center flex-wrap gap-2 text-xs">
+                          <span id="fc-pos" class="px-2.5 py-0.5 rounded-md bg-slate-100 text-slate-700 font-semibold">代</span>
+                          <span id="fc-hanviet" class="px-2.5 py-0.5 rounded-md bg-amber-50 text-amber-800 border border-amber-200 font-medium">Hán Việt: Nhĩ hảo</span>
+                        </div>
+                        <p id="fc-meaning" class="text-lg font-semibold text-slate-800 pt-1">xin chào</p>
+                      </div>
+
+                      <div class="text-center text-xs text-slate-400">
+                        Chấm mức độ nhớ bên dưới để lên lịch ôn SRS
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Điều hướng Trước / Lật / Sau -->
+                <div class="flex items-center justify-between gap-2">
+                  <button id="btn-fc-prev" type="button" class="flex-1 py-2 px-3 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-sm font-medium text-slate-700 transition">
+                    ← Từ trước
+                  </button>
+                  <button id="btn-fc-flip" type="button" class="flex-1 py-2 px-3 rounded-xl border border-slate-200 bg-slate-100 hover:bg-slate-200 text-sm font-semibold text-slate-800 transition">
+                    Lật thẻ
+                  </button>
+                  <button id="btn-fc-next" type="button" class="flex-1 py-2 px-3 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-sm font-medium text-slate-700 transition">
+                    Từ sau →
+                  </button>
+                </div>
+
+                <!-- 3 Nút chấm điểm SRS -->
+                <div class="bg-slate-50 rounded-xl border border-slate-200/80 p-3">
+                  <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-2 text-center">
+                    Đánh giá mức độ nhớ (SRS - SM2)
+                  </p>
+                  <div class="grid grid-cols-3 gap-2">
+                    <button data-quality="0" class="srs-rate-btn py-2.5 px-3 rounded-xl bg-rose-50 hover:bg-rose-100 border border-rose-200 text-rose-700 font-semibold text-sm transition flex flex-col items-center">
+                      <span>Quên</span>
+                      <span class="text-[11px] font-normal text-rose-500">Ôn lại hôm nay</span>
+                    </button>
+                    <button data-quality="3" class="srs-rate-btn py-2.5 px-3 rounded-xl bg-amber-50 hover:bg-amber-100 border border-amber-200 text-amber-800 font-semibold text-sm transition flex flex-col items-center">
+                      <span>Khó</span>
+                      <span class="text-[11px] font-normal text-amber-600">Lặp sớm</span>
+                    </button>
+                    <button data-quality="5" class="srs-rate-btn py-2.5 px-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-700 font-semibold text-sm transition flex flex-col items-center">
+                      <span>Thuộc</span>
+                      <span class="text-[11px] font-normal text-emerald-600">Giãn lịch</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Cột Tập viết nét (Hanzi Writer) -->
+              <div class="xl:col-span-6 bg-slate-50/70 rounded-2xl border border-slate-200/80 p-5 space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div>
+                    <h3 class="text-sm font-bold text-slate-800">Tập viết thứ tự nét (Ô mễ)</h3>
+                    <p id="writer-status" class="text-xs text-slate-500 mt-0.5">Chọn "Xem thứ tự nét" hoặc "Tự viết thử" bằng chuột</p>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-1.5">
+                    <button id="btn-hw-animate" type="button" class="px-3 py-1.5 rounded-lg bg-rose-600 hover:bg-rose-700 text-white text-xs font-semibold shadow-sm transition">
+                      ▶ Xem thứ tự nét
+                    </button>
+                    <button id="btn-hw-quiz" type="button" class="px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold shadow-sm transition">
+                      ✎ Tự viết thử
+                    </button>
+                    <button id="btn-hw-outline" type="button" class="px-2.5 py-1.5 rounded-lg bg-white hover:bg-slate-100 border border-slate-200 text-slate-700 text-xs font-medium transition">
+                      Ẩn nét mờ
+                    </button>
+                  </div>
+                </div>
+
+                <div id="hanzi-writer-container" class="flex flex-wrap items-center justify-center gap-4 min-h-[170px] py-2">
+                  <!-- Render các ô mễ tại đây -->
+                </div>
+              </div>
+            </div>
+
+            <!-- Bảng danh sách toàn bộ từ mới trong bài -->
+            <div>
+              <h3 class="text-sm font-bold text-slate-700 mb-3">Danh sách từ vựng trong bài (nhấn để học &amp; tập viết)</h3>
+              <div id="vocab-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
+                <!-- Render động -->
+              </div>
+            </div>
+          </section>
+
+          <!-- TAB 2: BÀI KHÓA (课文 1-3) -->
+          <section id="tab-dialogues" class="tab-panel hidden p-5 sm:p-6 space-y-6">
+            <!-- Thanh điều khiển hiển thị & tốc độ -->
+            <div class="flex flex-wrap items-center justify-between gap-3 bg-slate-50 border border-slate-200/80 rounded-xl p-3.5">
+              <div class="flex flex-wrap items-center gap-4">
+                <label class="inline-flex items-center gap-2 text-sm font-medium text-slate-700 cursor-pointer select-none">
+                  <input id="toggle-pinyin" type="checkbox" checked class="w-4 h-4 accent-rose-600 rounded" />
+                  Hiện Pinyin
+                </label>
+                <label class="inline-flex items-center gap-2 text-sm font-medium text-slate-700 cursor-pointer select-none">
+                  <input id="toggle-vi" type="checkbox" checked class="w-4 h-4 accent-rose-600 rounded" />
+                  Hiện nghĩa tiếng Việt
+                </label>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="text-xs font-semibold text-slate-500">Tốc độ đọc:</span>
+                <div class="inline-flex rounded-lg border border-slate-200 bg-white p-0.5">
+                  <button data-rate="0.75" class="rate-btn px-2.5 py-1 rounded-md text-xs font-semibold text-slate-600 hover:bg-slate-100">0.75x</button>
+                  <button data-rate="1.0" class="rate-btn px-2.5 py-1 rounded-md text-xs font-semibold bg-rose-600 text-white">1.0x</button>
+                </div>
+              </div>
+            </div>
+
+            <div id="dialogues-container" class="space-y-6">
+              <!-- Render động -->
+            </div>
+          </section>
+
+          <!-- TAB 3: NGỮ PHÁP & MẸO -->
+          <section id="tab-grammar" class="tab-panel hidden p-5 sm:p-6 space-y-5">
+            <div id="grammar-container" class="space-y-5">
+              <!-- Render động -->
+            </div>
+          </section>
+
+          <!-- TAB 4: LUYỆN TẬP -->
+          <section id="tab-exercises" class="tab-panel hidden p-5 sm:p-6 space-y-5">
+            <div id="exercise-score-banner" class="hidden rounded-xl p-4 border flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <p id="exercise-score-title" class="text-base font-bold"></p>
+                <p id="exercise-score-sub" class="text-xs opacity-80"></p>
+              </div>
+              <button id="btn-ex-reset-top" type="button" class="px-3.5 py-1.5 rounded-lg bg-white/90 hover:bg-white text-slate-800 text-xs font-semibold border border-slate-200 shadow-sm">
+                Làm lại
+              </button>
+            </div>
+
+            <div id="exercises-container" class="space-y-4">
+              <!-- Render động -->
+            </div>
+
+            <div id="exercises-actions" class="pt-2 flex items-center gap-3">
+              <button id="btn-ex-submit" type="button" class="px-5 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-semibold text-sm shadow-sm transition">
+                Nộp bài &amp; Chấm điểm
+              </button>
+              <button id="btn-ex-reset" type="button" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium text-sm transition">
+                Làm lại
+              </button>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- CHẾ ĐỘ ÔN TẬP HÔM NAY (SRS) -->
+      <div id="srs-view" class="hidden flex-1 flex-col max-w-4xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
+        <div class="bg-white rounded-2xl border border-amber-200 shadow-sm p-6 space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+            <div>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100 text-amber-800 mb-1">
+                Lặp lại ngắt quãng • SM-2
+              </span>
+              <h2 class="text-2xl font-bold text-slate-900">Ôn tập hôm nay (SRS)</h2>
+              <p id="srs-view-subtitle" class="text-sm text-slate-500 mt-0.5"></p>
+            </div>
+            <button id="btn-exit-srs" type="button" class="px-4 py-2 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-sm font-medium text-slate-700 transition">
+              ← Quay lại bài học
+            </button>
+          </div>
+
+          <div id="srs-empty-state" class="hidden text-center py-12 space-y-3">
+            <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center mx-auto text-2xl">
+              ✓
+            </div>
+            <h3 class="text-lg font-bold text-slate-800">Hôm nay không còn từ nào đến hạn ôn tập!</h3>
+            <p class="text-sm text-slate-500 max-w-md mx-auto">
+              Hãy mở một bài học và chấm điểm <span class="font-semibold text-slate-700">Quên / Khó / Thuộc</span> trên thẻ Flashcard để hệ thống tự động xếp lịch ôn tập cho bạn.
+            </p>
+            <button id="btn-srs-go-lesson" type="button" class="mt-2 px-5 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-sm font-semibold shadow-sm transition">
+              Bắt đầu học bài ngay
+            </button>
+          </div>
+
+          <div id="srs-active-deck" class="hidden space-y-5">
+            <div class="flex items-center justify-between text-xs text-slate-500">
+              <span id="srs-deck-progress" class="font-semibold text-slate-700">Còn 0 từ cần ôn</span>
+              <span id="srs-deck-source" class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 font-medium"></span>
+            </div>
+
+            <div id="srs-card-stage" class="perspective-1000 cursor-pointer select-none">
+              <div id="srs-card-inner" class="flip-card-inner">
+                <div class="flip-card-face bg-gradient-to-b from-white to-amber-50/30 rounded-2xl border-2 border-amber-200 p-6 flex flex-col justify-between">
+                  <div class="flex items-center justify-between">
+                    <span class="text-xs font-semibold text-amber-700">Mặt trước</span>
+                    <button id="srs-speak-front" type="button" class="p-2 rounded-full bg-rose-50 hover:bg-rose-100 text-rose-600 transition" title="Nghe phát âm">
+                      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+                      </svg>
+                    </button>
+                  </div>
+                  <div class="text-center my-4">
+                    <div id="srs-hanzi" class="font-zh text-6xl sm:text-7xl font-bold text-slate-900"></div>
+                  </div>
+                  <div class="text-center text-xs text-slate-400">Nhấn vào thẻ hoặc Space để xem đáp án</div>
+                </div>
+
+                <div class="flip-card-face flip-card-back bg-gradient-to-b from-amber-50/50 to-white rounded-2xl border-2 border-amber-300 p-6 flex flex-col justify-between">
+                  <div class="flex items-center justify-between">
+                    <span id="srs-back-hanzi" class="font-zh text-2xl font-bold text-slate-900"></span>
+                    <button id="srs-speak-back" type="button" class="p-2 rounded-full bg-rose-50 hover:bg-rose-100 text-rose-600 transition" title="Nghe phát âm">
+                      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+                      </svg>
+                    </button>
+                  </div>
+                  <div class="text-center space-y-2 my-3">
+                    <div id="srs-pinyin" class="text-2xl font-bold text-rose-600"></div>
+                    <div class="flex items-center justify-center flex-wrap gap-2 text-xs">
+                      <span id="srs-pos" class="px-2.5 py-0.5 rounded-md bg-slate-100 text-slate-700 font-semibold"></span>
+                      <span id="srs-hanviet" class="px-2.5 py-0.5 rounded-md bg-amber-100 text-amber-900 font-medium"></span>
+                    </div>
+                    <p id="srs-meaning" class="text-lg font-semibold text-slate-800 pt-1"></p>
+                  </div>
+                  <div class="text-center text-xs text-slate-400">Chọn mức độ nhớ của bạn ở bên dưới</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-3 gap-3 max-w-xl mx-auto">
+              <button data-srs-quality="0" class="srs-deck-rate-btn py-3 px-4 rounded-xl bg-rose-50 hover:bg-rose-100 border border-rose-200 text-rose-700 font-semibold text-sm transition">
+                Quên
+              </button>
+              <button data-srs-quality="3" class="srs-deck-rate-btn py-3 px-4 rounded-xl bg-amber-50 hover:bg-amber-100 border border-amber-200 text-amber-800 font-semibold text-sm transition">
+                Khó
+              </button>
+              <button data-srs-quality="5" class="srs-deck-rate-btn py-3 px-4 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-700 font-semibold text-sm transition">
+                Thuộc
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

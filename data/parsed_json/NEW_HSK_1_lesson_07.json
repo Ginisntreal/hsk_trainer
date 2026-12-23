@@ -1,0 +1,578 @@
+{
+  "lesson_no": 7,
+  "title_zh": "我晚上六点半下班",
+  "title_pinyin": "Wǒ wǎnshang liù diǎn bàn xiàbān",
+  "title_vi": "Em tan làm lúc 6 rưỡi tối",
+  "objectives": [
+    "Có thể nghe hiểu và miêu tả được thời gian xảy ra sự việc.",
+    "Nắm vững cách dùng của trợ từ ngữ khí “吧” (1) khi đưa ra lời đề nghị, thương lượng...",
+    "Nắm vững cách dùng của trợ từ ngữ khí “呢” (2) để xác nhận sự việc.",
+    "Nắm vững vị trí của phó từ, từ ngữ chỉ thời gian khi làm trạng ngữ."
+  ],
+  "vocab": [
+    {
+      "text_no": 1,
+      "hanzi": "现在",
+      "pinyin": "xiànzài",
+      "pos": "dt.",
+      "meaning_vi": "bây giờ, hiện tại",
+      "han_viet": "Hiện tại",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "pos": "lượng.",
+      "meaning_vi": "giờ",
+      "han_viet": "Điểm",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "早上",
+      "pinyin": "zǎoshang",
+      "pos": "dt.",
+      "meaning_vi": "buổi sáng, sáng sớm",
+      "han_viet": "Tảo thượng",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "上午",
+      "pinyin": "shàngwǔ",
+      "pos": "dt.",
+      "meaning_vi": "buổi sáng",
+      "han_viet": "Thượng ngọ",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "分",
+      "pinyin": "fēn",
+      "pos": "lượng.",
+      "meaning_vi": "phút",
+      "han_viet": "Phân",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "课",
+      "pinyin": "kè",
+      "pos": "dt.",
+      "meaning_vi": "tiết học, giờ học",
+      "han_viet": "Khóa",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "下午",
+      "pinyin": "xiàwǔ",
+      "pos": "dt.",
+      "meaning_vi": "buổi chiều",
+      "han_viet": "Hạ ngọ",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "见",
+      "pinyin": "jiàn",
+      "pos": "đgt.",
+      "meaning_vi": "gặp, gặp mặt",
+      "han_viet": "Kiến",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "pos": "trợ.",
+      "meaning_vi": "nhé (dùng ở cuối câu để đưa ra đề nghị, gợi ý, thương lượng hoặc yêu cầu)",
+      "han_viet": "Ba",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "电影院",
+      "pinyin": "diànyǐngyuàn",
+      "pos": "dt.",
+      "meaning_vi": "rạp chiếu phim, rạp chiếu bóng",
+      "han_viet": "Điện ảnh viện",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "看",
+      "pinyin": "kàn",
+      "pos": "đgt.",
+      "meaning_vi": "xem, nhìn, đọc",
+      "han_viet": "Khán",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "电影",
+      "pinyin": "diànyǐng",
+      "pos": "dt.",
+      "meaning_vi": "phim, điện ảnh",
+      "han_viet": "Điện ảnh",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "事",
+      "pinyin": "shì",
+      "pos": "dt.",
+      "meaning_vi": "việc, sự việc",
+      "han_viet": "Sự",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "上课",
+      "pinyin": "shàngkè",
+      "pos": "đgt.",
+      "meaning_vi": "lên lớp, đi học",
+      "han_viet": "Thượng khóa",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "呢",
+      "pinyin": "ne",
+      "pos": "trợ.",
+      "meaning_vi": "đặt ở cuối câu, dùng để nhấn mạnh hoặc duy trì ngữ khí trong câu trần thuật và câu hỏi",
+      "han_viet": "Ni",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "半",
+      "pinyin": "bàn",
+      "pos": "số.",
+      "meaning_vi": "một nửa, rưỡi",
+      "han_viet": "Bán",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "下课",
+      "pinyin": "xiàkè",
+      "pos": "đgt.",
+      "meaning_vi": "tan học",
+      "han_viet": "Hạ khóa",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "在",
+      "pinyin": "zài",
+      "pos": "đgt.",
+      "meaning_vi": "ở, tại",
+      "han_viet": "Tại",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "家",
+      "pinyin": "jiā",
+      "pos": "dt.",
+      "meaning_vi": "nhà",
+      "han_viet": "Gia",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "里",
+      "pinyin": "li/lǐ",
+      "pos": "dt.",
+      "meaning_vi": "trong, bên trong",
+      "han_viet": "Lý",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "晚上",
+      "pinyin": "wǎnshang",
+      "pos": "dt.",
+      "meaning_vi": "buổi tối",
+      "han_viet": "Vãn thượng",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "医院",
+      "pinyin": "yīyuàn",
+      "pos": "dt.",
+      "meaning_vi": "bệnh viện",
+      "han_viet": "Y viện",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "上班",
+      "pinyin": "shàngbān",
+      "pos": "đgt.",
+      "meaning_vi": "đi làm, vào ca",
+      "han_viet": "Thượng ban",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "店",
+      "pinyin": "diàn",
+      "pos": "dt.",
+      "meaning_vi": "cửa hàng, cửa tiệm",
+      "han_viet": "Điếm",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "菜",
+      "pinyin": "cài",
+      "pos": "dt.",
+      "meaning_vi": "thức ăn, món ăn, rau",
+      "han_viet": "Thái",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "分钟",
+      "pinyin": "fēnzhōng",
+      "pos": "lượng.",
+      "meaning_vi": "phút",
+      "han_viet": "Phân chung",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "后",
+      "pinyin": "hòu",
+      "pos": "dt.",
+      "meaning_vi": "sau, sau đó",
+      "han_viet": "Hậu",
+      "is_proper_noun": false
+    }
+  ],
+  "dialogues": [
+    {
+      "text_no": 1,
+      "context_zh": "白家月和安妮在打电话。",
+      "context_vi": "Bạch Gia Nguyệt và Annie đang nói chuyện điện thoại.",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "现在几点？",
+          "pinyin": "Xiànzài jǐ diǎn?",
+          "vi": "Bây giờ là mấy giờ rồi?"
+        },
+        {
+          "speaker": "安妮",
+          "gender": "female",
+          "zh": "早上八点四十。",
+          "pinyin": "Zǎoshang bā diǎn sìshí.",
+          "vi": "8 giờ 40 sáng."
+        },
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "我上午十点十分有课。",
+          "pinyin": "Wǒ shàngwǔ shí diǎn shí fēn yǒu kè.",
+          "vi": "Mình có tiết học lúc 10 giờ 10 phút sáng."
+        },
+        {
+          "speaker": "安妮",
+          "gender": "female",
+          "zh": "好的，我们下午两点见吧。",
+          "pinyin": "Hǎo de, wǒmen xiàwǔ liǎng diǎn jiàn ba.",
+          "vi": "Ừ, vậy chúng ta gặp nhau lúc 2 giờ chiều nhé."
+        }
+      ]
+    },
+    {
+      "text_no": 2,
+      "context_zh": "在校园里，李文遇到白家月。",
+      "context_vi": "Lý Văn gặp Bạch Gia Nguyệt trong khuôn viên trường.",
+      "lines": [
+        {
+          "speaker": "李文",
+          "gender": "male",
+          "zh": "下午我想去电影院看电影，你去吗？",
+          "pinyin": "Xiàwǔ wǒ xiǎng qù diànyǐngyuàn kàn diànyǐng, nǐ qù ma?",
+          "vi": "Chiều nay mình muốn đi xem phim ở rạp chiếu phim. Bạn có đi không?"
+        },
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "我不想去，下午还有事。",
+          "pinyin": "Wǒ bù xiǎng qù, xiàwǔ hái yǒu shì.",
+          "vi": "Mình không muốn đi. Chiều nay mình còn có việc."
+        },
+        {
+          "speaker": "李文",
+          "gender": "male",
+          "zh": "好的。明天呢？",
+          "pinyin": "Hǎo de. Míngtiān ne?",
+          "vi": "Ừ. Vậy ngày mai thì sao?"
+        },
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "我明天下午两点还上课呢，四点半下课。",
+          "pinyin": "Wǒ míngtiān xiàwǔ liǎng diǎn hái shàngkè ne, sì diǎn bàn xiàkè.",
+          "vi": "2 giờ chiều mai mình phải lên lớp, 4 giờ rưỡi tan học."
+        }
+      ]
+    },
+    {
+      "text_no": 3,
+      "context_zh": "王一雪在办公室给刘明打电话。",
+      "context_vi": "Vương Nhất Tuyết đang gọi điện cho Lưu Minh ở trong phòng làm việc.",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "喂，你在哪儿呢？",
+          "pinyin": "Wèi, nǐ zài nǎr ne?",
+          "vi": "A lô, anh đang ở đâu thế?"
+        },
+        {
+          "speaker": "刘明",
+          "gender": "male",
+          "zh": "我在家里呢。",
+          "pinyin": "Wǒ zài jiā li ne.",
+          "vi": "Anh đang ở nhà."
+        },
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "我晚上六点半下班。",
+          "pinyin": "Wǒ wǎnshang liù diǎn bàn xiàbān.",
+          "vi": "Em tan làm lúc 6 rưỡi tối."
+        },
+        {
+          "speaker": "刘明",
+          "gender": "male",
+          "zh": "我八点去医院上班。",
+          "pinyin": "Wǒ bā diǎn qù yīyuàn shàngbān.",
+          "vi": "8 giờ anh đến bệnh viện làm việc."
+        },
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "好的，你去店里买些菜吧。",
+          "pinyin": "Hǎo de, nǐ qù diàn li mǎi xiē cài ba.",
+          "vi": "Vâng, anh ra cửa hàng mua ít thức ăn nhé."
+        },
+        {
+          "speaker": "刘明",
+          "gender": "male",
+          "zh": "好，我十分钟后去。",
+          "pinyin": "Hǎo, wǒ shí fēnzhōng hòu qù.",
+          "vi": "Ừ, 10 phút nữa anh đi."
+        }
+      ]
+    }
+  ],
+  "grammar_notes": [
+    {
+      "note_type": "grammar",
+      "title_zh": "时间的表达（2）",
+      "title_vi": "Cách diễn đạt thời gian (2)",
+      "explanation_vi": "1) “点” và “分” dùng để biểu thị thời điểm cụ thể: giờ chẵn dùng “点”; giờ lẻ phút dùng “分” (có thể lược bỏ “分”, nhưng khi là “十分” thì không lược bỏ; khi số phút dưới 10 cần đọc thêm “零” trước số phút).\n2) Các danh từ chỉ thời gian như “上午、中午、下午、晚上” diễn đạt khoảng thời gian, phía sau có thể thêm trực tiếp thời điểm cụ thể.",
+      "examples": [
+        {
+          "zh": "二十一点十分",
+          "pinyin": "èrshíyī diǎn shí fēn",
+          "vi": "21 giờ 10 phút (21:10)"
+        },
+        {
+          "zh": "二十二点零五",
+          "pinyin": "èrshí'èr diǎn líng wǔ",
+          "vi": "22 giờ 05 phút (22:05)"
+        },
+        {
+          "zh": "下午两点半",
+          "pinyin": "xiàwǔ liǎng diǎn bàn",
+          "vi": "2 giờ rưỡi chiều"
+        },
+        {
+          "zh": "晚上九点十分",
+          "pinyin": "wǎnshang jiǔ diǎn shí fēn",
+          "vi": "9 giờ 10 phút tối"
+        }
+      ]
+    },
+    {
+      "note_type": "grammar",
+      "title_zh": "语气助词“吧”（1）",
+      "title_vi": "Trợ từ ngữ khí “吧” (1)",
+      "explanation_vi": "Trợ từ ngữ khí “吧” được đọc thanh nhẹ (ba), đứng cuối câu, biểu thị đề nghị, bàn bạc, khuyên nhủ hoặc yêu cầu.",
+      "examples": [
+        {
+          "zh": "我们下午三点见吧。",
+          "pinyin": "Wǒmen xiàwǔ sān diǎn jiàn ba.",
+          "vi": "Chúng ta gặp nhau lúc 3 giờ chiều nhé."
+        },
+        {
+          "zh": "你去超市买吧。",
+          "pinyin": "Nǐ qù chāoshì mǎi ba.",
+          "vi": "Bạn ra siêu thị mua đi."
+        },
+        {
+          "zh": "我们去西安饭店吃晚饭吧。",
+          "pinyin": "Wǒmen qù Xī'ān Fàndiàn chī wǎnfàn ba.",
+          "vi": "Chúng ta đến nhà hàng Tây An ăn tối nhé."
+        }
+      ]
+    },
+    {
+      "note_type": "grammar",
+      "title_zh": "副词、时间词语作状语的位置",
+      "title_vi": "Vị trí của phó từ, từ ngữ chỉ thời gian khi làm trạng ngữ",
+      "explanation_vi": "Trong tiếng Trung Quốc, phó từ và từ ngữ chỉ thời gian khi làm trạng ngữ trong câu thường được đặt trước động từ hoặc tính từ.",
+      "examples": [
+        {
+          "zh": "我不想去。",
+          "pinyin": "Wǒ bù xiǎng qù.",
+          "vi": "Tôi không muốn đi."
+        },
+        {
+          "zh": "妹妹很高兴。",
+          "pinyin": "Mèimei hěn gāoxìng.",
+          "vi": "Em gái rất vui."
+        },
+        {
+          "zh": "她上午十点半上课。",
+          "pinyin": "Tā shàngwǔ shí diǎn bàn shàngkè.",
+          "vi": "Cô ấy lên lớp lúc 10 giờ rưỡi sáng."
+        }
+      ]
+    },
+    {
+      "note_type": "grammar",
+      "title_zh": "语气助词“呢”（2）",
+      "title_vi": "Trợ từ ngữ khí “呢” (2)",
+      "explanation_vi": "Trợ từ ngữ khí “呢” đứng cuối câu để biểu thị một sự thực được xác nhận. Cấu trúc cơ bản: ……呢。",
+      "examples": [
+        {
+          "zh": "我明天下午两点还上课呢。",
+          "pinyin": "Wǒ míngtiān xiàwǔ liǎng diǎn hái shàngkè ne.",
+          "vi": "2 giờ chiều mai tôi vẫn còn lên lớp đấy."
+        },
+        {
+          "zh": "妹妹会做两个菜呢。",
+          "pinyin": "Mèimei huì zuò liǎng gè cài ne.",
+          "vi": "Em gái biết nấu hai món ăn đấy."
+        },
+        {
+          "zh": "李文晚上还有事呢。",
+          "pinyin": "Lǐ Wén wǎnshang hái yǒu shì ne.",
+          "vi": "Buổi tối Lý Văn vẫn còn có việc đấy."
+        }
+      ]
+    },
+    {
+      "note_type": "tip",
+      "title_zh": "方位词“里”的读音",
+      "title_vi": "Cách đọc phương vị từ “里”",
+      "explanation_vi": "Khi “里” là phương vị từ, đứng sau các danh từ như “家” (nhà), “超市” (siêu thị), thì thường đọc thanh nhẹ “li”. Nhưng trong các từ ngữ như “里边”, thì “里” cần đọc thanh ba “lǐ”.",
+      "examples": [
+        {
+          "zh": "我在家里呢。",
+          "pinyin": "Wǒ zài jiā li ne.",
+          "vi": "Tôi đang ở trong nhà."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "她星期天没有___。",
+        "pinyin": "Tā Xīngqītiān méiyǒu ___.",
+        "options": [
+          "课",
+          "见",
+          "现在",
+          "医院"
+        ],
+        "answer": "课",
+        "explanation_vi": "“没有课” nghĩa là không có tiết học (không phải đi học)."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "白家月：对不起，我___有事呢，你去吧。李文：好的，你忙吧。",
+        "pinyin": "Bái Jiāyuè: Duìbuqǐ, wǒ ___ yǒu shì ne, nǐ qù ba.",
+        "options": [
+          "医院",
+          "课",
+          "现在",
+          "见"
+        ],
+        "answer": "现在",
+        "explanation_vi": "Từ chỉ thời gian “现在” (bây giờ) đặt trước động từ “有” làm trạng ngữ."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "王一雪：你今天晚上几点去___上班？刘明：晚上八点。",
+        "pinyin": "Wáng Yīxuě: Nǐ jīntiān wǎnshang jǐ diǎn qù ___ shàngbān?",
+        "options": [
+          "十二点半",
+          "医院",
+          "课",
+          "见"
+        ],
+        "answer": "医院",
+        "explanation_vi": "“去医院上班” nghĩa là đến bệnh viện làm việc."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Cách đọc chuẩn của thời điểm 22:05 trong tiếng Trung là gì?",
+        "prompt_zh": "22:05",
+        "pinyin": "",
+        "options": [
+          "二十二点五分",
+          "二十二点零五",
+          "二十二点半",
+          "二十二点十分"
+        ],
+        "answer": "二十二点零五",
+        "explanation_vi": "Khi số phút dưới 10, cần đọc thêm “零” trước số phút: 二十二点零五."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền động từ thích hợp vào chỗ trống (Chúng ta gặp nhau lúc 2 giờ chiều nhé):",
+        "prompt_zh": "我们中午十二点半下课，下午两点___吧。",
+        "pinyin": "Wǒmen zhōngwǔ shí'èr diǎn bàn xiàkè, xiàwǔ liǎng diǎn ___ ba.",
+        "options": [],
+        "answer": "见",
+        "explanation_vi": "“两点见吧” có nghĩa là gặp nhau lúc 2 giờ nhé."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền trợ từ ngữ khí thích hợp để đưa ra lời đề nghị:",
+        "prompt_zh": "你去店里买些菜___。",
+        "pinyin": "Nǐ qù diàn li mǎi xiē cài ___.",
+        "options": [],
+        "answer": "吧",
+        "explanation_vi": "Trợ từ ngữ khí “吧” đứng cuối câu biểu thị lời đề nghị, gợi ý."
+      }
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "lesson_no": 5,
+  "title_zh": "今天我休息",
+  "title_pinyin": "Jīntiān wǒ xiūxi",
+  "title_vi": "Hôm nay anh được nghỉ",
+  "objectives": [
+    "Có thể nghe hiểu, đọc hiểu và miêu tả được ngày tháng xảy ra sự việc hoặc hành động theo cách diễn đạt thông thường trong tiếng Trung Quốc.",
+    "Có thể nghe hiểu và sử dụng được động từ năng nguyện “会” để diễn đạt việc biết hoặc có khả năng làm một việc gì đó.",
+    "Nắm vững cách sử dụng của câu vị ngữ danh từ."
+  ],
+  "vocab": [
+    {
+      "text_no": 1,
+      "hanzi": "今天",
+      "pinyin": "jīntiān",
+      "pos": "dt.",
+      "meaning_vi": "hôm nay",
+      "han_viet": "Kim thiên",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "号",
+      "pinyin": "hào",
+      "pos": "lượng.",
+      "meaning_vi": "ngày, mùng",
+      "han_viet": "Hiệu",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "月",
+      "pinyin": "yuè",
+      "pos": "dt.",
+      "meaning_vi": "tháng",
+      "han_viet": "Nguyệt",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "日",
+      "pinyin": "rì",
+      "pos": "lượng.",
+      "meaning_vi": "ngày",
+      "han_viet": "Nhật",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "星期",
+      "pinyin": "xīngqī",
+      "pos": "dt.",
+      "meaning_vi": "thứ, tuần",
+      "han_viet": "Tinh kỳ",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "星期日",
+      "pinyin": "Xīngqīrì",
+      "pos": "dt.",
+      "meaning_vi": "Chủ nhật",
+      "han_viet": "Tinh kỳ nhật",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "星期天",
+      "pinyin": "Xīngqītiān",
+      "pos": "dt.",
+      "meaning_vi": "Chủ nhật",
+      "han_viet": "Tinh kỳ thiên",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "休息",
+      "pinyin": "xiūxi",
+      "pos": "đgt.",
+      "meaning_vi": "nghỉ, nghỉ ngơi",
+      "han_viet": "Hưu tức",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "会",
+      "pinyin": "huì",
+      "pos": "đtnn.",
+      "meaning_vi": "biết, có thể",
+      "han_viet": "Hội",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "做饭",
+      "pinyin": "zuò fàn",
+      "pos": "cụm từ",
+      "meaning_vi": "nấu ăn",
+      "han_viet": "Tác phạn",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "pos": "đgt.",
+      "meaning_vi": "làm, nấu",
+      "han_viet": "Tác",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "面条儿",
+      "pinyin": "miàntiáor",
+      "pos": "dt.",
+      "meaning_vi": "mì, mì sợi",
+      "han_viet": "Diện điều nhi",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "饺子",
+      "pinyin": "jiǎozi",
+      "pos": "dt.",
+      "meaning_vi": "sủi cảo",
+      "han_viet": "Giảo tử",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "一些",
+      "pinyin": "yìxiē",
+      "pos": "sl.",
+      "meaning_vi": "một số, một vài",
+      "han_viet": "Nhất ta",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "菜",
+      "pinyin": "cài",
+      "pos": "dt.",
+      "meaning_vi": "món ăn, rau",
+      "han_viet": "Thái",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "下班",
+      "pinyin": "xiàbān",
+      "pos": "đgt.",
+      "meaning_vi": "tan làm, tan ca",
+      "han_viet": "Hạ ban",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "新",
+      "pinyin": "xīn",
+      "pos": "tt.",
+      "meaning_vi": "mới",
+      "han_viet": "Tân",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "电脑",
+      "pinyin": "diànnǎo",
+      "pos": "dt.",
+      "meaning_vi": "máy tính, máy vi tính",
+      "han_viet": "Điện não",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "真",
+      "pinyin": "zhēn",
+      "pos": "phó.",
+      "meaning_vi": "thật, thực sự",
+      "han_viet": "Chân",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "好看",
+      "pinyin": "hǎokàn",
+      "pos": "tt.",
+      "meaning_vi": "đẹp",
+      "han_viet": "Hảo khán",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan",
+      "pos": "đgt.",
+      "meaning_vi": "thích",
+      "han_viet": "Hỉ hoan",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "它",
+      "pinyin": "tā",
+      "pos": "đt.",
+      "meaning_vi": "nó",
+      "han_viet": "Tha",
+      "is_proper_noun": false
+    }
+  ],
+  "dialogues": [
+    {
+      "text_no": 1,
+      "context_zh": "在家里，刘明和王一雪在聊天儿。",
+      "context_vi": "Lưu Minh và Vương Nhất Tuyết đang trò chuyện ở trong nhà.",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "今天几号？",
+          "pinyin": "Jīntiān jǐ hào?",
+          "vi": "Hôm nay ngày mấy anh nhỉ?"
+        },
+        {
+          "speaker": "刘明",
+          "gender": "male",
+          "zh": "今天9月8号。",
+          "pinyin": "Jīntiān jiǔ yuè bā hào.",
+          "vi": "Hôm nay là ngày 8 tháng 9."
+        },
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "星期几？",
+          "pinyin": "Xīngqī jǐ?",
+          "vi": "Thứ mấy vậy?"
+        },
+        {
+          "speaker": "刘明",
+          "gender": "male",
+          "zh": "星期日。今天我休息。",
+          "pinyin": "Xīngqīrì. Jīntiān wǒ xiūxi.",
+          "vi": "Chủ nhật. Hôm nay anh được nghỉ."
+        }
+      ]
+    },
+    {
+      "text_no": 2,
+      "context_zh": "在公司里，王一雪和杨同乐休息时聊天儿。",
+      "context_vi": "Vương Nhất Tuyết và Dương Đồng Lạc đang trò chuyện trong giờ nghỉ tại công ty.",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "你会做饭吗？",
+          "pinyin": "Nǐ huì zuò fàn ma?",
+          "vi": "Em có biết nấu ăn không?"
+        },
+        {
+          "speaker": "杨同乐",
+          "gender": "male",
+          "zh": "我会做。",
+          "pinyin": "Wǒ huì zuò.",
+          "vi": "Em biết."
+        },
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "你会做什么？",
+          "pinyin": "Nǐ huì zuò shénme?",
+          "vi": "Em biết nấu món gì?"
+        },
+        {
+          "speaker": "杨同乐",
+          "gender": "male",
+          "zh": "我会做面条儿、饺子，也会做一些菜。星期天我也做饭。",
+          "pinyin": "Wǒ huì zuò miàntiáor, jiǎozi, yě huì zuò yìxiē cài. Xīngqītiān wǒ yě zuò fàn.",
+          "vi": "Em biết nấu mì, sủi cảo và biết chế biến một số món ăn khác. Chủ nhật em cũng nấu ăn."
+        }
+      ]
+    },
+    {
+      "text_no": 3,
+      "context_zh": "在公司里，王一雪和杨同乐下班时聊天儿。",
+      "context_vi": "Vương Nhất Tuyết và Dương Đồng Lạc đang trò chuyện sau giờ làm ở công ty.",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "同乐，下班吗？",
+          "pinyin": "Tónglè, xiàbān ma?",
+          "vi": "Đồng Lạc, em tan làm chưa?"
+        },
+        {
+          "speaker": "杨同乐",
+          "gender": "male",
+          "zh": "下班。",
+          "pinyin": "Xiàbān.",
+          "vi": "Em tan làm rồi."
+        },
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "这是你的新电脑吗？",
+          "pinyin": "Zhè shì nǐ de xīn diànnǎo ma?",
+          "vi": "Đây là máy tính mới của em à?"
+        },
+        {
+          "speaker": "杨同乐",
+          "gender": "male",
+          "zh": "是的，是我的新电脑。",
+          "pinyin": "Shì de, shì wǒ de xīn diànnǎo.",
+          "vi": "Đúng vậy, đây là máy tính mới của em."
+        },
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "真好看！",
+          "pinyin": "Zhēn hǎokàn!",
+          "vi": "Đẹp thật đấy!"
+        },
+        {
+          "speaker": "杨同乐",
+          "gender": "male",
+          "zh": "我也很喜欢它。",
+          "pinyin": "Wǒ yě hěn xǐhuan tā.",
+          "vi": "Em cũng rất thích nó."
+        }
+      ]
+    }
+  ],
+  "grammar_notes": [
+    {
+      "note_type": "grammar",
+      "title_zh": "时间的表达（1）",
+      "title_vi": "Cách diễn đạt thời gian (1): Năm, tháng, ngày và thứ",
+      "explanation_vi": "Trật tự diễn đạt ngày tháng và thứ trong tiếng Trung Quốc đi từ lớn đến nhỏ: 年 (năm) → 月 (tháng) → 日/号 (ngày) → 星期 (thứ). Các tháng từ Tháng 1 đến Tháng 12 là 一月 đến 十二月; các thứ từ Thứ Hai đến Thứ Bảy là 星期一 đến 星期六, Chủ nhật là 星期日 hoặc 星期天.",
+      "examples": [
+        {
+          "zh": "1992年5月16日/号，星期六",
+          "pinyin": "yī jiǔ jiǔ èr nián wǔ yuè shíliù rì / hào, Xīngqīliù",
+          "vi": "Thứ Bảy, ngày 16 tháng 5 năm 1992"
+        },
+        {
+          "zh": "今天是2025年5月22号。",
+          "pinyin": "Jīntiān shì èr líng èr wǔ nián wǔ yuè èrshí'èr hào.",
+          "vi": "Hôm nay là ngày 22 tháng 5 năm 2025."
+        },
+        {
+          "zh": "明天是2024年8月18号，星期天。",
+          "pinyin": "Míngtiān shì èr líng èr sì nián bā yuè shíbā hào, Xīngqītiān.",
+          "vi": "Ngày mai là Chủ nhật, ngày 18 tháng 8 năm 2024."
+        }
+      ]
+    },
+    {
+      "note_type": "grammar",
+      "title_zh": "名词谓语句",
+      "title_vi": "Câu có vị ngữ danh từ",
+      "explanation_vi": "Trong câu vị ngữ danh từ, thành phần vị ngữ chỉ gồm danh từ hoặc cụm từ có tính chất danh từ (không cần động từ “是”), thường dùng để diễn đạt thời gian, ngày tháng, tuổi tác...",
+      "examples": [
+        {
+          "zh": "今天几号？—— 今天5月1号。",
+          "pinyin": "Jīntiān jǐ hào? — Jīntiān wǔ yuè yī hào.",
+          "vi": "Hôm nay ngày mấy? — Hôm nay ngày 1 tháng 5."
+        },
+        {
+          "zh": "我妹妹12岁。",
+          "pinyin": "Wǒ mèimei shí'èr suì.",
+          "vi": "Em gái tôi 12 tuổi."
+        }
+      ]
+    },
+    {
+      "note_type": "grammar",
+      "title_zh": "能愿动词“会”",
+      "title_vi": "Động từ năng nguyện “会”",
+      "explanation_vi": "“会” đặt trước động từ để biểu thị việc biết hoặc có khả năng thực hiện một hành động nào đó thông qua học tập, rèn luyện. Hình thức phủ định là “不会”.",
+      "examples": [
+        {
+          "zh": "你会做饭吗？",
+          "pinyin": "Nǐ huì zuò fàn ma?",
+          "vi": "Bạn có biết nấu ăn không?"
+        },
+        {
+          "zh": "我会做面条儿。",
+          "pinyin": "Wǒ huì zuò miàntiáor.",
+          "vi": "Mình biết nấu mì."
+        },
+        {
+          "zh": "我不会做菜。",
+          "pinyin": "Wǒ bú huì zuò cài.",
+          "vi": "Mình không biết nấu các món ăn."
+        }
+      ]
+    },
+    {
+      "note_type": "tip",
+      "title_zh": "“号”与“日”、“星期日”与“星期天”",
+      "title_vi": "Cách nói khác của ngày và Chủ nhật",
+      "explanation_vi": "Khi nói ngày trong tháng, ngoài “号” (thường dùng trong văn nói), còn có thể nói “日” (thường dùng trong văn viết, ví dụ: 9月8日). Chủ nhật ngoài “星期日” còn có thể nói là “星期天”.",
+      "examples": [
+        {
+          "zh": "9月8号 / 9月8日",
+          "pinyin": "jiǔ yuè bā hào / jiǔ yuè bā rì",
+          "vi": "Ngày 8 tháng 9"
+        },
+        {
+          "zh": "星期日 / 星期天",
+          "pinyin": "Xīngqīrì / Xīngqītiān",
+          "vi": "Chủ nhật"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống (Bài tập tổng hợp 1):",
+        "prompt_zh": "今天___。",
+        "pinyin": "Jīntiān ___.",
+        "options": [
+          "6月22号",
+          "新",
+          "真",
+          "喜欢"
+        ],
+        "answer": "6月22号",
+        "explanation_vi": "Câu vị ngữ danh từ chỉ ngày tháng: “今天6月22号。” (Hôm nay là ngày 22 tháng 6)."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống (Bài tập tổng hợp 2):",
+        "prompt_zh": "杨同乐有一个___电脑。",
+        "pinyin": "Yáng Tónglè yǒu yí gè ___ diànnǎo.",
+        "options": [
+          "新",
+          "菜",
+          "真",
+          "喜欢"
+        ],
+        "answer": "新",
+        "explanation_vi": "Tính từ “新” (mới) làm định ngữ cho “电脑”: 'Dương Đồng Lạc có một chiếc máy tính mới.'."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống (Bài tập tổng hợp 3):",
+        "prompt_zh": "王一雪：你会做这两个___吗？ 杨同乐：我会做。",
+        "pinyin": "Wáng Yīxuě: Nǐ huì zuò zhè liǎng gè ___ ma? Yáng Tónglè: Wǒ huì zuò.",
+        "options": [
+          "菜",
+          "新",
+          "真",
+          "喜欢"
+        ],
+        "answer": "菜",
+        "explanation_vi": "Danh từ “菜” (món ăn): 'Em có biết nấu hai món này không?'."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền phó từ thích hợp để khen máy tính đẹp (Bài tập tổng hợp 4a):",
+        "prompt_zh": "王一雪：你的电脑___好看！",
+        "pinyin": "Wáng Yīxuě: Nǐ de diànnǎo ___ hǎokàn!",
+        "options": [],
+        "answer": "真",
+        "explanation_vi": "Phó từ “真” (thật, thực sự) đứng trước tính từ “好看” để biểu thị cảm thán: 'Máy tính của em đẹp thật đấy!'."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền động từ thích hợp vào câu trả lời của Dương Đồng Lạc (Bài tập tổng hợp 4b):",
+        "prompt_zh": "杨同乐：我也很___。",
+        "pinyin": "Yáng Tónglè: Wǒ yě hěn ___.",
+        "options": [],
+        "answer": "喜欢",
+        "explanation_vi": "Động từ “喜欢” (thích): 'Em cũng rất thích.'."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Trật tự đúng khi diễn đạt ngày tháng năm và thứ trong tiếng Trung Quốc là gì?",
+        "prompt_zh": "2024年10月22日，星期二",
+        "pinyin": "èr líng èr sì nián shí yuè èrshí'èr rì, Xīngqī'èr",
+        "options": [
+          "Năm → Tháng → Ngày → Thứ",
+          "Thứ → Ngày → Tháng → Năm",
+          "Ngày → Tháng → Năm → Thứ",
+          "Tháng → Ngày → Năm → Thứ"
+        ],
+        "answer": "Năm → Tháng → Ngày → Thứ",
+        "explanation_vi": "Tiếng Trung diễn đạt thời gian từ đơn vị lớn đến nhỏ: 年 (năm) → 月 (tháng) → 日/号 (ngày) → 星期 (thứ)."
+      }
+    }
+  ]
+}

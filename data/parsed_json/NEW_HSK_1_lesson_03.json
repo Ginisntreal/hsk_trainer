@@ -1,0 +1,490 @@
+{
+  "lesson_no": 3,
+  "title_zh": "我是中国人",
+  "title_pinyin": "Wǒ shì Zhōngguó rén",
+  "title_vi": "Mình là người Trung Quốc",
+  "objectives": [
+    "Có thể nghe hiểu và sử dụng được câu chữ “是” để diễn đạt sự đồng nhất hoặc phân loại.",
+    "Nắm vững cách dùng của trợ từ kết cấu “的”.",
+    "Nắm vững cách dùng của câu hỏi “có... (hay) không?” sử dụng từ “吗”."
+  ],
+  "vocab": [
+    {
+      "text_no": 1,
+      "hanzi": "人",
+      "pinyin": "rén",
+      "pos": "dt.",
+      "meaning_vi": "người",
+      "han_viet": "Nhân",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "的",
+      "pinyin": "de",
+      "pos": "trợ.",
+      "meaning_vi": "của (dùng sau định ngữ)",
+      "han_viet": "Đích",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "中国",
+      "pinyin": "Zhōngguó",
+      "pos": "danh từ riêng",
+      "meaning_vi": "Trung Quốc (tên nước)",
+      "han_viet": "Trung Quốc",
+      "is_proper_noun": true
+    },
+    {
+      "text_no": 1,
+      "hanzi": "法国",
+      "pinyin": "Fǎguó",
+      "pos": "danh từ riêng",
+      "meaning_vi": "Pháp (tên nước)",
+      "han_viet": "Pháp Quốc",
+      "is_proper_noun": true
+    },
+    {
+      "text_no": 1,
+      "hanzi": "中文",
+      "pinyin": "Zhōngwén",
+      "pos": "danh từ riêng",
+      "meaning_vi": "tiếng Trung Quốc",
+      "han_viet": "Trung văn",
+      "is_proper_noun": true
+    },
+    {
+      "text_no": 2,
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "pos": "đt.",
+      "meaning_vi": "này, đây",
+      "han_viet": "Giá",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "谁",
+      "pinyin": "shéi/shuí",
+      "pos": "đt.",
+      "meaning_vi": "ai",
+      "han_viet": "Thùy",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "女朋友",
+      "pinyin": "nǚpéngyou",
+      "pos": "dt.",
+      "meaning_vi": "bạn gái, người yêu",
+      "han_viet": "Nữ bằng hữu",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "哪",
+      "pinyin": "nǎ",
+      "pos": "đt.",
+      "meaning_vi": "nào",
+      "han_viet": "Na",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "国",
+      "pinyin": "guó",
+      "pos": "dt.",
+      "meaning_vi": "quốc gia, đất nước",
+      "han_viet": "Quốc",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "她",
+      "pinyin": "tā",
+      "pos": "đt.",
+      "meaning_vi": "cô ấy, chị ấy, bạn ấy...",
+      "han_viet": "Tha",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "泰国",
+      "pinyin": "Tàiguó",
+      "pos": "danh từ riêng",
+      "meaning_vi": "Thái Lan (tên nước)",
+      "han_viet": "Thái Quốc",
+      "is_proper_noun": true
+    },
+    {
+      "text_no": 3,
+      "hanzi": "喂",
+      "pinyin": "wèi",
+      "pos": "ct.",
+      "meaning_vi": "a lô",
+      "han_viet": "Uy",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "姐姐",
+      "pinyin": "jiějie",
+      "pos": "dt.",
+      "meaning_vi": "chị gái",
+      "han_viet": "Tỷ tỷ",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "工作",
+      "pinyin": "gōngzuò",
+      "pos": "dt.",
+      "meaning_vi": "công việc",
+      "han_viet": "Công tác",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "还",
+      "pinyin": "hái",
+      "pos": "phó.",
+      "meaning_vi": "vẫn",
+      "han_viet": "Hoàn",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "忙",
+      "pinyin": "máng",
+      "pos": "tt.",
+      "meaning_vi": "bận, bận rộn",
+      "han_viet": "Mang",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "pos": "trợ.",
+      "meaning_vi": "... phải không? (dùng ở cuối câu để hỏi)",
+      "han_viet": "Ma",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "对",
+      "pinyin": "duì",
+      "pos": "tt.",
+      "meaning_vi": "đúng",
+      "han_viet": "Đối",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "太",
+      "pinyin": "tài",
+      "pos": "phó.",
+      "meaning_vi": "quá, lắm",
+      "han_viet": "Thái",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "pos": "đt.",
+      "meaning_vi": "chúng tôi, chúng ta (đại từ nhân xưng ngôi thứ nhất số nhiều)",
+      "han_viet": "Ngã môn",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "pos": "đgt.",
+      "meaning_vi": "nhớ",
+      "han_viet": "Tưởng",
+      "is_proper_noun": false
+    }
+  ],
+  "dialogues": [
+    {
+      "text_no": 1,
+      "context_zh": "在校园里，李文和白家月第一次相遇，两人继续聊天儿。",
+      "context_vi": "Lý Văn và Bạch Gia Nguyệt gặp nhau lần đầu, hai người tiếp tục trò chuyện trong khuôn viên trường.",
+      "lines": [
+        {
+          "speaker": "李文",
+          "gender": "male",
+          "zh": "我是中国人。",
+          "pinyin": "Wǒ shì Zhōngguó rén.",
+          "vi": "Mình là người Trung Quốc."
+        },
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "我是法国人。我的中文老师也是中国人。",
+          "pinyin": "Wǒ shì Fǎguó rén. Wǒ de Zhōngwén lǎoshī yě shì Zhōngguó rén.",
+          "vi": "Mình là người Pháp. Giáo viên tiếng Trung Quốc của mình cũng là người Trung Quốc."
+        }
+      ]
+    },
+    {
+      "text_no": 2,
+      "context_zh": "在教室里，下课后，安妮在看陈天中手机里的照片。",
+      "context_vi": "Sau giờ học, Annie đang xem ảnh trên điện thoại di động của Trần Thiên Trung ở trong lớp học.",
+      "lines": [
+        {
+          "speaker": "安妮",
+          "gender": "female",
+          "zh": "这是谁？",
+          "pinyin": "Zhè shì shéi?",
+          "vi": "Đây là ai vậy?"
+        },
+        {
+          "speaker": "陈天中",
+          "gender": "male",
+          "zh": "这是我女朋友。",
+          "pinyin": "Zhè shì wǒ nǚpéngyou.",
+          "vi": "Đây là bạn gái mình."
+        },
+        {
+          "speaker": "安妮",
+          "gender": "female",
+          "zh": "你女朋友是哪国人？",
+          "pinyin": "Nǐ nǚpéngyou shì nǎ guó rén?",
+          "vi": "Bạn gái của bạn là người nước nào?"
+        },
+        {
+          "speaker": "陈天中",
+          "gender": "male",
+          "zh": "她也是泰国人。",
+          "pinyin": "Tā yě shì Tàiguó rén.",
+          "vi": "Cô ấy cũng là người Thái Lan."
+        }
+      ]
+    },
+    {
+      "text_no": 3,
+      "context_zh": "在家里，王一雪给王一飞打视频电话。",
+      "context_vi": "Vương Nhất Tuyết đang gọi video cho Vương Nhất Phi ở trong nhà.",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "喂，一飞！",
+          "pinyin": "Wèi, Yīfēi!",
+          "vi": "A lô, Nhất Phi à!"
+        },
+        {
+          "speaker": "王一飞",
+          "gender": "female",
+          "zh": "姐姐！",
+          "pinyin": "Jiějie!",
+          "vi": "Vâng, chị!"
+        },
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "你工作还忙吗？",
+          "pinyin": "Nǐ gōngzuò hái máng ma?",
+          "vi": "Công việc của em vẫn bận lắm à?"
+        },
+        {
+          "speaker": "王一飞",
+          "gender": "female",
+          "zh": "对，还很忙。你也很忙吗？",
+          "pinyin": "Duì, hái hěn máng. Nǐ yě hěn máng ma?",
+          "vi": "Vâng, vẫn rất bận. Chị cũng bận lắm phải không?"
+        },
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "我不太忙。我们很想你。",
+          "pinyin": "Wǒ bú tài máng. Wǒmen hěn xiǎng nǐ.",
+          "vi": "Chị không bận lắm. Mọi người đều rất nhớ em."
+        },
+        {
+          "speaker": "王一飞",
+          "gender": "female",
+          "zh": "我也想你们。",
+          "pinyin": "Wǒ yě xiǎng nǐmen.",
+          "vi": "Em cũng nhớ mọi người."
+        }
+      ]
+    }
+  ],
+  "grammar_notes": [
+    {
+      "note_type": "grammar",
+      "title_zh": "“是”字句",
+      "title_vi": "Câu chữ “是”",
+      "explanation_vi": "Câu chữ “是” được dùng để định danh người hoặc sự vật (biểu thị đồng nhất hoặc phân loại). Hình thức phủ định là “不是”.",
+      "examples": [
+        {
+          "zh": "我是法国人。",
+          "pinyin": "Wǒ shì Fǎguó rén.",
+          "vi": "Mình là người Pháp."
+        },
+        {
+          "zh": "她是中文老师。",
+          "pinyin": "Tā shì Zhōngwén lǎoshī.",
+          "vi": "Cô ấy là giáo viên tiếng Trung Quốc."
+        },
+        {
+          "zh": "我老师不是法国人。",
+          "pinyin": "Wǒ lǎoshī bú shì Fǎguó rén.",
+          "vi": "Giáo viên của mình không phải là người Pháp."
+        }
+      ]
+    },
+    {
+      "note_type": "grammar",
+      "title_zh": "结构助词“的”",
+      "title_vi": "Trợ từ kết cấu “的”",
+      "explanation_vi": "Trợ từ kết cấu “的” được đặt giữa định ngữ và trung tâm ngữ để diễn đạt mối quan hệ sở hữu. Trong trường hợp trước “的” là đại từ nhân xưng, sau “的” là từ chỉ quan hệ thân thuộc hoặc danh từ chỉ người, “的” có thể được lược bỏ (ví dụ: 我老师, 我学生, 你同学, 我妈妈).",
+      "examples": [
+        {
+          "zh": "白家月的中文老师",
+          "pinyin": "Bái Jiāyuè de Zhōngwén lǎoshī",
+          "vi": "Giáo viên tiếng Trung Quốc của Bạch Gia Nguyệt"
+        },
+        {
+          "zh": "你的名字",
+          "pinyin": "nǐ de míngzi",
+          "vi": "Tên của bạn"
+        },
+        {
+          "zh": "我老师 / 我妈妈",
+          "pinyin": "wǒ lǎoshī / wǒ māma",
+          "vi": "Thầy/cô giáo của tôi / Mẹ tôi"
+        }
+      ]
+    },
+    {
+      "note_type": "tip",
+      "title_zh": "“谁”的读音",
+      "title_vi": "Hai cách đọc của từ “谁”",
+      "explanation_vi": "Đại từ nghi vấn “谁” (ai) thường đọc là “shéi”, ngoài ra cũng có thể đọc là “shuí”.",
+      "examples": [
+        {
+          "zh": "这是谁？",
+          "pinyin": "Zhè shì shéi?",
+          "vi": "Đây là ai vậy?"
+        }
+      ]
+    },
+    {
+      "note_type": "grammar",
+      "title_zh": "用“吗”的是非问句",
+      "title_vi": "Câu hỏi “có... (hay) không?” sử dụng từ “吗”",
+      "explanation_vi": "“吗” là trợ từ ngữ khí, thường được đặt ở cuối câu trần thuật để tạo thành câu hỏi “có... (hay) không?”. Cấu trúc cơ bản: ……吗？",
+      "examples": [
+        {
+          "zh": "你也很忙吗？",
+          "pinyin": "Nǐ yě hěn máng ma?",
+          "vi": "Bạn cũng rất bận phải không?"
+        },
+        {
+          "zh": "你是他的中文老师吗？",
+          "pinyin": "Nǐ shì tā de Zhōngwén lǎoshī ma?",
+          "vi": "Cô là giáo viên tiếng Trung Quốc của anh ấy phải không?"
+        },
+        {
+          "zh": "你有姐姐吗？",
+          "pinyin": "Nǐ yǒu jiějie ma?",
+          "vi": "Bạn có chị gái không?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống (Bài tập tổng hợp 1):",
+        "prompt_zh": "你工作忙___？",
+        "pinyin": "Nǐ gōngzuò máng ___?",
+        "options": [
+          "吗",
+          "哪",
+          "谁",
+          "想"
+        ],
+        "answer": "吗",
+        "explanation_vi": "Đặt trợ từ ngữ khí “吗” ở cuối câu để tạo thành câu hỏi có/không: 'Công việc của bạn có bận không?'."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống (Bài tập tổng hợp 2):",
+        "prompt_zh": "我很___你们。",
+        "pinyin": "Wǒ hěn ___ nǐmen.",
+        "options": [
+          "想",
+          "吗",
+          "谁",
+          "哪"
+        ],
+        "answer": "想",
+        "explanation_vi": "Động từ “想” có nghĩa là 'nhớ': 'Tôi rất nhớ các bạn.'."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống để hỏi quốc tịch (Bài tập tổng hợp 3):",
+        "prompt_zh": "白家月：你是___国人？ 李文：我是中国人。",
+        "pinyin": "Bái Jiāyuè: Nǐ shì ___ guó rén? Lǐ Wén: Wǒ shì Zhōngguó rén.",
+        "options": [
+          "哪",
+          "谁",
+          "吗",
+          "的"
+        ],
+        "answer": "哪",
+        "explanation_vi": "“哪国人” (nǎ guó rén) có nghĩa là 'người nước nào'."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống để hỏi về người (Bài tập tổng hợp 4):",
+        "prompt_zh": "白家月：她是___？ 安妮：她是陈天中的女朋友。",
+        "pinyin": "Bái Jiāyuè: Tā shì ___? Ānnī: Tā shì Chén Tiānzhōng de nǚpéngyou.",
+        "options": [
+          "谁",
+          "哪",
+          "吗",
+          "想"
+        ],
+        "answer": "谁",
+        "explanation_vi": "Đại từ nghi vấn “谁” (ai) dùng để hỏi danh tính người trong câu 'Cô ấy là ai?'."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Hoàn thành câu hội thoại sau bằng 1 từ thích hợp:",
+        "prompt_zh": "A: 这是我___。 B: 老师，您好！",
+        "pinyin": "A: Zhè shì wǒ ___. B: Lǎoshī, nín hǎo!",
+        "options": [],
+        "answer": "老师",
+        "explanation_vi": "B chào “老师，您好！”, nên A đang giới thiệu 'Đây là thầy/cô giáo của mình' (这是我老师)."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền từ chỉ quốc tịch phù hợp cho Lý Văn:",
+        "prompt_zh": "李文：我是___。",
+        "pinyin": "Lǐ Wén: Wǒ shì ___.",
+        "options": [],
+        "answer": "中国人",
+        "explanation_vi": "Theo bài khoá 1, Lý Văn giới thiệu “我是中国人。” (Mình là người Trung Quốc)."
+      }
+    }
+  ]
+}

@@ -1,0 +1,547 @@
+{
+  "lesson_no": 9,
+  "title_zh": "我明天上午在学校学习",
+  "title_pinyin": "Wǒ míngtiān shàngwǔ zài xuéxiào xuéxí",
+  "title_vi": "Sáng mai mình học ở trường",
+  "objectives": [
+    "Có thể nghe hiểu và sử dụng được “有/是” để diễn đạt sự tồn tại.",
+    "Nắm vững trật tự của từ ngữ chỉ thời gian và từ ngữ chỉ nơi chốn khi chúng cùng xuất hiện.",
+    "Nắm vững cách dùng của từ “第”.",
+    "Hiểu về các hoạt động giải trí của người Trung Quốc hiện đại."
+  ],
+  "vocab": [
+    {
+      "text_no": 1,
+      "hanzi": "前边",
+      "pinyin": "qiánbian",
+      "pos": "dt.",
+      "meaning_vi": "phía trước",
+      "han_viet": "Tiền biên",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "边",
+      "pinyin": "bian/biān",
+      "pos": "htố./dt.",
+      "meaning_vi": "phía, bên",
+      "han_viet": "Biên",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "家",
+      "pinyin": "jiā",
+      "pos": "lượng.",
+      "meaning_vi": "cái, chiếc (dùng cho cửa hàng, cơ quan, doanh nghiệp)",
+      "han_viet": "Gia",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "那个",
+      "pinyin": "nàge",
+      "pos": "đt.",
+      "meaning_vi": "đó, cái đó",
+      "han_viet": "Na cá",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 1,
+      "hanzi": "外边",
+      "pinyin": "wàibian",
+      "pos": "dt.",
+      "meaning_vi": "phía ngoài, bên ngoài",
+      "han_viet": "Ngoại biên",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "椅子",
+      "pinyin": "yǐzi",
+      "pos": "dt.",
+      "meaning_vi": "ghế",
+      "han_viet": "Ỷ tử",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "上",
+      "pinyin": "shang/shàng",
+      "pos": "dt.",
+      "meaning_vi": "trên, trước (dùng sau danh từ, chỉ vị trí)",
+      "han_viet": "Thượng",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "本",
+      "pinyin": "běn",
+      "pos": "lượng.",
+      "meaning_vi": "quyển, cuốn",
+      "han_viet": "Bản",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "书",
+      "pinyin": "shū",
+      "pos": "dt.",
+      "meaning_vi": "sách",
+      "han_viet": "Thư",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "那",
+      "pinyin": "nà",
+      "pos": "đt.",
+      "meaning_vi": "kia, đó",
+      "han_viet": "Na",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "第",
+      "pinyin": "dì",
+      "pos": "ttố.",
+      "meaning_vi": "thứ (dùng để biểu thị số thứ tự)",
+      "han_viet": "Đệ",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 2,
+      "hanzi": "学习",
+      "pinyin": "xuéxí",
+      "pos": "đgt.",
+      "meaning_vi": "học, học tập",
+      "han_viet": "Học tập",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "pos": "đgt.",
+      "meaning_vi": "làm",
+      "han_viet": "Tác",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "白天",
+      "pinyin": "báitiān",
+      "pos": "dt.",
+      "meaning_vi": "ban ngày",
+      "han_viet": "Bạch thiên",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "读书",
+      "pinyin": "dúshū",
+      "pos": "đgt.",
+      "meaning_vi": "đọc sách, xem sách",
+      "han_viet": "Độc thư",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "和",
+      "pinyin": "hé",
+      "pos": "giới.",
+      "meaning_vi": "với, cùng",
+      "han_viet": "Hòa",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "朋友",
+      "pinyin": "péngyou",
+      "pos": "dt.",
+      "meaning_vi": "bạn, bạn bè",
+      "han_viet": "Bằng hữu",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "唱",
+      "pinyin": "chàng",
+      "pos": "đgt.",
+      "meaning_vi": "hát",
+      "han_viet": "Xướng",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "歌",
+      "pinyin": "gē",
+      "pos": "dt.",
+      "meaning_vi": "bài hát",
+      "han_viet": "Ca",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "好听",
+      "pinyin": "hǎotīng",
+      "pos": "tt.",
+      "meaning_vi": "hay, nghe hay",
+      "han_viet": "Hảo thính",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "电视",
+      "pinyin": "diànshì",
+      "pos": "dt.",
+      "meaning_vi": "ti vi, vô tuyến",
+      "han_viet": "Điện thị",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "狗",
+      "pinyin": "gǒu",
+      "pos": "dt.",
+      "meaning_vi": "chó",
+      "han_viet": "Cẩu",
+      "is_proper_noun": false
+    },
+    {
+      "text_no": 3,
+      "hanzi": "玩",
+      "pinyin": "wán",
+      "pos": "đgt.",
+      "meaning_vi": "chơi",
+      "han_viet": "Ngoạn",
+      "is_proper_noun": false
+    }
+  ],
+  "dialogues": [
+    {
+      "text_no": 1,
+      "context_zh": "在校园里，李文和白家月在聊天儿。",
+      "context_vi": "Lý Văn và Bạch Gia Nguyệt đang trò chuyện ở trong khuôn viên trường.",
+      "lines": [
+        {
+          "speaker": "李文",
+          "gender": "male",
+          "zh": "学校前边有一家电影院。",
+          "pinyin": "Xuéxiào qiánbian yǒu yì jiā diànyǐngyuàn.",
+          "vi": "Phía trước trường học có một rạp chiếu phim."
+        },
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "对。我们晚上去那个电影院看电影吧。",
+          "pinyin": "Duì. Wǒmen wǎnshang qù nàge diànyǐngyuàn kàn diànyǐng ba.",
+          "vi": "Đúng vậy. Tối chúng mình đến đó xem phim nhé."
+        },
+        {
+          "speaker": "李文",
+          "gender": "male",
+          "zh": "好！我们七点在电影院外边见，好吗？",
+          "pinyin": "Hǎo! Wǒmen qī diǎn zài diànyǐngyuàn wàibian jiàn, hǎo ma?",
+          "vi": "Được, chúng mình gặp nhau lúc 7 giờ ở bên ngoài rạp chiếu phim, được không?"
+        },
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "好的，晚上七点见！",
+          "pinyin": "Hǎo de, wǎnshang qī diǎn jiàn!",
+          "vi": "Ừ, tối 7 giờ gặp nhau nhé."
+        }
+      ]
+    },
+    {
+      "text_no": 2,
+      "context_zh": "在教室里，下课后，白家月和陈天中在对话。",
+      "context_vi": "Bạch Gia Nguyệt đang trò chuyện với Trần Thiên Trung ở trong lớp sau khi tan học.",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "椅子上有一本中文书，那是谁的书？",
+          "pinyin": "Yǐzi shang yǒu yì běn Zhōngwén shū, nà shì shéi de shū?",
+          "vi": "Có một quyển sách tiếng Trung Quốc ở trên ghế. Đó là sách của ai vậy?"
+        },
+        {
+          "speaker": "陈天中",
+          "gender": "male",
+          "zh": "是我的书，谢谢。这是我的第二本中文书。",
+          "pinyin": "Shì wǒ de shū, xièxie. Zhè shì wǒ de dì-èr běn Zhōngwén shū.",
+          "vi": "Là sách của mình, cảm ơn bạn. Đây là quyển sách tiếng Trung Quốc thứ hai của mình."
+        },
+        {
+          "speaker": "白家月",
+          "gender": "female",
+          "zh": "不客气。你明天上午在哪儿？",
+          "pinyin": "Bú kèqi. Nǐ míngtiān shàngwǔ zài nǎr?",
+          "vi": "Đừng khách sáo nhé. Sáng mai bạn ở đâu?"
+        },
+        {
+          "speaker": "陈天中",
+          "gender": "male",
+          "zh": "我明天上午在学校学习。",
+          "pinyin": "Wǒ míngtiān shàngwǔ zài xuéxiào xuéxí.",
+          "vi": "Sáng mai mình học ở trường."
+        }
+      ]
+    },
+    {
+      "text_no": 3,
+      "context_zh": "在办公室里，休息时，王一雪和杨同乐谈论周末生活。",
+      "context_vi": "Vương Nhất Tuyết và Dương Đồng Lạc đang trò chuyện về cuộc sống cuối tuần của họ trong lúc nghỉ ngơi ở văn phòng.",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "明天星期六，你做什么？",
+          "pinyin": "Míngtiān Xīngqīliù, nǐ zuò shénme?",
+          "vi": "Mai là thứ Bảy rồi, em định làm gì?"
+        },
+        {
+          "speaker": "杨同乐",
+          "gender": "male",
+          "zh": "我白天在家里读书，晚上和朋友们去外边唱歌。",
+          "pinyin": "Wǒ báitiān zài jiā li dúshū, wǎnshang hé péngyoumen qù wàibian chàng gē.",
+          "vi": "Ban ngày em sẽ ở nhà đọc sách, buổi tối sẽ ra ngoài hát cùng bạn bè."
+        },
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "你唱歌很好听。",
+          "pinyin": "Nǐ chàng gē hěn hǎotīng.",
+          "vi": "Em hát rất hay."
+        },
+        {
+          "speaker": "杨同乐",
+          "gender": "male",
+          "zh": "谢谢！您星期六做什么？",
+          "pinyin": "Xièxie! Nín Xīngqīliù zuò shénme?",
+          "vi": "Cảm ơn chị! Thứ Bảy chị làm gì?"
+        },
+        {
+          "speaker": "王一雪",
+          "gender": "female",
+          "zh": "我在家里做饭、看电视，和孩子们、小狗玩。",
+          "pinyin": "Wǒ zài jiā li zuò fàn, kàn diànshì, hé háizimen, xiǎo gǒu wán.",
+          "vi": "Chị ở nhà nấu ăn, xem ti vi, chơi với các con và con chó nhỏ của chị."
+        },
+        {
+          "speaker": "杨同乐",
+          "gender": "male",
+          "zh": "我也有一只小狗。",
+          "pinyin": "Wǒ yě yǒu yì zhī xiǎo gǒu.",
+          "vi": "Em cũng có một con chó nhỏ đấy."
+        }
+      ]
+    }
+  ],
+  "grammar_notes": [
+    {
+      "note_type": "tip",
+      "title_zh": "“前边”的儿化与“边”的读音",
+      "title_vi": "Âm uốn lưỡi của “前边” và cách đọc “边”",
+      "explanation_vi": "“前边” có thể thêm âm uốn lưỡi, đọc thành “前边儿”. “边” khi là hậu tố đọc thanh nhẹ (bian); khi là danh từ đọc thanh 1 “biān”.",
+      "examples": [
+        {
+          "zh": "学校前边有一家电影院。",
+          "pinyin": "Xuéxiào qiánbian yǒu yì jiā diànyǐngyuàn.",
+          "vi": "Phía trước trường học có một rạp chiếu phim."
+        }
+      ]
+    },
+    {
+      "note_type": "tip",
+      "title_zh": "口语中的“那个”",
+      "title_vi": "Cách đọc “那个” trong văn nói",
+      "explanation_vi": "Trong văn nói, “那个” (nàge) cũng có thể đọc thành “nèige”.",
+      "examples": [
+        {
+          "zh": "我们晚上去那个电影院看电影吧。",
+          "pinyin": "Wǒmen wǎnshang qù nàge diànyǐngyuàn kàn diànyǐng ba.",
+          "vi": "Tối chúng mình đến rạp chiếu phim đó xem phim nhé."
+        }
+      ]
+    },
+    {
+      "note_type": "grammar",
+      "title_zh": "存现句（1）",
+      "title_vi": "Câu tồn hiện (1)",
+      "explanation_vi": "Câu tồn hiện là câu biểu thị sự tồn tại của người hoặc sự vật ở một nơi hoặc vị trí nào đó. Câu tồn hiện thường được nhận biết khi có từ “有” hoặc “是”. Khi phủ định, không thêm số lượng từ vào trước tân ngữ.",
+      "examples": [
+        {
+          "zh": "学校前边有一家电影院。",
+          "pinyin": "Xuéxiào qiánbian yǒu yì jiā diànyǐngyuàn.",
+          "vi": "Phía trước trường học có một rạp chiếu phim."
+        },
+        {
+          "zh": "电影院前边是一家超市。",
+          "pinyin": "Diànyǐngyuàn qiánbian shì yì jiā chāoshì.",
+          "vi": "Phía trước rạp chiếu phim là một siêu thị."
+        },
+        {
+          "zh": "电影院前边不是超市。",
+          "pinyin": "Diànyǐngyuàn qiánbian bú shì chāoshì.",
+          "vi": "Phía trước rạp chiếu phim không phải là siêu thị."
+        },
+        {
+          "zh": "桌子上没有小猫。",
+          "pinyin": "Zhuōzi shang méiyǒu xiǎo māo.",
+          "vi": "Trên bàn không có mèo nhỏ."
+        }
+      ]
+    },
+    {
+      "note_type": "grammar",
+      "title_zh": "时间词语和处所词语同时作状语的顺序",
+      "title_vi": "Trật tự của từ ngữ chỉ thời gian và từ ngữ chỉ nơi chốn khi cùng làm trạng ngữ",
+      "explanation_vi": "Khi từ ngữ chỉ thời gian và từ ngữ chỉ nơi chốn cùng làm trạng ngữ thì từ ngữ chỉ thời gian đứng trước từ ngữ chỉ nơi chốn.",
+      "examples": [
+        {
+          "zh": "我们七点在电影院外边见。",
+          "pinyin": "Wǒmen qī diǎn zài diànyǐngyuàn wàibian jiàn.",
+          "vi": "Chúng ta gặp nhau lúc 7 giờ ở bên ngoài rạp chiếu phim."
+        },
+        {
+          "zh": "安妮下午在家里学中文。",
+          "pinyin": "Ānnī xiàwǔ zài jiā li xué Zhōngwén.",
+          "vi": "Buổi chiều Annie học tiếng Trung Quốc ở nhà."
+        },
+        {
+          "zh": "陈天中明天中午在学校吃午饭。",
+          "pinyin": "Chén Tiānzhōng míngtiān zhōngwǔ zài xuéxiào chī wǔfàn.",
+          "vi": "Trưa mai Trần Thiên Trung ăn trưa ở trường."
+        }
+      ]
+    },
+    {
+      "note_type": "tip",
+      "title_zh": "方位词“上”的读音",
+      "title_vi": "Cách đọc phương vị từ “上”",
+      "explanation_vi": "Phương vị từ “上” đứng sau danh từ (VD: “椅子上”, “书上”) đọc thanh nhẹ (shang). Khi dùng để biểu thị vị trí cao hoặc chỉ thứ tự, thời gian ở trước đó (VD: “上方”, “上半年”) thì “上” đọc thanh 4 (shàng).",
+      "examples": [
+        {
+          "zh": "椅子上有一本中文书。",
+          "pinyin": "Yǐzi shang yǒu yì běn Zhōngwén shū.",
+          "vi": "Trên ghế có một quyển sách tiếng Trung."
+        }
+      ]
+    },
+    {
+      "note_type": "grammar",
+      "title_zh": "表示序数的“第”",
+      "title_vi": "“第” dùng để biểu thị số thứ tự",
+      "explanation_vi": "“第” đặt trước số từ (số nguyên) để biểu thị số thứ tự. Cấu trúc cơ bản: (1) 第 + số từ; (2) 第 + số từ + lượng từ + (danh từ).",
+      "examples": [
+        {
+          "zh": "第一，第二，第三",
+          "pinyin": "dì-yī, dì-èr, dì-sān",
+          "vi": "thứ nhất, thứ hai, thứ ba"
+        },
+        {
+          "zh": "第一个学生，第一本书",
+          "pinyin": "dì-yī gè xuésheng, dì-yī běn shū",
+          "vi": "học sinh thứ nhất, quyển sách thứ nhất"
+        }
+      ]
+    },
+    {
+      "note_type": "tip",
+      "title_zh": "口语中的“玩儿”",
+      "title_vi": "Âm uốn lưỡi của “玩”",
+      "explanation_vi": "Trong văn nói, “玩” thường thêm âm uốn lưỡi, đọc là “玩儿” (wánr).",
+      "examples": []
+    }
+  ],
+  "exercises": [
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "___上有一只小猫，房间外是一只小狗。",
+        "pinyin": "___ shang yǒu yì zhī xiǎo māo, fángjiān wài shì yì zhī xiǎo gǒu.",
+        "options": [
+          "椅子",
+          "好听",
+          "在学校",
+          "今天上午"
+        ],
+        "answer": "椅子",
+        "explanation_vi": "“椅子上” nghĩa là trên ghế, phù hợp với cấu trúc câu tồn hiện."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ ngữ thích hợp điền vào chỗ trống theo đúng trật tự trạng ngữ thời gian và nơi chốn:",
+        "prompt_zh": "她___在家里学习。",
+        "pinyin": "Tā ___ zài jiā li xuéxí.",
+        "options": [
+          "今天上午",
+          "好听",
+          "椅子",
+          "是"
+        ],
+        "answer": "今天上午",
+        "explanation_vi": "Từ chỉ thời gian “今天上午” (sáng nay) đứng trước cụm chỉ nơi chốn “在家里”."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "王一雪：你唱歌很___。杨同乐：谢谢！",
+        "pinyin": "Wáng Yīxuě: Nǐ chàng gē hěn ___. Yáng Tónglè: Xièxie!",
+        "options": [
+          "好吃",
+          "好听",
+          "漂亮",
+          "大"
+        ],
+        "answer": "好听",
+        "explanation_vi": "“好听” (hǎotīng) dùng để khen hát hay hoặc âm thanh nghe hay."
+      }
+    },
+    {
+      "ex_type": "mcq",
+      "question": {
+        "prompt_vi": "Chọn cụm từ thích hợp điền vào chỗ trống:",
+        "prompt_zh": "陈天中：你下午去哪儿？安妮：我下午还___上课。",
+        "pinyin": "Chén Tiānzhōng: Nǐ xiàwǔ qù nǎr? Ānnī: Wǒ xiàwǔ hái ___ shàngkè.",
+        "options": [
+          "在学校",
+          "今天上午",
+          "椅子",
+          "好听"
+        ],
+        "answer": "在学校",
+        "explanation_vi": "Cụm giới từ chỉ nơi chốn “在学校” đứng sau trạng ngữ thời gian “下午” và trước động từ “上课”."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền tiền tố chỉ số thứ tự thích hợp (Đây là quyển sách tiếng Trung thứ hai của tôi):",
+        "prompt_zh": "这是我的___二本中文书。",
+        "pinyin": "Zhè shì wǒ de ___ èr běn Zhōngwén shū.",
+        "options": [],
+        "answer": "第",
+        "explanation_vi": "“第” đặt trước số từ để biểu thị số thứ tự: 第二本 (quyển thứ hai)."
+      }
+    },
+    {
+      "ex_type": "fill_blank",
+      "question": {
+        "prompt_vi": "Điền động từ tồn hiện thích hợp (Ngoài phòng là một con chó nhỏ):",
+        "prompt_zh": "椅子上有一只小猫，房间外___一只小狗。",
+        "pinyin": "Yǐzi shang yǒu yì zhī xiǎo māo, fángjiān wài ___ yì zhī xiǎo gǒu.",
+        "options": [],
+        "answer": "是",
+        "explanation_vi": "Câu tồn hiện dùng “有” hoặc “是” để biểu thị sự tồn tại."
+      }
+    }
+  ]
+}
