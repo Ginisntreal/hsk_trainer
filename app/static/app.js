@@ -26,6 +26,7 @@ const state = {
   // Hanzi Writer
   writers: [],
   showOutline: true,
+  hanziAnimToken: 0,
 
   // Dialogues
   showPinyin: true,
@@ -485,6 +486,7 @@ function extractHanziChars(text) {
 }
 
 function renderHanziWriters(word) {
+  state.hanziAnimToken += 1;
   const container = $("hanzi-writer-container");
   container.innerHTML = "";
   state.writers = [];
@@ -536,6 +538,10 @@ function renderHanziWriters(word) {
 
     caption.querySelector(".hw-single-anim").addEventListener("click", () => {
       box.classList.remove("quiz-active", "quiz-done");
+      const currentVocab = state.filteredVocab[state.vocabIndex];
+      const useWordAudio = currentVocab && chars.length === 1 ? currentVocab.audio_path : null;
+      stopAllAudio();
+      playAudioOrTTS({ audioPath: useWordAudio, text: ch, rate: 0.95 });
       writer.animateCharacter();
     });
 
@@ -545,14 +551,66 @@ function renderHanziWriters(word) {
 
 async function animateAllHanzi() {
   if (state.writers.length === 0) return;
-  $("writer-status").textContent = "Đang trình chiếu thứ tự nét chuẩn...";
-  for (const item of state.writers) {
+  const token = ++state.hanziAnimToken;
+  const currentVocab = state.filteredVocab[state.vocabIndex];
+  const isMultiChar = state.writers.length >= 2;
+
+  $("writer-status").textContent = isMultiChar
+    ? "Đang trình chiếu nét và đọc chậm từng chữ..."
+    : "Đang trình chiếu thứ tự nét chuẩn...";
+
+  stopAllAudio();
+
+  if (!isMultiChar) {
+    const item = state.writers[0];
     item.box.classList.remove("quiz-active", "quiz-done");
-    await new Promise((resolve) => {
+    const audioP = playAudioOrTTS({
+      audioPath: currentVocab?.audio_path || null,
+      text: currentVocab?.hanzi || item.ch,
+      rate: 0.85,
+    });
+    const animP = new Promise((resolve) => {
       item.writer.animateCharacter({ onComplete: resolve });
     });
+    await Promise.all([audioP, animP]);
+  } else {
+    for (let i = 0; i < state.writers.length; i++) {
+      if (state.hanziAnimToken !== token) return;
+      const item = state.writers[i];
+      item.box.classList.remove("quiz-active", "quiz-done");
+      item.box.classList.add("ring-2", "ring-rose-400");
+      $("writer-status").textContent = `Đang viết & đọc chữ "${item.ch}" (${i + 1}/${state.writers.length})...`;
+
+      // Đọc chậm từng chữ đồng bộ với thời gian viết nét chữ đó
+      const speakCharP = playAudioOrTTS({
+        audioPath: null,
+        text: item.ch,
+        rate: 0.7,
+      });
+      const animCharP = new Promise((resolve) => {
+        item.writer.animateCharacter({ onComplete: resolve });
+      });
+
+      await Promise.all([speakCharP, animCharP]);
+      item.box.classList.remove("ring-2", "ring-rose-400");
+      if (state.hanziAnimToken !== token) return;
+      await new Promise((r) => setTimeout(r, 150));
+    }
+
+    // Sau khi viết xong từng chữ, đọc ghép lại cả từ 1 lần cho tự nhiên
+    if (state.hanziAnimToken === token && currentVocab) {
+      $("writer-status").textContent = `Đọc lại cả từ: "${currentVocab.hanzi}"`;
+      await playAudioOrTTS({
+        audioPath: currentVocab.audio_path,
+        text: currentVocab.hanzi,
+        rate: 0.9,
+      });
+    }
   }
-  $("writer-status").textContent = "Hoàn thành trình chiếu thứ tự nét!";
+
+  if (state.hanziAnimToken === token) {
+    $("writer-status").textContent = "Hoàn thành trình chiếu thứ tự nét!";
+  }
 }
 
 function startHanziQuiz() {

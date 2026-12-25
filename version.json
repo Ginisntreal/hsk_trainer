@@ -1,5 +1,5 @@
 {
-  "version": "1.0.2",
-  "updated_at": "2026-12-23",
-  "changelog": "Thêm biểu tượng (favicon) chữ 汉 màu đỏ sắc nét trên thanh Taskbar và tiêu đề cửa sổ App"
+  "version": "1.0.3",
+  "updated_at": "2026-12-25",
+  "changelog": "Đồng bộ phát âm chậm từng chữ theo tốc độ chạy nét chữ Hán, sau đó đọc ghép lại cả từ"
 }
