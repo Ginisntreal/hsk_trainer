@@ -44,6 +44,16 @@ const state = {
   srsDueItems: [],
   srsIndex: 0,
   srsFlipped: false,
+
+  // Paper Writing (Camera AI)
+  paperMode: "guided", // "guided" | "memory" | "free"
+  paperVocabIndex: 0,
+  paperPeeked: false,
+  paperStream: null,
+  paperMirror: false,
+  paperRotate: 0, // 0, 90, 180, 270
+  paperEvaluating: false,
+  aiSettings: null,
 };
 
 // ---------------------------------------------------------------------------
@@ -314,6 +324,9 @@ async function loadLesson(lessonId) {
   renderDialogues();
   renderGrammarNotes();
   renderExercises();
+  state.paperVocabIndex = 0;
+  state.paperPeeked = false;
+  renderPaperTargetCard();
   updateTabCounts();
 }
 
@@ -1132,6 +1145,9 @@ async function rateSrsDeckCard(quality) {
 
 function switchTab(tabName) {
   stopAllAudio();
+  if (state.activeTab === "paper" && tabName !== "paper") {
+    stopPaperCamera();
+  }
   state.activeTab = tabName;
 
   document.querySelectorAll(".tab-btn").forEach((btn) => {
@@ -1147,6 +1163,13 @@ function switchTab(tabName) {
   document.querySelectorAll(".tab-panel").forEach((panel) => {
     panel.classList.toggle("hidden", panel.id !== `tab-${tabName}`);
   });
+
+  if (tabName === "paper") {
+    renderPaperTargetCard();
+    loadHwSettings();
+    loadHwHistory();
+    refreshCameraDevices();
+  }
 }
 
 function bindEvents() {
@@ -1315,8 +1338,589 @@ function bindEvents() {
         e.preventDefault();
         $("btn-fc-next").click();
       }
+    } else if (state.viewMode === "lesson" && state.activeTab === "paper") {
+      const modalOpen = !$("ai-settings-modal")?.classList.contains("hidden");
+      if (!modalOpen && e.code === "Enter") {
+        e.preventDefault();
+        captureAndEvaluatePaper();
+      }
     }
   });
+}
+
+// ---------------------------------------------------------------------------
+// Tab 5: Viết giấy qua Camera (AI Chấm chữ — Gemini Vision & Ollama Local)
+// ---------------------------------------------------------------------------
+
+function getPaperVocabList() {
+  return state.lessonDetail?.vocab || [];
+}
+
+function getCurrentPaperVocab() {
+  const list = getPaperVocabList();
+  if (list.length === 0) return null;
+  if (state.paperVocabIndex >= list.length) state.paperVocabIndex = 0;
+  if (state.paperVocabIndex < 0) state.paperVocabIndex = list.length - 1;
+  return list[state.paperVocabIndex];
+}
+
+function renderPaperTargetCard() {
+  const card = $("paper-target-card");
+  if (!card) return;
+
+  if (state.paperMode === "free") {
+    card.classList.add("hidden");
+    return;
+  }
+
+  card.classList.remove("hidden");
+  const list = getPaperVocabList();
+  const select = $("paper-vocab-select");
+  if (select) {
+    select.innerHTML = list
+      .map(
+        (v, idx) =>
+          `<option value="${idx}">${idx + 1}. ${escapeHtml(v.hanzi)} (${escapeHtml(v.pinyin)})</option>`
+      )
+      .join("");
+    select.value = String(state.paperVocabIndex);
+  }
+
+  const item = getCurrentPaperVocab();
+  if (!item) {
+    $("paper-target-hanzi").textContent = "—";
+    $("paper-target-pinyin").textContent = "";
+    $("paper-target-meaning").textContent = "Chưa có từ mới.";
+    return;
+  }
+
+  $("paper-target-hanzi").textContent = item.hanzi;
+  $("paper-target-pinyin").textContent = item.pinyin;
+  $("paper-target-hanviet").textContent = item.han_viet ? `Hán Việt: ${item.han_viet}` : "Hán Việt: —";
+  $("paper-target-meaning").textContent = item.meaning_vi;
+
+  const hideHanzi = state.paperMode === "memory" && !state.paperPeeked;
+  $("btn-paper-peek")?.classList.toggle("hidden", !hideHanzi);
+  $("paper-mode-hint").textContent =
+    state.paperMode === "memory"
+      ? "Chế độ kiểm tra trí nhớ: Nghe phát âm / nhìn nghĩa rồi tự viết ra giấy để AI kiểm tra xem bạn có quên bài không!"
+      : "Đặt chữ vừa viết trên giấy vào khung ô mễ đỏ rồi bấm 'Chấm chữ ngay' hoặc nhấn Enter.";
+}
+
+function setPaperMode(mode) {
+  state.paperMode = mode;
+  state.paperPeeked = false;
+  document.querySelectorAll(".paper-mode-btn").forEach((btn) => {
+    const active = btn.dataset.paperMode === mode;
+    btn.className = active
+      ? "paper-mode-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 text-white"
+      : "paper-mode-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-white border border-slate-200 text-slate-700 hover:bg-slate-100";
+  });
+  renderPaperTargetCard();
+}
+
+function updateVideoTransform() {
+  const video = $("paper-video");
+  if (!video) return;
+  const scaleX = state.paperMirror ? -1 : 1;
+  video.style.transform = `scaleX(${scaleX}) rotate(${state.paperRotate}deg)`;
+  const rotBtn = $("btn-cam-rotate");
+  if (rotBtn) rotBtn.textContent = `↻ ${state.paperRotate}°`;
+  const mirBtn = $("btn-cam-mirror");
+  if (mirBtn) {
+    mirBtn.classList.toggle("bg-rose-50", state.paperMirror);
+    mirBtn.classList.toggle("border-rose-300", state.paperMirror);
+    mirBtn.classList.toggle("text-rose-700", state.paperMirror);
+  }
+}
+
+async function refreshCameraDevices() {
+  if (!navigator.mediaDevices?.enumerateDevices) return;
+  try {
+    const devices = await navigator.mediaDevices.enumerateDevices();
+    const cams = devices.filter((d) => d.kind === "videoinput");
+    const sel = $("paper-camera-select");
+    if (!sel) return;
+    const prev = sel.value;
+    sel.innerHTML =
+      cams.length === 0
+        ? `<option value="">Không tìm thấy Webcam</option>`
+        : cams
+            .map(
+              (c, idx) =>
+                `<option value="${escapeHtml(c.deviceId)}">${escapeHtml(c.label || `Webcam ${idx + 1}`)}</option>`
+            )
+            .join("");
+    if (prev && cams.some((c) => c.deviceId === prev)) {
+      sel.value = prev;
+    }
+  } catch (err) {
+    console.error("enumerateDevices failed:", err);
+  }
+}
+
+function stopPaperCamera() {
+  if (state.paperStream) {
+    state.paperStream.getTracks().forEach((t) => t.stop());
+    state.paperStream = null;
+  }
+  const video = $("paper-video");
+  if (video) {
+    video.srcObject = null;
+    video.classList.add("hidden");
+  }
+  $("paper-cam-placeholder")?.classList.remove("hidden");
+  $("paper-guide-overlay")?.classList.add("hidden");
+  const btn = $("btn-cam-toggle");
+  if (btn) {
+    btn.textContent = "Bật Camera";
+    btn.className = "px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold transition";
+  }
+}
+
+async function startPaperCamera(deviceId = "") {
+  if (!navigator.mediaDevices?.getUserMedia) {
+    showToast("Trình duyệt này không hỗ trợ truy cập Camera.");
+    return;
+  }
+  stopPaperCamera();
+  try {
+    const videoConstraints = {
+      width: { ideal: 1280 },
+      height: { ideal: 960 },
+      ...(deviceId ? { deviceId: { exact: deviceId } } : {}),
+    };
+    const stream = await navigator.mediaDevices.getUserMedia({ video: videoConstraints, audio: false });
+    state.paperStream = stream;
+    const video = $("paper-video");
+    video.srcObject = stream;
+    await video.play();
+    video.classList.remove("hidden");
+    $("paper-cam-placeholder")?.classList.add("hidden");
+    $("paper-guide-overlay")?.classList.remove("hidden");
+    updateVideoTransform();
+
+    const btn = $("btn-cam-toggle");
+    if (btn) {
+      btn.textContent = "Tắt Camera";
+      btn.className = "px-3 py-1.5 rounded-lg bg-rose-600 hover:bg-rose-700 text-white text-xs font-semibold transition";
+    }
+    await refreshCameraDevices();
+  } catch (err) {
+    console.error("startPaperCamera failed:", err);
+    showToast("Không mở được Camera. Hãy kiểm tra quyền truy cập Webcam trên Windows.");
+  }
+}
+
+function captureCroppedCanvasDataUrl() {
+  const video = $("paper-video");
+  if (!video || !state.paperStream || !video.videoWidth || !video.videoHeight) {
+    return null;
+  }
+  const vw = video.videoWidth;
+  const vh = video.videoHeight;
+  const cropSide = Math.round(Math.min(vw, vh) * 0.72);
+  const sx = Math.round((vw - cropSide) / 2);
+  const sy = Math.round((vh - cropSide) / 2);
+
+  const outSize = 576;
+  const canvas = $("paper-capture-canvas");
+  canvas.width = outSize;
+  canvas.height = outSize;
+  const ctx = canvas.getContext("2d");
+  ctx.save();
+  ctx.fillStyle = "#ffffff";
+  ctx.fillRect(0, 0, outSize, outSize);
+  ctx.translate(outSize / 2, outSize / 2);
+  if (state.paperMirror) ctx.scale(-1, 1);
+  if (state.paperRotate) ctx.rotate((state.paperRotate * Math.PI) / 180);
+  ctx.drawImage(video, sx, sy, cropSide, cropSide, -outSize / 2, -outSize / 2, outSize, outSize);
+  ctx.restore();
+  return canvas.toDataURL("image/jpeg", 0.88);
+}
+
+async function evaluateImageBase64(dataUrl) {
+  if (state.paperEvaluating) return;
+  state.paperEvaluating = true;
+  const evalBtn = $("btn-paper-evaluate");
+  if (evalBtn) {
+    evalBtn.disabled = true;
+    evalBtn.textContent = "⏳ AI đang phân tích nét chữ...";
+  }
+
+  const vocab = state.paperMode === "free" ? null : getCurrentPaperVocab();
+  try {
+    const res = await apiFetch("/api/handwriting/evaluate", {
+      method: "POST",
+      body: JSON.stringify({
+        image_base64: dataUrl,
+        vocab_id: vocab ? vocab.id : null,
+        target_hanzi: vocab ? vocab.hanzi : "",
+        target_pinyin: vocab ? vocab.pinyin : "",
+        target_meaning_vi: vocab ? vocab.meaning_vi : "",
+        memory_mode: state.paperMode === "memory",
+      }),
+    });
+    renderPaperEvaluationResult(res.evaluation, dataUrl, vocab);
+    loadHwHistory();
+  } catch (err) {
+    console.error("evaluatePaper failed:", err);
+    let msg = err.message || "Lỗi khi chấm chữ.";
+    try {
+      const jsonPart = msg.replace(/^HTTP \d+:\s*/, "");
+      const parsed = JSON.parse(jsonPart);
+      if (parsed.detail) msg = parsed.detail;
+    } catch (_) {}
+    showToast(msg);
+  } finally {
+    state.paperEvaluating = false;
+    if (evalBtn) {
+      evalBtn.disabled = false;
+      evalBtn.textContent = "📸 Chấm chữ ngay (Enter)";
+    }
+  }
+}
+
+async function captureAndEvaluatePaper() {
+  const dataUrl = captureCroppedCanvasDataUrl();
+  if (!dataUrl) {
+    showToast("Hãy bấm 'Bật Camera' trước (hoặc bấm 'Tải ảnh lên' để chọn ảnh giấy viết).");
+    return;
+  }
+  await evaluateImageBase64(dataUrl);
+}
+
+function renderPaperEvaluationResult(ev, previewUrl, vocab) {
+  $("paper-result-empty")?.classList.add("hidden");
+  $("paper-result-card")?.classList.remove("hidden");
+
+  $("paper-preview-img").src = previewUrl;
+  $("paper-recognized-hanzi").textContent = ev.recognized_hanzi || "—";
+  $("paper-beauty-score").textContent = `${ev.beauty_score}/10`;
+  $("paper-beauty-label").textContent = ev.beauty_label || "";
+  $("paper-provider-used").textContent = ev.provider_used || "";
+
+  const pct = Math.max(0, Math.min(100, ev.beauty_score * 10));
+  const bar = $("paper-beauty-bar");
+  bar.style.width = `${pct}%`;
+  bar.className =
+    ev.beauty_score >= 7
+      ? "h-full bg-emerald-500 rounded-full transition-all"
+      : ev.beauty_score >= 5
+      ? "h-full bg-amber-500 rounded-full transition-all"
+      : "h-full bg-rose-500 rounded-full transition-all";
+
+  const badge = $("paper-verdict-badge");
+  if (ev.is_blank_or_unreadable) {
+    badge.textContent = "CHƯA ĐỌC ĐƯỢC CHỮ";
+    badge.className = "inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-100 text-amber-800";
+  } else if (ev.is_correct) {
+    badge.textContent = "✓ VIẾT ĐÚNG CHỮ";
+    badge.className = "inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800";
+  } else {
+    badge.textContent = "✗ SAI CHỮ / CẦN ÔN LẠI";
+    badge.className = "inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-rose-100 text-rose-800";
+  }
+
+  // Nhận xét trí nhớ / Quên bài
+  const memBox = $("paper-memory-box");
+  if (ev.forgotten_assessment) {
+    memBox.className = "rounded-xl border border-rose-200 bg-rose-50/70 text-rose-900 p-3.5 text-xs space-y-1";
+    $("paper-memory-title").textContent = "⚠ Nhận xét ôn bài: Có dấu hiệu quên mặt chữ / nhầm bộ thủ";
+  } else if (ev.is_blank_or_unreadable) {
+    memBox.className = "rounded-xl border border-amber-200 bg-amber-50/70 text-amber-900 p-3.5 text-xs space-y-1";
+    $("paper-memory-title").textContent = "💡 Gợi ý chụp rõ hơn";
+  } else {
+    memBox.className = "rounded-xl border border-emerald-200 bg-emerald-50/60 text-emerald-900 p-3.5 text-xs space-y-1";
+    $("paper-memory-title").textContent = "✓ Nhận xét ôn bài: Bạn nhớ tốt mặt chữ này!";
+  }
+  $("paper-memory-comment").textContent = ev.memory_comment_vi || "—";
+
+  // Lỗi nét
+  const issuesWrap = $("paper-issues-wrap");
+  const issuesList = $("paper-issues-list");
+  if (Array.isArray(ev.stroke_issues) && ev.stroke_issues.length > 0) {
+    issuesWrap.classList.remove("hidden");
+    issuesList.innerHTML = ev.stroke_issues.map((i) => `<li>${escapeHtml(i)}</li>`).join("");
+  } else {
+    issuesWrap.classList.add("hidden");
+  }
+
+  // Gợi ý viết đẹp hơn
+  const tipsWrap = $("paper-tips-wrap");
+  if (ev.improvement_tips_vi) {
+    tipsWrap.classList.remove("hidden");
+    $("paper-tips-text").textContent = ev.improvement_tips_vi;
+  } else {
+    tipsWrap.classList.add("hidden");
+  }
+
+  // Nút SRS gợi ý
+  const srsBar = $("paper-srs-bar");
+  srsBar.classList.toggle("hidden", !vocab);
+  document.querySelectorAll(".paper-srs-btn").forEach((btn) => {
+    const q = Number(btn.dataset.paperSrs);
+    const isRecommended = q === ev.suggested_srs_quality;
+    btn.classList.toggle("ring-2", isRecommended);
+    btn.classList.toggle("ring-slate-900", isRecommended);
+  });
+}
+
+async function loadHwSettings() {
+  try {
+    const s = await apiFetch("/api/handwriting/settings");
+    state.aiSettings = s;
+    const badge = $("paper-ai-badge");
+    if (badge) {
+      badge.textContent = s.ai_provider === "ollama" ? "Ollama" : "Gemini";
+    }
+    return s;
+  } catch (err) {
+    console.error("loadHwSettings failed:", err);
+    return null;
+  }
+}
+
+async function openAiSettingsModal() {
+  const s = (await loadHwSettings()) || {
+    ai_provider: "gemini",
+    gemini_model: "gemini-2.5-flash",
+    has_gemini_key: false,
+    gemini_key_masked: "",
+    ollama_url: "http://localhost:11434",
+    ollama_model: "qwen2.5vl:7b",
+  };
+
+  document.querySelectorAll('input[name="ai-provider"]').forEach((r) => {
+    r.checked = r.value === s.ai_provider;
+  });
+  toggleAiProviderFields(s.ai_provider);
+
+  $("cfg-gemini-key").value = "";
+  $("cfg-gemini-key").placeholder = s.has_gemini_key
+    ? `Đã lưu key (${s.gemini_key_masked}) — để trống để giữ nguyên`
+    : "Dán Gemini API Key (AIza...)";
+  $("cfg-gemini-model").value = s.gemini_model || "gemini-2.5-flash";
+  $("cfg-ollama-url").value = s.ollama_url || "http://localhost:11434";
+  $("cfg-ollama-model").value = s.ollama_model || "qwen2.5vl:7b";
+
+  $("ai-settings-modal")?.classList.remove("hidden");
+}
+
+function toggleAiProviderFields(provider) {
+  $("ai-cfg-gemini")?.classList.toggle("hidden", provider !== "gemini");
+  $("ai-cfg-ollama")?.classList.toggle("hidden", provider !== "ollama");
+}
+
+async function saveAiSettings() {
+  const provider = document.querySelector('input[name="ai-provider"]:checked')?.value || "gemini";
+  const keyInput = $("cfg-gemini-key").value.trim();
+  const payload = {
+    ai_provider: provider,
+    gemini_model: $("cfg-gemini-model").value.trim() || "gemini-2.5-flash",
+    ollama_url: $("cfg-ollama-url").value.trim() || "http://localhost:11434",
+    ollama_model: $("cfg-ollama-model").value.trim() || "qwen2.5vl:7b",
+  };
+  if (keyInput) {
+    payload.gemini_api_key = keyInput;
+  }
+
+  try {
+    const saved = await apiFetch("/api/handwriting/settings", {
+      method: "POST",
+      body: JSON.stringify(payload),
+    });
+    state.aiSettings = saved;
+    $("paper-ai-badge").textContent = saved.ai_provider === "ollama" ? "Ollama" : "Gemini";
+    $("ai-settings-modal")?.classList.add("hidden");
+    showToast(`Đã lưu cài đặt AI (${saved.ai_provider === "ollama" ? saved.ollama_model : saved.gemini_model})!`);
+  } catch (err) {
+    console.error("saveAiSettings failed:", err);
+    showToast("Không thể lưu cài đặt AI.");
+  }
+}
+
+async function scanOllamaModels() {
+  const url = $("cfg-ollama-url").value.trim() || "http://localhost:11434";
+  const listEl = $("cfg-ollama-models-list");
+  listEl.innerHTML = `<span class="text-[11px] text-slate-400">Đang quét Ollama...</span>`;
+  try {
+    const res = await apiFetch(`/api/handwriting/ollama-models?url=${encodeURIComponent(url)}`);
+    if (!res.ok || res.models.length === 0) {
+      listEl.innerHTML = `<span class="text-[11px] text-amber-700">${escapeHtml(res.error || "Chưa có model nào trong Ollama.")}</span>`;
+      return;
+    }
+    listEl.innerHTML = res.models
+      .map(
+        (m) =>
+          `<button type="button" data-ollama-m="${escapeHtml(m)}" class="ollama-pick-btn px-2 py-1 rounded-md bg-slate-100 hover:bg-rose-100 text-slate-700 hover:text-rose-700 text-[11px] font-medium transition">${escapeHtml(m)}</button>`
+      )
+      .join("");
+    listEl.querySelectorAll(".ollama-pick-btn").forEach((b) => {
+      b.addEventListener("click", () => {
+        $("cfg-ollama-model").value = b.dataset.ollamaM;
+      });
+    });
+  } catch (err) {
+    listEl.innerHTML = `<span class="text-[11px] text-rose-600">Không kết nối được tới Ollama.</span>`;
+  }
+}
+
+async function loadHwHistory() {
+  const wrap = $("paper-weak-words");
+  if (!wrap) return;
+  try {
+    const data = await apiFetch("/api/handwriting/history");
+    const weak = data.weak_words || [];
+    if (weak.length === 0) {
+      wrap.innerHTML = `<span class="text-xs text-slate-400">Chưa phát hiện chữ nào hay quên/viết sai. Cứ tiếp tục luyện viết nhé!</span>`;
+      return;
+    }
+    wrap.innerHTML = weak
+      .map(
+        (w) => `
+        <button type="button" data-weak-hanzi="${escapeHtml(w.target_hanzi)}"
+          class="weak-word-chip inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white hover:bg-rose-50 border border-rose-200 text-xs transition shadow-2xs">
+          <span class="font-zh text-base font-bold text-slate-900">${escapeHtml(w.target_hanzi)}</span>
+          <span class="text-[11px] text-rose-600 font-semibold">sai ${w.mistake_count}/${w.attempts}</span>
+          <span class="text-[10px] text-slate-400">(${w.avg_beauty}/10)</span>
+        </button>`
+      )
+      .join("");
+
+    wrap.querySelectorAll(".weak-word-chip").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = btn.dataset.weakHanzi;
+        const list = getPaperVocabList();
+        const idx = list.findIndex((v) => v.hanzi === target);
+        if (idx >= 0) {
+          state.paperVocabIndex = idx;
+          state.paperPeeked = false;
+          if (state.paperMode === "free") setPaperMode("guided");
+          else renderPaperTargetCard();
+          showToast(`Đã chọn lại từ "${target}" để luyện viết!`);
+        } else {
+          showToast(`Từ "${target}" thuộc bài khác — hãy mở bài chứa từ này để ôn nhé.`);
+        }
+      });
+    });
+  } catch (err) {
+    console.error("loadHwHistory failed:", err);
+  }
+}
+
+function bindPaperEvents() {
+  document.querySelectorAll(".paper-mode-btn").forEach((btn) => {
+    btn.addEventListener("click", () => setPaperMode(btn.dataset.paperMode));
+  });
+
+  $("btn-paper-peek")?.addEventListener("click", () => {
+    state.paperPeeked = true;
+    renderPaperTargetCard();
+  });
+
+  $("btn-paper-speak")?.addEventListener("click", () => {
+    const item = getCurrentPaperVocab();
+    if (!item) return;
+    stopAllAudio();
+    playAudioOrTTS({ audioPath: item.audio_path, text: item.hanzi, rate: 0.9 });
+  });
+
+  $("btn-paper-prev")?.addEventListener("click", () => {
+    const list = getPaperVocabList();
+    if (list.length === 0) return;
+    state.paperVocabIndex = (state.paperVocabIndex - 1 + list.length) % list.length;
+    state.paperPeeked = false;
+    renderPaperTargetCard();
+  });
+
+  $("btn-paper-next")?.addEventListener("click", () => {
+    const list = getPaperVocabList();
+    if (list.length === 0) return;
+    state.paperVocabIndex = (state.paperVocabIndex + 1) % list.length;
+    state.paperPeeked = false;
+    renderPaperTargetCard();
+  });
+
+  $("paper-vocab-select")?.addEventListener("change", (e) => {
+    state.paperVocabIndex = Number(e.target.value) || 0;
+    state.paperPeeked = false;
+    renderPaperTargetCard();
+  });
+
+  $("btn-cam-toggle")?.addEventListener("click", () => {
+    if (state.paperStream) {
+      stopPaperCamera();
+    } else {
+      startPaperCamera($("paper-camera-select")?.value || "");
+    }
+  });
+
+  $("paper-camera-select")?.addEventListener("change", (e) => {
+    if (state.paperStream) {
+      startPaperCamera(e.target.value);
+    }
+  });
+
+  $("btn-cam-mirror")?.addEventListener("click", () => {
+    state.paperMirror = !state.paperMirror;
+    updateVideoTransform();
+  });
+
+  $("btn-cam-rotate")?.addEventListener("click", () => {
+    state.paperRotate = (state.paperRotate + 90) % 360;
+    updateVideoTransform();
+  });
+
+  $("btn-paper-evaluate")?.addEventListener("click", captureAndEvaluatePaper);
+
+  $("paper-file-input")?.addEventListener("change", (e) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      if (typeof reader.result === "string") {
+        evaluateImageBase64(reader.result);
+      }
+    };
+    reader.readAsDataURL(file);
+    e.target.value = "";
+  });
+
+  document.querySelectorAll(".paper-srs-btn").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const vocab = getCurrentPaperVocab();
+      if (!vocab) return;
+      const quality = Number(btn.dataset.paperSrs);
+      try {
+        const res = await apiFetch("/api/srs/review", {
+          method: "POST",
+          body: JSON.stringify({ vocab_id: vocab.id, quality }),
+        });
+        vocab.srs = res.srs;
+        showToast(`Đã lưu SRS cho "${vocab.hanzi}" → Ôn tiếp: ${res.srs.next_review_date}`);
+        await Promise.all([refreshSrsDueBadge(), loadBookLessons(state.currentBookId)]);
+      } catch (err) {
+        showToast("Không thể lưu SRS.");
+      }
+    });
+  });
+
+  $("btn-refresh-hw-history")?.addEventListener("click", loadHwHistory);
+
+  // AI Settings modal
+  $("btn-open-ai-settings")?.addEventListener("click", openAiSettingsModal);
+  const closeModal = () => $("ai-settings-modal")?.classList.add("hidden");
+  $("btn-close-ai-settings")?.addEventListener("click", closeModal);
+  $("btn-cancel-ai-settings")?.addEventListener("click", closeModal);
+  $("ai-settings-modal")?.addEventListener("click", (e) => {
+    if (e.target.id === "ai-settings-modal") closeModal();
+  });
+  document.querySelectorAll('input[name="ai-provider"]').forEach((r) => {
+    r.addEventListener("change", () => toggleAiProviderFields(r.value));
+  });
+  $("btn-scan-ollama")?.addEventListener("click", scanOllamaModels);
+  $("btn-save-ai-settings")?.addEventListener("click", saveAiSettings);
 }
 
 // ---------------------------------------------------------------------------
@@ -1412,6 +2016,7 @@ document.addEventListener("DOMContentLoaded", () => {
     window.speechSynthesis.getVoices();
   }
   bindEvents();
+  bindPaperEvents();
   $("btn-check-update")?.addEventListener("click", () => checkForUpdates(true));
   $("btn-apply-update")?.addEventListener("click", applyUpdateNow);
   loadBooksAndInit();

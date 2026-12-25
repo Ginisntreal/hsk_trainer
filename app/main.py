@@ -23,6 +23,12 @@ if str(BASE_DIR) not in sys.path:
     sys.path.insert(0, str(BASE_DIR))
 
 from pipeline.auto_update import apply_update, check_update
+from pipeline.handwriting_ai import (
+    DEFAULT_SETTINGS as HW_DEFAULT_SETTINGS,
+    evaluate_handwriting,
+    list_ollama_models,
+    read_env_gemini_key,
+)
 DATA_DIR = BASE_DIR / "data"
 DB_PATH = DATA_DIR / "hsk_trainer.db"
 SCHEMA_PATH = BASE_DIR / "pipeline" / "schema.sql"
@@ -130,6 +136,40 @@ app.add_middleware(
 class SRSReviewRequest(BaseModel):
     vocab_id: int = Field(..., gt=0)
     quality: int = Field(..., ge=0, le=5, description="0: Quên, 3: Khó, 5: Thuộc")
+
+
+class HandwritingSettingsRequest(BaseModel):
+    ai_provider: str = Field("gemini", description="'gemini' hoặc 'ollama'")
+    gemini_api_key: Optional[str] = Field(None, description="Để None nếu không muốn thay đổi key cũ")
+    gemini_model: str = Field("gemini-2.5-flash")
+    ollama_url: str = Field("http://localhost:11434")
+    ollama_model: str = Field("qwen2.5vl:7b")
+
+
+class HandwritingEvaluateRequest(BaseModel):
+    image_base64: str = Field(..., min_length=50)
+    vocab_id: Optional[int] = None
+    target_hanzi: str = ""
+    target_pinyin: str = ""
+    target_meaning_vi: str = ""
+    memory_mode: bool = False
+
+
+def load_hw_settings(conn: sqlite3.Connection) -> dict[str, str]:
+    settings = dict(HW_DEFAULT_SETTINGS)
+    rows = conn.execute("SELECT key, value FROM app_settings").fetchall()
+    for r in rows:
+        if r["key"] in settings:
+            settings[r["key"]] = r["value"]
+    return settings
+
+
+def mask_api_key(key: str) -> str:
+    if not key:
+        return ""
+    if len(key) <= 8:
+        return "*" * len(key)
+    return f"{key[:4]}...{key[-4:]}"
 
 
 @app.on_event("startup")
@@ -559,6 +599,169 @@ def review_srs(payload: SRSReviewRequest) -> dict[str, Any]:
                 "status": "due" if next_review_date <= today_str else ("mastered" if new_reps >= 2 else "learning"),
                 "is_due": next_review_date <= today_str,
             },
+        }
+    finally:
+        conn.close()
+
+
+# ---------------------------------------------------------------------------
+# Handwriting Camera AI Routes
+# ---------------------------------------------------------------------------
+
+@app.get("/api/handwriting/settings")
+def api_get_hw_settings() -> dict[str, Any]:
+    conn = get_db()
+    try:
+        s = load_hw_settings(conn)
+        effective_key = s["gemini_api_key"] or read_env_gemini_key()
+        return {
+            "ai_provider": s["ai_provider"],
+            "gemini_model": s["gemini_model"],
+            "has_gemini_key": bool(effective_key),
+            "gemini_key_masked": mask_api_key(effective_key),
+            "gemini_key_source": "settings" if s["gemini_api_key"] else ("env" if effective_key else "none"),
+            "ollama_url": s["ollama_url"],
+            "ollama_model": s["ollama_model"],
+        }
+    finally:
+        conn.close()
+
+
+@app.post("/api/handwriting/settings")
+def api_save_hw_settings(payload: HandwritingSettingsRequest) -> dict[str, Any]:
+    provider = payload.ai_provider.strip().lower()
+    if provider not in ("gemini", "ollama"):
+        raise HTTPException(status_code=400, detail="ai_provider phải là 'gemini' hoặc 'ollama'.")
+
+    conn = get_db()
+    try:
+        updates = {
+            "ai_provider": provider,
+            "gemini_model": payload.gemini_model.strip() or HW_DEFAULT_SETTINGS["gemini_model"],
+            "ollama_url": payload.ollama_url.strip() or HW_DEFAULT_SETTINGS["ollama_url"],
+            "ollama_model": payload.ollama_model.strip() or HW_DEFAULT_SETTINGS["ollama_model"],
+        }
+        if payload.gemini_api_key is not None:
+            updates["gemini_api_key"] = payload.gemini_api_key.strip()
+
+        for k, v in updates.items():
+            conn.execute(
+                """
+                INSERT INTO app_settings (key, value) VALUES (?, ?)
+                ON CONFLICT(key) DO UPDATE SET value = excluded.value
+                """,
+                (k, v),
+            )
+        conn.commit()
+    finally:
+        conn.close()
+
+    return api_get_hw_settings()
+
+
+@app.get("/api/handwriting/ollama-models")
+def api_list_ollama_models(url: Optional[str] = Query(default=None)) -> dict[str, Any]:
+    conn = get_db()
+    try:
+        s = load_hw_settings(conn)
+        target_url = (url or s["ollama_url"]).strip()
+    finally:
+        conn.close()
+
+    try:
+        models = list_ollama_models(target_url)
+        return {"ok": True, "url": target_url, "models": models}
+    except Exception as exc:
+        return {"ok": False, "url": target_url, "models": [], "error": str(exc)}
+
+
+@app.post("/api/handwriting/evaluate")
+def api_evaluate_handwriting(payload: HandwritingEvaluateRequest) -> dict[str, Any]:
+    conn = get_db()
+    try:
+        settings = load_hw_settings(conn)
+        try:
+            result = evaluate_handwriting(
+                image_base64=payload.image_base64,
+                settings=settings,
+                target_hanzi=payload.target_hanzi,
+                target_pinyin=payload.target_pinyin,
+                target_meaning_vi=payload.target_meaning_vi,
+                memory_mode=payload.memory_mode,
+            )
+        except Exception as exc:
+            raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+        now_iso = datetime.now().isoformat(timespec="seconds")
+        feedback_summary = " | ".join(
+            p for p in [result.get("memory_comment_vi"), result.get("improvement_tips_vi")] if p
+        )
+        valid_vocab_id = None
+        if payload.vocab_id is not None:
+            v_exists = conn.execute("SELECT 1 FROM vocab WHERE id = ?", (payload.vocab_id,)).fetchone()
+            if v_exists:
+                valid_vocab_id = payload.vocab_id
+
+        conn.execute(
+            """
+            INSERT INTO handwriting_logs (
+                vocab_id, target_hanzi, recognized_hanzi, is_correct,
+                beauty_score, forgotten, feedback_vi, created_at
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+            """,
+            (
+                valid_vocab_id,
+                payload.target_hanzi.strip(),
+                result["recognized_hanzi"],
+                1 if result["is_correct"] else 0,
+                result["beauty_score"],
+                1 if result["forgotten_assessment"] else 0,
+                feedback_summary,
+                now_iso,
+            ),
+        )
+        conn.commit()
+        return {"ok": True, "evaluation": result}
+    finally:
+        conn.close()
+
+
+@app.get("/api/handwriting/history")
+def api_handwriting_history(limit: int = Query(default=15, ge=1, le=50)) -> dict[str, Any]:
+    conn = get_db()
+    try:
+        recent_rows = conn.execute(
+            """
+            SELECT id, vocab_id, target_hanzi, recognized_hanzi, is_correct,
+                   beauty_score, forgotten, feedback_vi, created_at
+            FROM handwriting_logs
+            ORDER BY id DESC
+            LIMIT ?
+            """,
+            (limit,),
+        ).fetchall()
+
+        weak_rows = conn.execute(
+            """
+            SELECT
+                h.target_hanzi,
+                h.vocab_id,
+                COUNT(*) AS attempts,
+                SUM(CASE WHEN h.forgotten = 1 OR h.is_correct = 0 THEN 1 ELSE 0 END) AS mistake_count,
+                ROUND(AVG(h.beauty_score), 1) AS avg_beauty,
+                MAX(h.created_at) AS last_practiced_at
+            FROM handwriting_logs h
+            WHERE h.target_hanzi != ''
+            GROUP BY h.target_hanzi
+            HAVING mistake_count > 0
+            ORDER BY mistake_count DESC, avg_beauty ASC
+            LIMIT 10
+            """
+        ).fetchall()
+
+        return {
+            "recent": [dict(r) for r in recent_rows],
+            "weak_words": [dict(r) for r in weak_rows],
         }
     finally:
         conn.close()

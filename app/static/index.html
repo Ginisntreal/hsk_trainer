@@ -215,6 +215,10 @@
               <span>Luyện tập</span>
               <span id="tab-count-exercises" class="text-[11px] px-1.5 py-0.5 rounded-md bg-slate-200/70 text-slate-600">0</span>
             </button>
+            <button data-tab="paper" class="tab-btn px-4 py-3 text-sm font-medium border-b-2 border-transparent text-slate-500 hover:text-slate-800 transition flex items-center gap-2">
+              <span>Viết giấy (Camera)</span>
+              <span class="text-[10px] font-bold px-1.5 py-0.5 rounded-md bg-rose-100 text-rose-700">AI</span>
+            </button>
           </div>
 
           <!-- TAB 1: TỪ MỚI & TẬP VIẾT -->
@@ -426,6 +430,198 @@
               </button>
             </div>
           </section>
+
+          <!-- TAB 5: VIẾT GIẤY QUA CAMERA (AI CHẤM CHỮ) -->
+          <section id="tab-paper" class="tab-panel hidden p-5 sm:p-6 space-y-5">
+            <!-- Thanh chế độ & Cài đặt AI -->
+            <div class="flex flex-wrap items-center justify-between gap-3 bg-slate-50 border border-slate-200/80 rounded-xl p-3">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <button type="button" data-paper-mode="guided" class="paper-mode-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 text-white">
+                  Tập viết theo mẫu
+                </button>
+                <button type="button" data-paper-mode="memory" class="paper-mode-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-white border border-slate-200 text-slate-700 hover:bg-slate-100">
+                  Kiểm tra trí nhớ (Ẩn chữ)
+                </button>
+                <button type="button" data-paper-mode="free" class="paper-mode-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-white border border-slate-200 text-slate-700 hover:bg-slate-100">
+                  Nhận diện tự do
+                </button>
+              </div>
+              <button id="btn-open-ai-settings" type="button"
+                class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white hover:bg-rose-50 border border-slate-200 hover:border-rose-200 text-xs font-semibold text-slate-700 transition">
+                <span>⚙ Cài đặt AI</span>
+                <span id="paper-ai-badge" class="px-1.5 py-0.5 rounded bg-rose-100 text-rose-700 text-[10px] font-bold">Gemini</span>
+              </button>
+            </div>
+
+            <!-- Thẻ từ mục tiêu (ẩn khi chọn Nhận diện tự do) -->
+            <div id="paper-target-card" class="rounded-2xl border border-slate-200 bg-gradient-to-r from-white to-rose-50/40 p-4 flex flex-wrap items-center justify-between gap-4">
+              <div class="flex items-center gap-4 min-w-0">
+                <div class="w-20 h-20 rounded-xl border-2 border-dashed border-rose-300 bg-white flex items-center justify-center shrink-0 relative">
+                  <span id="paper-target-hanzi" class="font-zh text-3xl font-bold text-slate-900">你好</span>
+                  <button id="btn-paper-peek" type="button" class="hidden absolute inset-0 rounded-xl bg-slate-900/90 text-white text-[11px] font-semibold flex flex-col items-center justify-center gap-0.5 hover:bg-slate-800 transition">
+                    <span>Đã ẩn chữ</span>
+                    <span class="text-[10px] text-rose-300 underline">Bấm để hé xem</span>
+                  </button>
+                </div>
+                <div class="min-w-0">
+                  <div class="flex items-center gap-2 flex-wrap">
+                    <span id="paper-target-pinyin" class="text-lg font-bold text-rose-600">nǐ hǎo</span>
+                    <span id="paper-target-hanviet" class="text-xs px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 font-medium">Hán Việt</span>
+                    <button id="btn-paper-speak" type="button" class="p-1.5 rounded-full bg-rose-50 hover:bg-rose-100 text-rose-600 transition" title="Nghe phát âm">
+                      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+                      </svg>
+                    </button>
+                  </div>
+                  <p id="paper-target-meaning" class="text-sm font-medium text-slate-700 mt-0.5 truncate"></p>
+                  <p id="paper-mode-hint" class="text-xs text-slate-400 mt-0.5">Đặt chữ vừa viết trên giấy vào khung ô mễ đỏ rồi bấm "Chấm chữ ngay" hoặc nhấn Enter.</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-2">
+                <button id="btn-paper-prev" type="button" class="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-50 text-xs font-semibold text-slate-700">←</button>
+                <select id="paper-vocab-select" class="rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-medium text-slate-700 max-w-[170px]"></select>
+                <button id="btn-paper-next" type="button" class="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-50 text-xs font-semibold text-slate-700">→</button>
+              </div>
+            </div>
+
+            <!-- Grid 2 cột: Camera Live + Kết quả AI -->
+            <div class="grid grid-cols-1 xl:grid-cols-12 gap-5 items-start">
+              <!-- Cột trái: Webcam Live -->
+              <div class="xl:col-span-6 space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <select id="paper-camera-select" class="flex-1 min-w-[160px] rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 text-xs font-medium text-slate-700">
+                    <option value="">Camera mặc định</option>
+                  </select>
+                  <div class="flex items-center gap-1.5">
+                    <button id="btn-cam-toggle" type="button" class="px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold transition">
+                      Bật Camera
+                    </button>
+                    <button id="btn-cam-mirror" type="button" class="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-xs font-medium text-slate-700" title="Lật gương trái/phải">
+                      ⇄ Lật
+                    </button>
+                    <button id="btn-cam-rotate" type="button" class="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-xs font-medium text-slate-700" title="Xoay camera 90 độ">
+                      ↻ 0°
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Khung Video + Ô mễ căn giấy -->
+                <div class="relative aspect-[4/3] w-full rounded-2xl bg-slate-900 overflow-hidden border-2 border-slate-200 shadow-inner flex items-center justify-center">
+                  <video id="paper-video" autoplay playsinline muted class="w-full h-full object-cover hidden"></video>
+                  <div id="paper-cam-placeholder" class="text-center px-6 space-y-2 text-slate-400">
+                    <div class="text-3xl">📷</div>
+                    <p class="text-sm font-semibold text-slate-200">Chưa bật Webcam</p>
+                    <p class="text-xs text-slate-400">Bấm <b>"Bật Camera"</b> phía trên để soi chữ viết tay trên giấy vào khung ô mễ, hoặc chọn ảnh chụp từ máy.</p>
+                  </div>
+
+                  <!-- Khung cắt ô mễ đỏ ở giữa -->
+                  <div id="paper-guide-overlay" class="hidden pointer-events-none absolute inset-0 flex items-center justify-center">
+                    <div class="w-[68%] aspect-square border-2 border-rose-500 rounded-xl shadow-[0_0_0_9999px_rgba(15,23,42,0.45)] relative">
+                      <div class="absolute inset-y-0 left-1/2 border-l border-dashed border-rose-400/70"></div>
+                      <div class="absolute inset-x-0 top-1/2 border-t border-dashed border-rose-400/70"></div>
+                      <span class="absolute -top-6 left-1/2 -translate-x-1/2 whitespace-nowrap text-[11px] font-semibold bg-rose-600 text-white px-2.5 py-0.5 rounded-full shadow">
+                        Đặt chữ viết giấy vào trong ô này
+                      </span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Nút Chấm chữ & Upload ảnh dự phòng -->
+                <div class="flex flex-wrap items-center gap-2">
+                  <button id="btn-paper-evaluate" type="button"
+                    class="flex-1 py-3 px-4 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-sm shadow-sm transition disabled:opacity-60">
+                    📸 Chấm chữ ngay (Enter)
+                  </button>
+                  <label class="px-3.5 py-3 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-xs font-semibold text-slate-700 cursor-pointer transition">
+                    Tải ảnh lên
+                    <input id="paper-file-input" type="file" accept="image/*" class="hidden" />
+                  </label>
+                </div>
+                <canvas id="paper-capture-canvas" class="hidden"></canvas>
+              </div>
+
+              <!-- Cột phải: Kết quả AI đánh giá -->
+              <div class="xl:col-span-6 space-y-4">
+                <div id="paper-result-empty" class="rounded-2xl border border-dashed border-slate-300 bg-slate-50/70 p-8 text-center space-y-2">
+                  <p class="text-sm font-bold text-slate-700">Chưa có kết quả chấm chữ</p>
+                  <p class="text-xs text-slate-500 leading-relaxed">
+                    Viết chữ Hán ra giấy, đưa vào khung ô mễ đỏ rồi bấm <b>"Chấm chữ ngay"</b> (hoặc nhấn phím <b>Enter</b>). AI sẽ đánh giá <b>Đúng/Sai</b>, chấm <b>Đẹp/Xấu (0–10)</b>, chỉ lỗi nét cụ thể và phát hiện nếu bạn đang <b>quên bài</b>.
+                  </p>
+                </div>
+
+                <div id="paper-result-card" class="hidden rounded-2xl border border-slate-200 bg-white p-5 space-y-4 shadow-2xs">
+                  <!-- Header kết quả -->
+                  <div class="flex items-start justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                      <img id="paper-preview-img" src="" alt="Ảnh đã chụp" class="w-16 h-16 rounded-xl object-cover border border-slate-200 bg-slate-100 shrink-0" />
+                      <div>
+                        <span id="paper-verdict-badge" class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold"></span>
+                        <div class="flex items-baseline gap-2 mt-1">
+                          <span class="text-xs text-slate-500">AI đọc được:</span>
+                          <span id="paper-recognized-hanzi" class="font-zh text-2xl font-bold text-slate-900">—</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="text-right shrink-0">
+                      <div id="paper-beauty-score" class="text-2xl font-extrabold text-rose-600">0/10</div>
+                      <div id="paper-beauty-label" class="text-[11px] font-semibold text-slate-500"></div>
+                      <div id="paper-provider-used" class="text-[10px] text-slate-400 mt-0.5"></div>
+                    </div>
+                  </div>
+
+                  <!-- Thanh điểm đẹp -->
+                  <div class="h-2 w-full bg-slate-100 rounded-full overflow-hidden">
+                    <div id="paper-beauty-bar" class="h-full bg-rose-500 rounded-full transition-all" style="width: 0%"></div>
+                  </div>
+
+                  <!-- Nhận xét trí nhớ / Quên bài -->
+                  <div id="paper-memory-box" class="rounded-xl border p-3.5 text-xs space-y-1">
+                    <p id="paper-memory-title" class="font-bold"></p>
+                    <p id="paper-memory-comment" class="leading-relaxed"></p>
+                  </div>
+
+                  <!-- Lỗi nét & Gợi ý cải thiện -->
+                  <div class="space-y-2 text-xs">
+                    <div id="paper-issues-wrap" class="hidden">
+                      <p class="font-bold text-slate-700 mb-1">Chi tiết nét cần chỉnh:</p>
+                      <ul id="paper-issues-list" class="list-disc pl-5 space-y-1 text-slate-600"></ul>
+                    </div>
+                    <div id="paper-tips-wrap" class="hidden rounded-xl bg-slate-50 border border-slate-200/80 p-3">
+                      <p class="font-bold text-slate-700 mb-0.5">Gợi ý viết đẹp hơn:</p>
+                      <p id="paper-tips-text" class="text-slate-600 leading-relaxed"></p>
+                    </div>
+                  </div>
+
+                  <!-- Chấm nhanh SRS từ kết quả viết giấy -->
+                  <div id="paper-srs-bar" class="pt-3 border-t border-slate-100 space-y-2">
+                    <p class="text-[11px] font-semibold text-slate-500">Lưu vào lịch ôn SRS (nút có viền là gợi ý của AI):</p>
+                    <div class="grid grid-cols-3 gap-2">
+                      <button type="button" data-paper-srs="0" class="paper-srs-btn py-2 px-3 rounded-xl bg-rose-50 hover:bg-rose-100 border border-rose-200 text-rose-700 font-semibold text-xs transition">
+                        Quên
+                      </button>
+                      <button type="button" data-paper-srs="3" class="paper-srs-btn py-2 px-3 rounded-xl bg-amber-50 hover:bg-amber-100 border border-amber-200 text-amber-800 font-semibold text-xs transition">
+                        Khó
+                      </button>
+                      <button type="button" data-paper-srs="5" class="paper-srs-btn py-2 px-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-700 font-semibold text-xs transition">
+                        Thuộc
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Danh sách chữ hay quên / viết sai & lịch sử gần đây -->
+            <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 space-y-3">
+              <div class="flex items-center justify-between">
+                <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500">Chữ hay quên / viết sai cần ôn lại</h3>
+                <button id="btn-refresh-hw-history" type="button" class="text-xs text-rose-600 hover:underline font-medium">Làm mới</button>
+              </div>
+              <div id="paper-weak-words" class="flex flex-wrap gap-2">
+                <span class="text-xs text-slate-400">Chưa có dữ liệu luyện viết trên giấy.</span>
+              </div>
+            </div>
+          </section>
         </div>
       </div>
 
@@ -518,6 +714,85 @@
         </div>
       </div>
     </main>
+  </div>
+
+  <!-- MODAL CÀI ĐẶT AI CHẤM CHỮ VIẾT TAY (GEMINI / OLLAMA) -->
+  <div id="ai-settings-modal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl border border-slate-200 shadow-2xl max-w-lg w-full p-6 space-y-5">
+      <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+        <div>
+          <h3 class="text-base font-bold text-slate-900">Cài đặt AI Chấm chữ viết tay</h3>
+          <p class="text-xs text-slate-500">Hỗ trợ Gemini Vision (Cloud miễn phí) và Ollama Local (Offline)</p>
+        </div>
+        <button id="btn-close-ai-settings" type="button" class="text-slate-400 hover:text-slate-700 text-xl leading-none px-2">×</button>
+      </div>
+
+      <div class="space-y-4">
+        <!-- Chọn Provider -->
+        <div class="grid grid-cols-2 gap-2.5">
+          <label class="cursor-pointer">
+            <input type="radio" name="ai-provider" value="gemini" checked class="peer hidden" />
+            <div class="p-3 rounded-xl border-2 border-slate-200 peer-checked:border-rose-500 peer-checked:bg-rose-50/50 transition">
+              <p class="text-xs font-bold text-slate-900">Gemini Vision (Ưu tiên)</p>
+              <p class="text-[11px] text-slate-500 mt-0.5">Chấm rất chuẩn, nhận xét tiếng Việt mượt</p>
+            </div>
+          </label>
+          <label class="cursor-pointer">
+            <input type="radio" name="ai-provider" value="ollama" class="peer hidden" />
+            <div class="p-3 rounded-xl border-2 border-slate-200 peer-checked:border-rose-500 peer-checked:bg-rose-50/50 transition">
+              <p class="text-xs font-bold text-slate-900">Ollama Local</p>
+              <p class="text-[11px] text-slate-500 mt-0.5">Chạy offline hoàn toàn trên máy bạn</p>
+            </div>
+          </label>
+        </div>
+
+        <!-- Cấu hình Gemini -->
+        <div id="ai-cfg-gemini" class="space-y-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Gemini API Key</label>
+            <input id="cfg-gemini-key" type="password" placeholder="Dán AIza... (để trống nếu giữ nguyên key cũ)"
+              class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-rose-500/30 focus:border-rose-500" />
+            <p id="cfg-gemini-key-hint" class="text-[11px] text-slate-400 mt-1">
+              Lấy miễn phí tại <a href="https://aistudio.google.com/apikey" target="_blank" class="text-rose-600 underline">aistudio.google.com/apikey</a>. Key chỉ lưu cục bộ trong SQLite trên máy bạn.
+            </p>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Model Gemini</label>
+            <input id="cfg-gemini-model" type="text" value="gemini-2.5-flash"
+              class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-rose-500/30 focus:border-rose-500" />
+          </div>
+        </div>
+
+        <!-- Cấu hình Ollama -->
+        <div id="ai-cfg-ollama" class="hidden space-y-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Địa chỉ Ollama Local</label>
+            <div class="flex gap-2">
+              <input id="cfg-ollama-url" type="text" value="http://localhost:11434"
+                class="flex-1 rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-rose-500/30 focus:border-rose-500" />
+              <button id="btn-scan-ollama" type="button" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-semibold text-slate-700 shrink-0">
+                Quét model
+              </button>
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Model Vision (VD: qwen2.5vl:7b, llama3.2-vision)</label>
+            <input id="cfg-ollama-model" type="text" value="qwen2.5vl:7b"
+              class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-rose-500/30 focus:border-rose-500" />
+            <div id="cfg-ollama-models-list" class="flex flex-wrap gap-1.5 mt-2"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-end gap-2 pt-2 border-t border-slate-100">
+        <button id="btn-cancel-ai-settings" type="button" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-semibold text-slate-700">
+          Đóng
+        </button>
+        <button id="btn-save-ai-settings" type="button" class="px-5 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-xs font-semibold text-white shadow-sm">
+          Lưu cài đặt
+        </button>
+      </div>
+    </div>
   </div>
 
   <script src="/app.js"></script>

@@ -83,3 +83,24 @@ CREATE TABLE IF NOT EXISTS srs_progress (
 );
 
 CREATE INDEX IF NOT EXISTS idx_srs_next_review ON srs_progress(next_review_date);
+
+CREATE TABLE IF NOT EXISTS app_settings (
+    key TEXT PRIMARY KEY,
+    value TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS handwriting_logs (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    vocab_id INTEGER DEFAULT NULL,
+    target_hanzi TEXT NOT NULL DEFAULT '',
+    recognized_hanzi TEXT NOT NULL DEFAULT '',
+    is_correct INTEGER NOT NULL DEFAULT 0,
+    beauty_score INTEGER NOT NULL DEFAULT 0,
+    forgotten INTEGER NOT NULL DEFAULT 0,
+    feedback_vi TEXT NOT NULL DEFAULT '',
+    created_at TEXT NOT NULL,
+    FOREIGN KEY (vocab_id) REFERENCES vocab(id) ON DELETE SET NULL
+);
+
+CREATE INDEX IF NOT EXISTS idx_handwriting_vocab_id ON handwriting_logs(vocab_id);
+CREATE INDEX IF NOT EXISTS idx_handwriting_created_at ON handwriting_logs(created_at);

@@ -1,5 +1,5 @@
 {
-  "version": "1.0.3",
+  "version": "1.1.0",
   "updated_at": "2026-12-25",
-  "changelog": "Đồng bộ phát âm chậm từng chữ theo tốc độ chạy nét chữ Hán, sau đó đọc ghép lại cả từ"
+  "changelog": "Thêm tab Viết giấy (Camera AI): dùng Webcam soi chữ viết trên giấy, chấm Đúng/Sai, Đẹp/Xấu (0-10), chỉ lỗi nét, nhận xét quên bài (hỗ trợ cả Gemini Vision và Ollama Local)"
 }
